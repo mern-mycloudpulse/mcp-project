@@ -1,0 +1,131 @@
+export const generativeAiPage = {
+  hero: {
+    title: 'Generative AI Development',
+    description: 'At MyCloudPulse, we help businesses design and develop powerful generative AI solutions that transform ideas into intelligent products. Our generative AI development services enable organizations to integrate advanced AI capabilities into their applications, platforms, and workflows.',
+    cta: 'Book a Consultation',
+  },
+  overview: {
+    title: 'What is Generative AI Development?',
+    paragraphs: [
+      'Generative AI development involves creating artificial intelligence systems capable of generating new content, data, or outputs based on patterns learned from large datasets. Unlike traditional AI models that focus on prediction or classification, generative models can create text, images, video, audio, code, designs, and simulations.',
+      'The work includes designing, training, fine-tuning, and deploying architectures such as large language models, GANs, diffusion models, and transformers so these capabilities can power real-world business applications.',
+    ],
+    outputs: ['Text', 'Images', 'Videos', 'Audio', 'Code', 'Designs', 'Simulations'],
+    architectures: ['Large Language Models (LLMs)', 'Generative Adversarial Networks (GANs)', 'Diffusion models', 'Transformer-based architectures'],
+    closing: 'Generative AI development includes designing, training, fine-tuning, and deploying these models for real-world business applications.',
+  },
+  reasons: {
+    title: 'Why Businesses Are Investing in Generative AI',
+    description: 'Generative AI is unlocking new levels of automation and creativity across industries.',
+    items: [
+      { title: 'Content Automation', description: 'Generate consistent marketing copy, product information, reports, and internal documentation while reducing repetitive writing work and accelerating content delivery across teams.' },
+      { title: 'Productivity Enhancement', description: 'Equip employees with intelligent copilots that summarize information, draft responses, analyze data, and recommend next steps within their everyday workflows.' },
+      { title: 'Personalized Experiences', description: 'Create relevant customer journeys by adapting recommendations, messages, and assistance to individual preferences, behavior, history, and real-time context.' },
+      { title: 'Faster Product Development', description: 'Accelerate discovery and delivery by generating concepts, interface copy, code, test cases, and prototypes that teams can review and refine quickly.' },
+      { title: 'Cost Reduction', description: 'Reduce operational effort by automating high-volume creative and knowledge tasks while allowing specialists to focus on decisions that require human judgment.' },
+      { title: 'Innovation Opportunities', description: 'Launch intelligent products, services, and experiences that combine enterprise knowledge with generative models to solve previously difficult business problems.' },
+    ],
+  },
+  benefits: {
+    title: 'Key Benefits of Generative AI Solutions',
+    description: 'Developing generative AI applications provides numerous advantages for businesses.',
+    items: [
+      { title: 'Intelligent Content Creation', description: 'Produce on-brand blogs, product descriptions, campaigns, summaries, and technical documents with review controls that help maintain quality and consistency.' },
+      { title: 'AI-Powered Assistants', description: 'Give customers and employees conversational assistants that answer questions, complete tasks, retrieve trusted knowledge, and provide useful recommendations around the clock.' },
+      { title: 'Automation of Creative Workflows', description: 'Streamline ideation and production by generating initial designs, images, scripts, and media variations for creative teams to refine and approve.' },
+      { title: 'Personalized Customer Interactions', description: 'Deliver context-aware responses, recommendations, and content that adapt to each customer’s intent, profile, history, and stage in the journey.' },
+      { title: 'Rapid Innovation', description: 'Validate new product concepts faster with AI-assisted research, content, prototypes, and experiments before committing significant engineering or operational resources.' },
+      { title: 'Scalable AI Solutions', description: 'Deploy secure cloud-based AI applications designed to handle growing users, data volumes, integrations, and workloads without compromising reliability or response quality.' },
+    ],
+  },
+  services: {
+    title: 'Types of Generative AI Solutions We Build',
+    description: 'At MyCloudPulse, we develop a wide range of generative AI applications tailored to different business needs.',
+    items: [
+      { title: 'AI Chatbots and Virtual Assistants', description: 'We build conversational assistants that understand context, connect with approved knowledge sources, support multiple languages, and guide customers or employees through complete tasks.' },
+      { title: 'AI Content Generation Platforms', description: 'Create governed platforms for producing marketing copy, blogs, emails, product content, and documentation at scale while maintaining brand guidelines and editorial oversight.' },
+      { title: 'AI Copilots and Productivity Tools', description: 'Embed role-specific copilots into business workflows to support writing, coding, research, analysis, planning, and knowledge retrieval without forcing users to switch tools.' },
+      { title: 'Image and Media Generation Systems', description: 'Develop controlled generation workflows for product imagery, campaign visuals, design concepts, and media variations with reusable prompts, approvals, and brand safeguards.' },
+      { title: 'Code Generation Systems', description: 'Build secure coding assistants that generate, explain, review, test, and optimize code while aligning outputs with your architecture, standards, and development practices.' },
+      { title: 'Generative AI for Business Automation', description: 'Combine generative models with enterprise data and workflow systems to draft reports, process requests, coordinate actions, and support faster operational decisions.' },
+    ],
+  },
+  features: {
+    title: 'Core Features of Generative AI Applications',
+    description: 'Successful generative AI applications include several advanced capabilities.',
+    items: [
+      { title: 'Natural Language Understanding', description: 'Interpret conversational language, intent, entities, and nuanced requests so users can interact naturally and receive clear, human-like responses.' },
+      { title: 'Context Awareness', description: 'Maintain relevant conversation and task context across interactions, enabling the application to produce coherent outputs and avoid repeatedly requesting the same information.' },
+      { title: 'Multimodal Capabilities', description: 'Process and generate combinations of text, images, audio, documents, and structured data to support richer workflows and more accessible user experiences.' },
+      { title: 'Custom Knowledge Integration', description: 'Connect models with authorized enterprise documents, databases, APIs, and knowledge bases so responses remain grounded in current, business-specific information.' },
+      { title: 'Personalization', description: 'Adapt responses, recommendations, tone, and workflows using user permissions, preferences, behavior, and relevant interaction history.' },
+      { title: 'Scalability', description: 'Use resilient cloud architecture, caching, model routing, and observability to support growing workloads while maintaining dependable performance and cost visibility.' },
+    ],
+  },
+  process: {
+    title: 'Our Generative AI Development Process',
+    description: 'At MyCloudPulse, we follow a structured approach to generative AI development.',
+    items: [
+      { title: 'Use Case Identification', description: 'We evaluate business goals, user needs, available data, risk, and expected value to prioritize practical generative AI opportunities.' },
+      { title: 'Data Collection and Preparation', description: 'Relevant data is collected, cleaned, structured, secured, and prepared for retrieval, evaluation, training, or fine-tuning workflows.' },
+      { title: 'Model Selection', description: 'We compare suitable LLMs, diffusion models, and other architectures based on quality, latency, privacy, integration, and operating-cost requirements.' },
+      { title: 'Model Fine-Tuning', description: 'Models are adapted with domain examples, prompting strategies, retrieval pipelines, or fine-tuning to improve accuracy and business relevance.' },
+      { title: 'Application Development', description: 'We integrate the selected models into intuitive applications with reliable APIs, permissions, workflows, guardrails, and enterprise system connections.' },
+      { title: 'Testing and Optimization', description: 'Outputs are evaluated for accuracy, safety, relevance, latency, and consistency before prompts, models, retrieval, and infrastructure are optimized.' },
+      { title: 'Deployment and Monitoring', description: 'The solution is released through secure infrastructure with monitoring for quality, usage, cost, failures, and opportunities for continuous improvement.' },
+    ],
+  },
+  technologies: {
+    title: 'Technologies and Frameworks We Use',
+    description: 'Our generative AI development team uses advanced AI frameworks and technologies.',
+    groups: [
+      { title: 'AI Frameworks', items: ['PyTorch', 'TensorFlow', 'Hugging Face', 'LangChain', 'LlamaIndex'] },
+      { title: 'Large Language Models', items: ['GPT models', 'LLaMA models', 'Claude models'] },
+      { title: 'Image Generation Models', items: ['Stable Diffusion', 'DALL·E', 'Midjourney-style models'] },
+      { title: 'Vector Databases', items: ['Pinecone', 'Weaviate', 'FAISS'] },
+      { title: 'Cloud Platforms', items: ['AWS', 'Google Cloud', 'Microsoft Azure'] },
+      { title: 'MLOps Tools', items: ['MLflow', 'Kubernetes', 'Docker'] },
+    ],
+  },
+  industries: {
+    title: 'Industries Leveraging Generative AI',
+    description: 'From content and code to care and commerce, generative AI helps teams move faster with smarter, more personalized outcomes.',
+    items: [
+      { name: 'Marketing and Media', description: 'Create campaign concepts, channel copy, creative variations, and brand-safe assets with faster turnaround and clearer approvals.', icon: '/images/pulseAi/generative-ai-development/marketing.svg' },
+      { name: 'Software Development', description: 'Speed up coding, documentation, testing, and debugging so engineering teams ship with less friction and more focus.', icon: '/images/pulseAi/generative-ai-development/software.svg' },
+      { name: 'Healthcare', description: 'Support clinical documentation, patient communication, and research summaries while keeping security and compliance in place.', icon: '/images/industries/healthcare.svg' },
+      { name: 'Finance', description: 'Automate report drafting, document analysis, and knowledge access with governance and human review built in.', icon: '/images/industries/finance.svg' },
+      { name: 'Education', description: 'Build adaptive learning materials, tutoring tools, and assessments tailored to different subjects and learner needs.', icon: '/images/industries/education.svg' },
+      { name: 'E-Commerce', description: 'Generate product content, recommendations, and support responses tied to accurate catalog and order data.', icon: '/images/industries/ecommerce.svg' },
+    ],
+  },
+  why: {
+    title: 'Why Choose MyCloudPulse for Generative AI Development',
+    paragraphs: [
+      'Choosing the right AI development partner is crucial for building successful generative AI solutions.',
+      'At MyCloudPulse, we combine AI expertise, modern technology, and business strategy to deliver powerful generative AI applications.',
+    ],
+    items: [
+      { title: 'Generative AI Expertise', description: 'Our specialists combine practical experience in LLMs, retrieval systems, multimodal models, diffusion techniques, evaluation, and modern AI application frameworks.' },
+      { title: 'Custom AI Solutions', description: 'We design each solution around your workflows, users, data, integrations, governance requirements, and measurable business objectives instead of applying a generic template.' },
+      { title: 'Enterprise-Grade Infrastructure', description: 'Solutions are engineered for security, reliability, observability, performance, and controlled scaling across cloud or enterprise deployment environments.' },
+      { title: 'End-to-End Development', description: 'Our team supports strategy, experience design, data preparation, model integration, application engineering, testing, deployment, and ongoing improvement.' },
+      { title: 'Faster Time to Market', description: 'Reusable engineering patterns, focused discovery, and iterative delivery help move validated AI capabilities from concept to production efficiently.' },
+      { title: 'Continuous Optimization', description: 'We monitor quality, usage, latency, cost, and user feedback to continuously improve prompts, retrieval, models, safeguards, and product experiences.' },
+    ],
+  },
+  faqs: [
+    { question: 'What is generative AI development?', answer: 'Generative AI development involves building AI systems capable of generating text, images, audio, code, and other content using machine learning models.' },
+    { question: 'What technologies are used in generative AI?', answer: 'Technologies include large language models, diffusion models, GANs, and transformer-based architectures.' },
+    { question: 'Can generative AI be customized for specific businesses?', answer: 'Yes. Models can be fine-tuned using domain-specific data to improve relevance and accuracy.' },
+    { question: 'How long does generative AI development take?', answer: 'Development timelines typically range from 6 to 16 weeks, depending on complexity.' },
+    { question: 'What are common generative AI applications?', answer: 'Popular applications include AI chatbots, content generation tools, coding assistants, and image generation systems.' },
+    { question: 'Is generative AI secure for enterprise use?', answer: 'Yes. With proper infrastructure, data security, and compliance measures, generative AI can be safely used in enterprise environments.' },
+  ],
+  conclusion: {
+    title: 'Transform Your Business with Generative AI',
+    paragraphs: [
+      'Build generative AI solutions that automate workflows, create smarter experiences, and open new paths for growth.',
+    ],
+  },
+} as const;

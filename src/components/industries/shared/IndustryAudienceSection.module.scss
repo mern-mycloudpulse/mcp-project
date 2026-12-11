@@ -1,0 +1,71 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 88px;
+  padding: 16px;
+  border: 1px solid #dce8f6;
+  border-radius: 14px;
+  background: #fff;
+  transition: border-color .2s ease, background .2s ease;
+
+  h3 {
+    min-width: 0;
+    text-align: left;
+    margin: 0;
+    color: #142a43;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+}
+
+.iconBadge {
+  display: grid;
+  flex: 0 0 40px;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #eff6ff;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  color: #2563eb;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    border-color: #a6c9f4;
+    background: #f8fbff;
+  }
+}
+
+@media (max-width: 1024px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+  .grid { grid-template-columns: 1fr; gap: 10px; }
+  .card { gap: 10px; min-height: 68px; padding: 12px 14px; }
+  .card h3 { font-size: 14px; }
+  .iconBadge { flex-basis: 32px; width: 32px; height: 32px; border-radius: 8px; }
+  .icon { width: 20px; height: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+}

@@ -1,0 +1,133 @@
+.toc {
+  position: fixed;
+  top: 50%;
+  right: 22px;
+  z-index: 40;
+  transform: translateY(-50%);
+  pointer-events: auto;
+}
+
+.toc ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  min-height: 0;
+  padding: 2px 0;
+  color: $ink;
+  text-decoration: none;
+  background: transparent;
+  border-radius: 8px;
+  transition: background 0.2s ease, color 0.2s ease, gap 0.2s ease, padding 0.2s ease;
+}
+
+.label {
+  position: absolute;
+  right: 30px;
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  white-space: nowrap;
+  font-size: 0.84rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  transition: max-width 0.24s ease, opacity 0.18s ease;
+}
+
+.active .label {
+  font-weight: 500;
+}
+
+.dash {
+  width: 18px;
+  height: 3px;
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: #475569;
+  opacity: 0.4;
+  transition: width 0.2s ease, background 0.2s ease, opacity 0.2s ease;
+}
+
+.active .dash {
+  width: 28px;
+  background: $blue;
+  opacity: 0.7;
+}
+
+.open ul {
+  align-items: stretch;
+  gap: 2px;
+  min-width: 210px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.16);
+}
+
+.open a {
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 7px 8px;
+}
+
+.open .label,
+.open .dash {
+  opacity: 1;
+}
+
+.open .label {
+  position: static;
+  max-width: 160px;
+}
+
+.open a:hover,
+.open a:focus-visible {
+  color: $blue;
+  background: #eef2ff;
+
+  .dash {
+    width: 28px;
+    background: $blue;
+  }
+}
+
+.toc a:focus-visible {
+  outline: 2px solid $blue;
+  outline-offset: 2px;
+}
+
+@media (max-width: 720px) {
+  .toc {
+    right: 10px;
+  }
+
+  .open ul {
+    min-width: 176px;
+  }
+
+  .open .label {
+    max-width: 124px;
+    font-size: 0.78rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .label,
+  .dash,
+  .toc a {
+    transition: none;
+  }
+}

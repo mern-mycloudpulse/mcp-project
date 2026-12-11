@@ -1,0 +1,273 @@
+import { digitalCategoryClosingImage } from './assets';
+import { digitalClosing, heroDescriptionParagraphs } from './sharedUiCopy';
+import type { DigitalGrowthContent } from './types';
+
+const heroLead =
+  'Reach the right audience and grow your business. MyCloudPulse plans SEO, paid advertising, social media, content, and brand work around the way your customers actually decide.';
+
+export const digitalMarketingPage: DigitalGrowthContent = {
+  path: '/digital',
+  seoTitle: 'Digital Marketing Services',
+  seoDescription:
+    'MyCloudPulse helps businesses strengthen their digital presence through SEO, paid advertising, social media, content, and brand-focused marketing strategies.',
+  showClientLogos: true,
+  showRelated: false,
+  showSupplemental: false,
+  showTestimonials: true,
+  compactSpacing: true,
+  testimonialHeading: 'Client testimonials',
+  faqIntro: { eyebrow: 'FAQs', title: 'Frequently Asked Questions', description: '', showCta: false },
+  hero: {
+    eyebrow: 'Explore digital growth',
+    title: 'Build Your Digital Presence',
+    description: heroLead,
+    descriptionParagraphs: heroDescriptionParagraphs('Digital Marketing Services', heroLead),
+    cta: 'Talk to our digital marketing experts',
+    posterImage: '/images/digital/landing/hero.webp',
+    backgroundImage: '/images/digital/landing/hero.webp',
+    // Keep the robot/interface on the visible side under the dark text overlay.
+    backgroundPosition: '72% center',
+  },
+  intro: {
+    eyebrow: 'Connected strategy',
+    title: 'Grow your business with one digital marketing plan',
+    paragraphs: [
+      'Customers search, compare, discover, engage, and decide online. A strong digital presence keeps your business visible on the channels that matter and puts the right message in front of the right audience.',
+      'MyCloudPulse provides end-to-end digital marketing services designed to improve online visibility, attract relevant audiences, generate leads, support conversions, and build a stronger brand presence.',
+    ],
+    image: '/images/digital/landing/grow-your-business-digital-marketing-hero.webp',
+    imageAlt: 'Global digital marketing reach across search, social, and paid channels',
+  },
+  groups: [
+    {
+      eyebrow: 'Services',
+      title: 'Our digital marketing services',
+      lead: 'Choose a channel, or combine them. Each service is built to support the same business goals.',
+      variant: 'cards',
+      columns: 2,
+      items: [
+        {
+          title: 'Search Engine Optimization',
+          text: 'Improve visibility in search results and attract relevant organic traffic through keyword research, on-page optimization, technical improvements, content, and ongoing analysis.',
+          href: '/digital/search-engine-optimization',
+          points: ['Keyword research', 'On-page SEO', 'Technical SEO', 'Content optimization', 'Search performance', 'SEO analysis'],
+        },
+        {
+          title: 'Off Page SEO',
+          text: 'Strengthen authority and search presence through relevant off-page activity, link-building opportunities, digital outreach, and other optimization work.',
+          href: '/digital/off-page-seo',
+          points: ['Link building', 'Brand mentions', 'Citations', 'Outreach'],
+        },
+        {
+          title: 'Social Media Marketing',
+          text: 'Build visibility and engagement on the platforms your audience already uses, through content, campaign management, and ongoing optimization.',
+          href: '/digital/social-media-marketing',
+          points: ['Content', 'Community', 'Paid social', 'Reporting'],
+        },
+        {
+          title: 'Brand Management',
+          text: 'Create a consistent and recognizable presence through clear messaging, content, audience communication, and coordinated experiences across digital channels.',
+          href: '/digital/brand-management',
+          points: ['Identity', 'Messaging', 'Communication', 'Advocacy'],
+        },
+      ],
+    },
+    {
+      eyebrow: 'Paid media',
+      title: 'Paid advertising and ads management',
+      lead: 'Reach potential customers sooner with campaigns built for traffic, leads, sales, app promotion, or brand awareness. The platform follows the audience, the goal, the budget, and the outcome you need.',
+      variant: 'cards',
+      columns: 2,
+      tone: 'soft',
+      items: [
+        {
+          title: 'Google Ads',
+          text: 'Connect with people who are already searching for what you sell.',
+          href: '/digital/ppc-management',
+          points: ['Search ads', 'Display ads', 'Shopping ads', 'Remarketing', 'Keyword research', 'Ad copy and creative', 'Campaign management', 'Bid and budget optimization', 'Conversion tracking'],
+        },
+        {
+          title: 'Meta Ads',
+          text: 'Reach audiences on Facebook and Instagram with campaigns matched to the action you want.',
+          href: '/digital/ppc-management',
+          points: ['Lead generation', 'Traffic', 'Sales and conversions', 'Engagement', 'Brand awareness', 'Retargeting', 'Image ads', 'Video and Reels', 'Audience targeting', 'Creative testing'],
+        },
+        {
+          title: 'YouTube Ads',
+          text: 'Use video to build awareness, reach relevant audiences, promote an offer, and support visits or conversions.',
+          href: '/digital/ppc-management',
+        },
+        {
+          title: 'Other paid opportunities',
+          text: 'Display, remarketing, shopping, app promotion, social advertising, and lead generation can be added when they fit the brief.',
+          href: '/digital/ppc-management',
+          points: ['Display', 'Remarketing', 'Shopping', 'App promotion', 'Social ads', 'Lead generation'],
+        },
+      ],
+    },
+    {
+      eyebrow: 'Outcomes',
+      title: 'Built around the result you want',
+      lead: 'Every business asks marketing to do a different job. The channel mix follows that job.',
+      variant: 'cards',
+      columns: 3,
+      items: [
+        { title: 'Lead generation', text: 'Attract relevant prospects and guide them toward enquiries, forms, calls, demos, or another conversion.' },
+        { title: 'E-commerce sales', text: 'Support product discovery, site visits, engagement, and campaigns aimed at purchase.' },
+        { title: 'Brand awareness', text: 'Increase visibility so more of the right people discover and recognize the business.' },
+        { title: 'Local business growth', text: 'Improve visibility for businesses that need customers in specific locations.' },
+        { title: 'Website traffic', text: 'Bring relevant visits through organic search, paid advertising, social, and content.' },
+      ],
+    },
+    {
+      eyebrow: 'How we work',
+      title: 'A process that connects research, execution, and improvement',
+      variant: 'process',
+      items: [
+        { title: 'Understanding your business', text: 'We start with the business model, goals, products or services, audience, and the digital presence you already have.' },
+        { title: 'Audience research', text: 'We identify who you need to reach, what they care about, how they search, and which channels they use.' },
+        { title: 'Competitor analysis', text: 'We study how competitors position themselves, where they show up, and where there is room to be clearer.' },
+        { title: 'Digital asset audit', text: 'We review the website, search presence, social profiles, content, and campaigns already in market.' },
+        { title: 'Strategy development', text: 'The plan focuses on the channels and activities most relevant to the goal, not a fixed package.' },
+        { title: 'Campaign setup', text: 'Campaigns, content, targeting, landing pages, and the other pieces required to launch are prepared together.' },
+        { title: 'Launch and monitoring', text: 'Work goes live and is watched for performance and how the audience responds.' },
+        { title: 'Optimization and testing', text: 'Results show what to refine, what to test, and what to stop.' },
+        { title: 'Reporting and growth planning', text: 'Insights become the next set of priorities, not a slide that sits unread.' },
+      ],
+    },
+    {
+      eyebrow: 'Customer journey',
+      title: 'Stay present from first discovery to the next purchase',
+      lead: 'Digital marketing guides people from finding the brand to becoming customers, then staying in the conversation.',
+      variant: 'journey',
+      items: [
+        { title: 'Awareness', text: 'Help people discover the business through search, social, content, and advertising.' },
+        { title: 'Consideration', text: 'Give them useful information, product detail, and experiences that make the choice easier.' },
+        { title: 'Conversion', text: 'Guide interested people toward a purchase, enquiry, booking, registration, or lead.' },
+        { title: 'Retention', text: 'Keep existing customers engaged with relevant communication, content, offers, and touchpoints.' },
+      ],
+    },
+    {
+      eyebrow: 'Content',
+      title: 'Content that supports the wider strategy',
+      lead: 'Content feeds SEO, social, brand communication, paid campaigns, and the pages people land on. The job is useful material that helps someone decide.',
+      variant: 'chips',
+      tone: 'soft',
+      items: [
+        { title: 'Blog posts' },
+        { title: 'Service pages' },
+        { title: 'Product content' },
+        { title: 'Landing pages' },
+        { title: 'Social posts' },
+        { title: 'Carousels' },
+        { title: 'Short-form video' },
+        { title: 'Guides' },
+        { title: 'FAQs' },
+        { title: 'Case studies' },
+        { title: 'Industry resources' },
+      ],
+    },
+    {
+      eyebrow: 'Conversions',
+      title: 'Focus on the action, not only the visit',
+      lead: 'A conversion might be a purchase, lead, enquiry, call, booking, registration, demo request, form, WhatsApp message, or newsletter signup. We look at the full path: audience, discovery, visit, engagement, conversion, customer.',
+      variant: 'chips',
+      items: [
+        { title: 'Purchase' },
+        { title: 'Lead' },
+        { title: 'Enquiry' },
+        { title: 'Phone call' },
+        { title: 'Booking' },
+        { title: 'Registration' },
+        { title: 'Demo request' },
+        { title: 'Form submission' },
+        { title: 'WhatsApp enquiry' },
+        { title: 'Newsletter' },
+      ],
+    },
+    {
+      eyebrow: 'Why MyCloudPulse',
+      title: 'Why teams choose MyCloudPulse for digital marketing',
+      variant: 'why',
+      tone: 'soft',
+      items: [
+        { title: 'Customized strategies', text: 'Plans follow your goals, audience, industry, and the digital setup you already have.' },
+        { title: 'Multiple channels', text: 'SEO, paid advertising, social, content, and brand can be combined instead of run as separate projects.' },
+        { title: 'Data-informed decisions', text: 'Campaign and channel insight shows what is working and where to adjust.' },
+        { title: 'Creative and technical', text: 'Marketing judgment sits next to a technical understanding of sites, tracking, and product.' },
+        { title: 'Transparent communication', text: 'You can see the strategy, the activity, and the improvements as they happen.' },
+        { title: 'Continuous optimization', text: 'Campaigns and content are reviewed and refined from results, not left on the original setup.' },
+        { title: 'Business-focused', text: 'The work stays tied to leads, sales, visibility, engagement, and growth.' },
+      ],
+    },
+    {
+      eyebrow: 'Industries',
+      title: 'Industries we support',
+      lead: 'The strategy and channel mix change with the audience, the competition, the business model, and the objective.',
+      variant: 'chips',
+      items: [
+        { title: 'E-commerce' },
+        { title: 'Healthcare' },
+        { title: 'Education' },
+        { title: 'Real estate' },
+        { title: 'Technology and SaaS' },
+        { title: 'Hospitality' },
+        { title: 'Professional services' },
+        { title: 'Startups' },
+      ],
+    },
+    {
+      eyebrow: 'Platforms',
+      title: 'Tools we work with',
+      lead: 'Campaign management, SEO, advertising, social, and performance tracking use the platforms your team can also inspect.',
+      variant: 'chips',
+      tone: 'soft',
+      items: [
+        { title: 'Google Analytics' },
+        { title: 'Google Search Console' },
+        { title: 'Google Ads' },
+        { title: 'Meta Ads Manager' },
+        { title: 'SEO platforms' },
+        { title: 'Social analytics' },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: 'What digital marketing services does MyCloudPulse provide?',
+      a: 'SEO, Off-Page SEO, PPC and paid advertising, social media marketing, brand management, content strategy, audience research, competitor analysis, analytics, and conversion-focused marketing.',
+    },
+    {
+      q: 'Which digital marketing service is right for my business?',
+      a: 'The right combination depends on your goals, audience, industry, competition, existing digital presence, and the resources available.',
+    },
+    {
+      q: 'Can you manage Google Ads and Meta Ads?',
+      a: 'Yes. Paid campaigns can run on Google Ads and Meta Ads, along with other relevant advertising channels when they fit the requirement.',
+    },
+    {
+      q: 'Can you manage multiple digital marketing channels?',
+      a: 'Yes. SEO, paid advertising, social media, content, and brand management can be combined into one approach.',
+    },
+    {
+      q: 'How long does it take to see results?',
+      a: 'The timeline depends on the service, competition, industry, website condition, and campaign objectives. Campaigns and strategies are reviewed and optimized continuously.',
+    },
+    {
+      q: 'How do you measure success?',
+      a: 'Metrics follow the objective. That can include traffic, clicks, engagement, leads, conversions, sales, and other performance indicators that match the campaign.',
+    },
+    {
+      q: 'Can you work with an existing marketing team?',
+      a: 'Yes. Activity can be planned and managed alongside an internal team.',
+    },
+    {
+      q: 'Can you guarantee Google rankings?',
+      a: 'No. Rankings depend on many factors and cannot be guaranteed. The work applies sound SEO practice, monitors performance, and keeps improving the strategy.',
+    },
+  ],
+  closing: digitalClosing(
+    'Team planning a digital marketing campaign around a laptop',
+    digitalCategoryClosingImage,
+  ),
+};

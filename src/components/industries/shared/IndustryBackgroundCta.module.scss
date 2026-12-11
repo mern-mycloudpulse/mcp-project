@@ -1,0 +1,307 @@
+.panel { min-height: 380px; }
+
+.panel .copy { gap: 16px; padding-block: 36px; }
+
+@media (max-width: 860px) {
+  .panel { min-height: 0; }
+  .panel .copy { width: 100%; padding-block: 30px; }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .panel .copy { width: 50%; }
+  .panel .media img { object-position: right center; }
+}
+
+@media (max-width: 600px) {
+  .panel.panel {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+    background: #08162b;
+    border-radius: 24px;
+  }
+
+  .panel.panel .media {
+    position: relative;
+    inset: auto;
+    order: 0;
+    width: 100%;
+    height: clamp(220px, 65vw, 300px);
+    min-height: 0;
+    flex-shrink: 0;
+
+    img { object-fit: contain; object-position: center bottom; transform: none; }
+    &::before { display: none; }
+    &::after {
+      display: block;
+      height: 38%;
+      background: linear-gradient(to bottom, rgba(8, 22, 43, 0), #08162b);
+    }
+  }
+
+  .panel.panel .copy {
+    order: 1;
+    width: 100%;
+    padding: 28px 24px 32px;
+    background: #08162b;
+
+    a { min-width: 0; max-width: 100%; white-space: normal; text-align: center; }
+  }
+}
+
+// Shared CTA layout across industry pages.
+.panel.panel.artwork {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 32px;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: stretch;
+  background: #08162b;
+
+  .copy {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 36px clamp(24px, 4vw, 56px);
+    background: transparent;
+  }
+
+  .media {
+    position: relative;
+    z-index: 2;
+    inset: auto;
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+    box-sizing: border-box;
+    padding: 10px 10px 0 0;
+
+    img {
+      object-fit: contain;
+      object-position: right center;
+      transform: none;
+    }
+
+    &::before, &::after { display: none; }
+  }
+}
+
+.frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.image {
+  object-fit: contain;
+  object-position: right center;
+  transform: none;
+}
+
+.bottomGradient {
+  position: absolute;
+  inset: auto 0 0 0;
+  width: 100%;
+  height: 90px;
+  max-height: 42%;
+  background: linear-gradient(180deg, rgba(8, 22, 43, 0) 0%, rgba(8, 22, 43, 0.45) 40%, rgba(8, 22, 43, 0.92) 80%, #08162b 100%);
+  pointer-events: none;
+  z-index: 2;
+  display: none;
+}
+
+.bgDecor {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.circleTopLeft {
+  position: absolute;
+  top: -120px;
+  left: -120px;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.45) 0%, rgba(37, 99, 235, 0.16) 50%, transparent 75%);
+  filter: blur(50px);
+  pointer-events: none;
+  animation: ctaPulse 8s ease-in-out infinite;
+}
+
+.circleBottomRight {
+  position: absolute;
+  bottom: -130px;
+  right: -90px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.38) 0%, rgba(37, 99, 235, 0.18) 48%, transparent 75%);
+  filter: blur(55px);
+  pointer-events: none;
+  animation: ctaPulse 8s ease-in-out infinite 4s;
+}
+
+.bubbleOne {
+  position: absolute;
+  top: 22%;
+  left: 42%;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.08), rgba(96, 165, 250, 0.12) 60%, transparent 80%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 20px rgba(96, 165, 250, 0.15), 0 0 25px rgba(37, 99, 235, 0.1);
+  pointer-events: none;
+  animation: ctaFloat 7s ease-in-out infinite;
+}
+
+.bubbleTwo {
+  position: absolute;
+  bottom: 16%;
+  left: 10%;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.07), rgba(56, 189, 248, 0.1) 60%, transparent 85%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: inset 0 0 15px rgba(56, 189, 248, 0.12);
+  pointer-events: none;
+  animation: ctaFloat 9s ease-in-out infinite 1.5s;
+}
+
+.bubbleThree {
+  position: absolute;
+  top: 14%;
+  right: 14%;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.06), rgba(99, 102, 241, 0.1) 65%, transparent 85%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 0 18px rgba(99, 102, 241, 0.1);
+  pointer-events: none;
+  animation: ctaFloat 8s ease-in-out infinite 3s;
+}
+
+@keyframes ctaPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes ctaFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 860px) {
+  .panel.panel.artwork {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+    border-radius: 24px;
+
+    .media {
+      order: 0;
+      width: 100%;
+      max-width: 100%;
+      height: clamp(230px, 60vw, 320px);
+      min-height: 0;
+      margin-inline: auto;
+      box-sizing: border-box;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      img,
+      .image {
+        object-fit: contain !important;
+        object-position: center bottom !important;
+      }
+    }
+
+    .bottomGradient {
+      display: block;
+    }
+
+    .copy {
+      order: 1;
+      width: 100%;
+      padding: 28px 24px 32px;
+
+      a {
+        min-width: 0;
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .panel.panel.artwork {
+    .media {
+      height: clamp(220px, 65vw, 300px);
+      padding: 0;
+
+      img,
+      .image {
+        object-fit: contain !important;
+        object-position: center bottom !important;
+      }
+    }
+
+    .copy {
+      padding: 28px 20px 32px;
+    }
+  }
+
+  .circleTopLeft {
+    width: 250px;
+    height: 250px;
+    top: -80px;
+    left: -80px;
+  }
+
+  .circleBottomRight {
+    width: 260px;
+    height: 260px;
+    bottom: -80px;
+    right: -60px;
+  }
+
+  .bubbleOne {
+    display: none;
+  }
+
+  .bubbleThree {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .circleTopLeft,
+  .circleBottomRight,
+  .bubbleOne,
+  .bubbleTwo,
+  .bubbleThree {
+    animation: none;
+  }
+}

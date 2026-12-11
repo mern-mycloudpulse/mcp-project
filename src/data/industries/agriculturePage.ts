@@ -1,0 +1,63 @@
+import { createStandardIndustryPage } from './createStandardIndustryPage';
+
+const asset = (name: string) => `/images/industries/agriculture/${name}`;
+
+export const agriculturePage = createStandardIndustryPage({
+  slug: 'agriculture-software-development-services', menuLabel: 'Agriculture', name: 'Agriculture',
+  heroTitle: 'Agriculture Software Development',
+  heroDescription: 'Connect farming, livestock, supply chains, and field operations through agriculture software built for your business. Give farmers, managers, and field teams practical tools to plan, monitor, and manage resources from one platform.',
+  heroCta: 'Discuss Your Agriculture Project',
+  image: asset('build-your-agriculture-platform-with-mycloudpulse.webp'),
+  imageAlt: 'Agriculture software platform for farming, livestock, and field operations',
+  introImage: asset('build-your-agriculture-platform-with-mycloudpulse.webp'),
+  introImageAlt: 'Build Your Agriculture Platform with MyCloudPulse',
+  customerImage: asset('agriculture-platform-features.webp'),
+  customerImageAlt: 'Agriculture platform features',
+  securityImage: asset('hire-your-developer.webp'),
+  securityImageAlt: 'Hire your agriculture software developer',
+  closeImage: asset('build-your-agriculture-solution-with-mycloudpulse.webp'),
+  closeImageAlt: 'Build Your Agriculture Solution with MyCloudPulse',
+  servicesCta: {
+    image: asset('ready-to-build-your-agriculture-solution.webp'),
+    imageAlt: 'Ready to Build Your Agriculture Solution',
+  },
+  introTitle: 'Build Your Agriculture Platform with MyCloudPulse',
+  introDescription: 'MyCloudPulse develops agriculture software for farmers, agribusinesses, livestock enterprises, food suppliers, and agriculture organizations. We bring farm management, crop monitoring, inventory, supply-chain tracking, weather data, IoT sensors, and analytics into connected systems tailored to your operations and scale.',
+  context: 'your crops, livestock, fields, supply chains, and operating model',
+  servicesTitle: 'Agriculture Software Development Services',
+  services: [
+    { title: 'Farm Management Software', description: 'Give farmers a centralized platform to track daily activities including crop planning, field records, workers, inventory, equipment, expenses, and production.', image: asset('farm-management-software.webp'), imageAlt: 'Farm Management Software' },
+    { title: 'Crop Monitoring Systems', description: 'Track crop status, soil conditions, moisture, weather, and pest observations through manual entry or connected sensors, satellites, and drones.', image: asset('crop-monitoring-systems.webp'), imageAlt: 'Crop Monitoring Systems' },
+    { title: 'Supply Chain Management Software', description: 'Link production, storage, transportation, distribution, and traceability to give better visibility across the agricultural supply chain.', image: asset('supply-chain-management-software.webp'), imageAlt: 'Supply Chain Management Software' },
+    { title: 'Weather Forecasting and Analytics', description: 'Integrate weather data into the agricultural platform so teams can view current conditions, forecasts, historical patterns, and relevant alerts.', image: asset('weather-forecasting-and-analytics.webp'), imageAlt: 'Weather Forecasting and Analytics' },
+    { title: 'Agricultural Data Analytics', description: 'Consolidate farm data from sensors, equipment, weather services, and financial records into actionable reports and dashboards.', image: asset('agricultural-data-analytics.webp'), imageAlt: 'Agricultural Data Analytics' },
+    { title: 'Irrigation Management Systems', description: 'Use soil, weather, and crop data to plan, schedule, and monitor irrigation activities and water consumption.', image: asset('irrigation-management-systems.webp'), imageAlt: 'Irrigation Management Systems' },
+  ],
+  solutionsTitle: 'Agriculture Solutions We Build',
+  solutions: [
+    { title: 'Farm Management Systems', description: 'Centralize farm operations including fields, crops, tasks, employees, equipment, inventory, expenses, and production data with dashboards and reports.', image: '', imageAlt: '' },
+    { title: 'Supply Chain and Food Security Solutions', description: 'Follow agricultural products from production to storage, transport, processing, and distribution with traceability and compliance records.', image: '', imageAlt: '' },
+    { title: 'Smart IoT Sensor Solutions', description: 'Gather real-time field information from sensors monitoring soil moisture, temperature, humidity, water levels, environmental conditions, and equipment status.', image: '', imageAlt: '' },
+    { title: 'Precision Agriculture Platforms', description: 'Enable field mapping, soil analysis, crop monitoring, variable-rate planning, sensor integration, GPS information, and field-level analytics.', image: '', imageAlt: '' },
+    { title: 'Vertical and Indoor Farming Software', description: 'Monitor growing environments including temperature, humidity, lighting, crop growth, environmental alerts, and production analytics.', image: '', imageAlt: '' },
+  ],
+  platformTitle: 'Agriculture Platform Features',
+  platformFeatures: [
+    { title: 'User and Role Management', description: 'Support access levels for farm owners, managers, workers, accountants, suppliers, and administrators.' },
+    { title: 'Farm and Field Management', description: 'Organize data for multiple farms, fields, plots, and locations by place and activity.' },
+    { title: 'Crop Planning', description: 'Organize planting schedules, harvest dates, field assignments, and related activities in a structured calendar view.' },
+    { title: 'Task Management', description: 'Assign tasks for planting, irrigation, fertilization, inspection, spraying, harvesting, and equipment maintenance.' },
+    { title: 'Inventory Management', description: 'Track seeds, fertilizers, pesticides, equipment, feed, harvested products, packaging materials, and other resources.' },
+  ],
+  toolsTitle: 'Agriculture Apps and Management Tools',
+  tools: [
+    { label: 'Field Worker App', points: ['Assigned tasks', 'Field updates', 'Crop observations', 'Equipment information', 'Inventory requests', 'Activity photos', 'Daily reports'], image: asset('field-worker-app.webp'), imageAlt: 'Agriculture field worker app' },
+    { label: 'Farm Manager Dashboard', points: ['Crop planning', 'Field schedules', 'Worker assignments', 'Equipment tracking', 'Inventory levels', 'Weather information', 'Production reports'], image: asset('farm-manager-dashboard.webp'), imageAlt: 'Agriculture farm manager dashboard' },
+    { label: 'Admin Dashboard', points: ['Users and access roles', 'Platform settings', 'Content and records', 'Notifications', 'Integration settings', 'Usage analytics', 'Reports and audit activity'], image: asset('admin-dashboard.webp'), imageAlt: 'Agriculture admin dashboard' },
+  ],
+  integrations: ['IoT sensors and devices', 'Weather data services', 'GPS and mapping services', 'Equipment telematics', 'ERP systems', 'Accounting software', 'Inventory platforms', 'Drone data services', 'Analytics platforms', 'Cloud storage'],
+  aiCapabilities: ['Crop health analysis', 'Yield prediction assistance', 'Weather pattern analysis', 'Irrigation recommendations', 'Pest and disease detection assistance', 'Resource optimization', 'Equipment maintenance predictions', 'Market trend analysis'],
+  stack: { Mobile: ['Flutter', 'React Native', 'Swift', 'Kotlin'], Frontend: ['React', 'Angular'], Backend: ['Node.js', 'Python', 'Java', '.NET'], Database: ['PostgreSQL', 'MySQL', 'MongoDB'], Cloud: ['AWS', 'Microsoft Azure', 'Google Cloud'], Specialized: ['DASH'] },
+  testDescription: 'We test crop records, inventory movements, task assignments, weather data integration, and sensor synchronization, alongside usability, access permissions, performance, and integration behavior before release.',
+  audiences: ['Farmers and Farm Owners', 'Agribusinesses', 'Livestock Enterprises', 'Food Supply Chain Companies', 'Agricultural Cooperatives', 'Precision Agriculture Businesses', 'Indoor Farming Operators', 'Agricultural Service Providers'],
+});

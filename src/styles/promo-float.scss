@@ -1,0 +1,133 @@
+/* Never show the discount float over contact / thank-you flows. */
+body:has([data-page='contact']),
+body:has([data-page='thank-you']) {
+  .promo-float {
+    display: none !important;
+    pointer-events: none !important;
+  }
+}
+
+.promo-float {
+  --promo-edge-gap: 14px;
+  --promo-size: clamp(96px, 28vw, 144px);
+  position: fixed;
+  z-index: 74;
+  left: max(var(--promo-edge-gap), env(safe-area-inset-left, 0px));
+  bottom: max(
+    env(safe-area-inset-bottom, 0px),
+    calc(var(--cookie-banner-height, 0px) + var(--promo-edge-gap))
+  );
+  width: var(--promo-size);
+  max-width: calc(100vw - (2 * max(var(--promo-edge-gap), env(safe-area-inset-left, 0px))) - 72px);
+  animation: promo-float-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+
+.promo-float-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: #153b82;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.25s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.promo-float-trigger img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.promo-float-trigger:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+.promo-float-trigger:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+.promo-float-close {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  z-index: 2;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #111827;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.promo-float-close:hover {
+  background: #0f172a;
+  transform: scale(1.06);
+}
+
+.promo-float-close:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+@keyframes promo-float-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .promo-float {
+    --promo-edge-gap: 10px;
+    --promo-size: clamp(88px, 26vw, 112px);
+  }
+
+  .promo-float-close {
+    width: 26px;
+    height: 26px;
+    font-size: 16px;
+    top: -6px;
+    right: -6px;
+  }
+}
+
+@media (max-width: 380px) {
+  .promo-float {
+    --promo-size: clamp(80px, 24vw, 96px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .promo-float {
+    animation: none;
+  }
+
+  .promo-float-trigger,
+  .promo-float-close {
+    transition: none;
+  }
+
+  .promo-float-trigger:hover,
+  .promo-float-close:hover {
+    transform: none;
+  }
+}

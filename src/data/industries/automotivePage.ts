@@ -1,0 +1,63 @@
+import { createStandardIndustryPage } from './createStandardIndustryPage';
+
+const asset = (name: string) => `/images/industries/automotive/${name}`;
+
+export const automotivePage = createStandardIndustryPage({
+  slug: 'automotive-software-development-services', menuLabel: 'Automotive', name: 'Automotive',
+  heroTitle: 'Automotive Software Development',
+  heroDescription: 'Build software for connected vehicles, dealerships, fleets, EV charging, and mobility platforms. Our automotive solutions bring vehicle data, customer experiences, operations, and enterprise systems together around the way your business operates.',
+  heroCta: 'Discuss Your Automotive Project',
+  image: asset('build-your-automotive-platform-with-mycloudpulse.webp'),
+  imageAlt: 'Automotive software for connected vehicles, dealerships, fleets, and EV charging',
+  introImage: asset('build-your-automotive-platform-with-mycloudpulse.webp'),
+  introImageAlt: 'Build Your Automotive Platform with MyCloudPulse',
+  customerImage: asset('automotive-platform-features.webp'),
+  customerImageAlt: 'Automotive platform features',
+  securityImage: asset('hire-your-developer.webp'),
+  securityImageAlt: 'Hire your automotive software developer',
+  closeImage: asset('build-your-automotive-solution-with-mycloudpulse-cta-2.webp'),
+  closeImageAlt: 'Build Your Automotive Solution with MyCloudPulse',
+  servicesCta: {
+    image: asset('ready-to-build-your-automotive-solution-cta-1.webp'),
+    imageAlt: 'Ready to Build Your Automotive Solution',
+  },
+  introTitle: 'Build Your Automotive Platform with MyCloudPulse',
+  introDescription: 'MyCloudPulse develops automotive software for manufacturers, dealerships, fleet operators, EV businesses, rental companies, and mobility providers. We connect vehicle telematics, customer applications, dealer management, service workflows, charging infrastructure, and analytics into platforms tailored to your automotive ecosystem.',
+  context: 'your vehicles, customers, dealers, service operations, and connected systems',
+  servicesTitle: 'Automotive Software Development Services',
+  services: [
+    { title: 'Dealership Management Software', description: 'Bring together leads, customers, inventory, financing, quotations, sales, servicing, parts, and reporting for single and multi-location dealerships.', image: asset('dealership-management-software.webp'), imageAlt: 'Dealership Management Software' },
+    { title: 'Connected Vehicle Software', description: 'Enable vehicles to exchange information with applications and cloud systems for status monitoring, location tracking, diagnostics, and service alerts.', image: asset('connected-vehicle-software.webp'), imageAlt: 'Connected Vehicle Software' },
+    { title: 'Fleet Management Software', description: 'Consolidate vehicle tracking, driver management, route planning, maintenance, fuel monitoring, geofencing, alerts, and fleet analytics.', image: asset('fleet-management-software.webp'), imageAlt: 'Fleet Management Software' },
+    { title: 'Automotive eCommerce Platforms', description: 'Build online platforms for vehicle listings, parts catalogues, accessories, vehicle comparison, payments, and order tracking.', image: asset('automotive-ecommerce-platforms.webp'), imageAlt: 'Automotive eCommerce Platforms' },
+    { title: 'Telematics Software', description: 'Collect, analyze, and present vehicle data including GPS location, speed, engine information, driver behavior, fuel data, and maintenance indicators.', image: asset('telematics-software.webp'), imageAlt: 'Telematics Software' },
+    { title: 'EV Charging Management Software', description: 'Control and monitor charging stations, users, sessions, payments, charger status, pricing, and performance from a centralized platform.', image: asset('ev-charging-management-software.webp'), imageAlt: 'EV Charging Management Software' },
+  ],
+  solutionsTitle: 'Automotive Solutions We Build',
+  solutions: [
+    { title: 'Dealership Management Systems', description: 'Manage leads, sales pipelines, vehicle inventory, quotations, financing, service appointments, parts, and multi-branch reporting.', image: '', imageAlt: '' },
+    { title: 'Connected Vehicle Platforms', description: 'Provide vehicle owners and operators with status monitoring, trip information, diagnostics, remote commands, and service notifications.', image: '', imageAlt: '' },
+    { title: 'Fleet and Logistics Platforms', description: 'Track vehicles, drivers, routes, maintenance schedules, fuel consumption, costs, and fleet performance across operations.', image: '', imageAlt: '' },
+    { title: 'EV and Charging Solutions', description: 'Connect EV customer applications, station discovery, session management, payments, energy monitoring, and administrative dashboards.', image: '', imageAlt: '' },
+    { title: 'Automotive Marketplace Solutions', description: 'Enable discovery, comparison, purchasing, and servicing of vehicles, parts, and accessories through digital platforms.', image: '', imageAlt: '' },
+  ],
+  platformTitle: 'Automotive Platform Features',
+  platformFeatures: [
+    { title: 'Vehicle Information Access', description: 'Present available vehicle status, location, diagnostic data, and service information from compatible connected systems.' },
+    { title: 'Customer and Lead Management', description: 'Organize customer profiles, enquiries, sales activities, and follow-up workflows across dealership and service operations.' },
+    { title: 'Inventory and Parts Management', description: 'Track vehicle inventory, spare parts, accessories, and stock levels with availability, pricing, and supplier information.' },
+    { title: 'Service and Maintenance Workflows', description: 'Schedule service appointments, track repair progress, manage parts requirements, and maintain service history records.' },
+    { title: 'Fleet Monitoring and Analytics', description: 'Provide fleet operators with dashboards showing vehicle locations, utilization, driver performance, costs, and maintenance status.' },
+  ],
+  toolsTitle: 'Automotive Apps and Management Tools',
+  tools: [
+    { label: 'Driver and Customer App', points: ['Vehicle information', 'Trip history', 'Service appointments', 'Navigation', 'Remote commands', 'Charging station discovery', 'Notifications'], image: asset('driver-and-customer-app.webp'), imageAlt: 'Automotive driver and customer app' },
+    { label: 'Dealer and Fleet Dashboard', points: ['Lead management', 'Vehicle inventory', 'Sales pipeline', 'Service scheduling', 'Fleet tracking', 'Driver records', 'Performance reports'], image: asset('dealer-and-fleet-dashboard.webp'), imageAlt: 'Automotive dealer and fleet dashboard' },
+    { label: 'Admin Dashboard', points: ['Users and access roles', 'Platform settings', 'Content and records', 'Notifications', 'Integration settings', 'Usage analytics', 'Reports and audit activity'], image: asset('admin-dashboard.webp'), imageAlt: 'Automotive admin dashboard' },
+  ],
+  integrations: ['Vehicle telematics and OBD systems', 'CRM platforms', 'ERP systems', 'Accounting software', 'Payment gateways', 'Maps and navigation services', 'IoT devices and sensors', 'Charging station APIs', 'Insurance platforms', 'Parts supplier systems'],
+  aiCapabilities: ['Predictive maintenance analysis', 'Vehicle health monitoring', 'Driver behavior analysis', 'Route optimization', 'Demand forecasting', 'Customer engagement insights', 'Fleet utilization analytics', 'Vehicle performance reporting'],
+  stack: { Mobile: ['Flutter', 'React Native', 'Swift', 'Kotlin'], Frontend: ['React', 'Next.js', 'Angular'], Backend: ['Node.js', 'Python', 'Java', '.NET'], Database: ['PostgreSQL', 'MySQL', 'MongoDB'], Cloud: ['Microsoft Azure', 'Google Cloud'], Specialized: ['DASH'] },
+  testDescription: 'We test vehicle data synchronization, inventory management, service scheduling, payment flows, and fleet tracking, alongside usability, access permissions, performance, and integration behavior before release.',
+  audiences: ['Automobile Manufacturers', 'Car Dealerships', 'Fleet Operators', 'EV Companies', 'Car Rental Businesses', 'Automotive Service Centers', 'Mobility Providers', 'Aftermarket Parts Businesses'],
+});

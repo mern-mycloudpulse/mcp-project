@@ -1,0 +1,76 @@
+.grid article.card {
+  position: relative;
+  text-align: left;
+  padding: 28px;
+  border: 1px solid #dbe6f3;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #fff 55%, #f4f8ff);
+  box-shadow: 0 8px 24px rgba(18, 72, 125, .04);
+
+  h3 { margin: 0 0 12px; color: #143456; line-height: 1.35; text-align: left; }
+  p { margin: 0; color: #536780; line-height: 1.75; text-align: left; }
+}
+
+.numberRow {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.number {
+  display: grid;
+  flex: 0 0 68px;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  border: 1px solid #d0e1f8;
+  border-radius: 20px 20px 20px 6px;
+  background: #eaf2ff;
+  color: #2563eb;
+  font-size: 30px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, #b5cdf0, transparent);
+}
+
+@media (hover: hover) {
+  .grid article.card:hover {
+    border-color: #a4c3ee;
+    box-shadow: 0 18px 36px rgba(37, 99, 235, .1);
+
+    .number { background: #2563eb; border-color: #2563eb; color: #fff; }
+  }
+}
+
+@media (max-width: 600px) {
+  .grid article.card { padding: 24px; }
+  .numberRow { margin-bottom: 20px; }
+  .number { flex-basis: 60px; width: 60px; height: 60px; font-size: 27px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .number { transition: none; }
+  .grid article.card:hover { transform: none; }
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr !important;
+  }
+  .grid article.card {
+    grid-column: auto !important;
+  }
+}

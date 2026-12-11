@@ -1,0 +1,39 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5_63)">
+<mask id="mask0_5_63" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+<path d="M512 0H0V512H512V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_5_63)">
+<path d="M235.2 200V222.4M268.8 200V222.4M235.2 289.6V312M268.8 289.6V312M201.6 222.4H285.6C287.806 222.4 289.99 222.835 292.029 223.679C294.067 224.523 295.919 225.761 297.479 227.321C299.039 228.881 300.277 230.733 301.121 232.771C301.965 234.809 302.4 236.994 302.4 239.2C302.4 243.656 300.63 247.929 297.479 251.079C294.328 254.23 290.055 256 285.6 256M285.6 256H201.6M285.6 256C290.055 256 294.328 257.77 297.479 260.921C300.63 264.071 302.4 268.344 302.4 272.8C302.4 277.256 300.63 281.529 297.479 284.679C294.328 287.83 290.055 289.6 285.6 289.6H201.6M223.696 222.4V289.6" stroke="#E6E6E6" stroke-width="9" stroke-linejoin="round"/>
+<path d="M256 344C304.601 344 344 304.601 344 256C344 207.399 304.601 168 256 168C207.399 168 168 207.399 168 256C168 304.601 207.399 344 256 344Z" stroke="white" stroke-width="9" stroke-linejoin="round"/>
+<path d="M144 256H104" stroke="#E6E6E6" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M256 368.001V456.001M208.472 361.449V392.001" stroke="#E6E6E6" stroke-width="9" stroke-linejoin="round"/>
+<path d="M208 424C216.837 424 224 416.837 224 408C224 399.163 216.837 392 208 392C199.163 392 192 399.163 192 408C192 416.837 199.163 424 208 424Z" stroke="#E6E6E6" stroke-width="9" stroke-linejoin="round"/>
+<path d="M320 440C328.837 440 336 432.837 336 424C336 415.163 328.837 408 320 408C311.163 408 304 415.163 304 424C304 432.837 311.163 440 320 440Z" stroke="white" stroke-width="9" stroke-linejoin="round"/>
+<path d="M256 488C264.837 488 272 480.837 272 472C272 463.163 264.837 456 256 456C247.163 456 240 463.163 240 472C240 480.837 247.163 488 256 488Z" stroke="#E6E6E6" stroke-width="9" stroke-linejoin="round"/>
+<path d="M304 360V376L320 392V408" stroke="white" stroke-width="9" stroke-linejoin="round"/>
+<path d="M158.552 303.527L104 303.999L80 319.999H56" stroke="white" stroke-width="9" stroke-linejoin="round"/>
+<path d="M40 336C48.8366 336 56 328.837 56 320C56 311.163 48.8366 304 40 304C31.1634 304 24 311.163 24 320C24 328.837 31.1634 336 40 336Z" stroke="white" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M56 208C64.8366 208 72 200.837 72 192C72 183.163 64.8366 176 56 176C47.1634 176 40 183.163 40 192C40 200.837 47.1634 208 56 208Z" stroke="white" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M88 272C96.8366 272 104 264.837 104 256C104 247.163 96.8366 240 88 240C79.1634 240 72 247.163 72 256C72 264.837 79.1634 272 88 272Z" stroke="#E6E6E6" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M160 208H128L112 192H72" stroke="white" stroke-width="9" stroke-linejoin="round"/>
+<path d="M368 256H400" stroke="white" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M472 200C480.837 200 488 192.837 488 184C488 175.163 480.837 168 472 168C463.163 168 456 175.163 456 184C456 192.837 463.163 200 472 200Z" stroke="#E6E6E6" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M432 336C440.837 336 448 328.837 448 320C448 311.163 440.837 304 432 304C423.163 304 416 311.163 416 320C416 328.837 423.163 336 432 336Z" stroke="#E6E6E6" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M416 272C424.837 272 432 264.837 432 256C432 247.163 424.837 240 416 240C407.163 240 400 247.163 400 256C400 264.837 407.163 272 416 272Z" stroke="white" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M360 304H384L400 320H416" fill="white"/>
+<path d="M360 304H384L400 320H416" stroke="#E6E6E6" stroke-width="9" stroke-linejoin="round"/>
+<path d="M456 184H408L384 208H361.76" stroke="#E6E6E6" stroke-width="9" stroke-linejoin="round"/>
+<path d="M304 56C312.837 56 320 48.8366 320 40C320 31.1634 312.837 24 304 24C295.163 24 288 31.1634 288 40C288 48.8366 295.163 56 304 56Z" stroke="white" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M208 56C216.837 56 224 48.8366 224 40C224 31.1634 216.837 24 208 24C199.163 24 192 31.1634 192 40C192 48.8366 199.163 56 208 56Z" stroke="white" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M256 120C264.837 120 272 112.837 272 104C272 95.1634 264.837 88 256 88C247.163 88 240 95.1634 240 104C240 112.837 247.163 120 256 120Z" stroke="white" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M304 154.784V56M256 144V120M208 56V152" stroke="white" stroke-width="9" stroke-miterlimit="10"/>
+<path d="M256 368C317.856 368 368 317.856 368 256C368 194.144 317.856 144 256 144C194.144 144 144 194.144 144 256C144 317.856 194.144 368 256 368Z" stroke="white" stroke-width="9" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_5_63">
+<rect width="512" height="512" fill="white"/>
+</clipPath>
+</defs>
+</svg>

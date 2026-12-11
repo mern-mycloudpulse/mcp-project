@@ -1,0 +1,48 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  width: min(100% - 40px, 1200px);
+  margin-inline: auto;
+}
+
+.column { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.card { overflow: hidden; border: 1px solid #dce8f6; border-radius: 18px; background: #fff; box-shadow: 0 8px 24px rgba(8, 22, 43, .04); }
+.card.open { border-color: #a6c9f4; background: #f3f8ff; box-shadow: 0 12px 28px rgba(37, 99, 235, .08); }
+.card h3 { margin: 0; }
+.card button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  border: 0;
+  padding: 20px 18px;
+  background: transparent;
+  color: #16365c;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+.card button:focus-visible { outline: 3px solid #2563eb; outline-offset: -4px; border-radius: 16px; }
+.number { flex: none; color: #2563eb; font-size: 20px; }
+.toggle { flex: none; margin-left: auto; color: #2563eb; font-size: 22px; }
+.card p { margin: 0; padding: 0 18px 22px; color: #52657b; font-size: 14.5px; line-height: 1.7; text-align: left; }
+.media { position: relative; width: 100%; min-height: 0; aspect-ratio: 6 / 5; padding-bottom: 10px; box-sizing: content-box; overflow: hidden; border-radius: 24px; background: #edf4fc; }
+.media img { object-fit: cover; }
+
+@media (min-width: 961px) {
+  .media {
+    align-self: stretch;
+    aspect-ratio: auto;
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; max-width: 640px; }
+  .media { order: -1; width: min(100%, 420px); margin-inline: auto; }
+}

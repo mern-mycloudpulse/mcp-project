@@ -1,0 +1,70 @@
+.page :global(.iserve-grid) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.page :global(.iserve-card) { min-height: 150px; }
+
+.need { background: linear-gradient(135deg, #f2f8ff, #fff); }
+.needGrid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: center; gap: 54px; }
+.needGrid > div { grid-column: span 6; }
+.needGrid > div:last-child p { margin-top: 16px; color: #5d7289; }
+.needGrid > div:last-child :global(.btn) { margin-top: 26px; }
+.needVisual { padding: 28px; border: 1px solid #d5e6f8; border-radius: 26px; background: #fff; box-shadow: 0 24px 55px rgba(19,69,120,.1); }
+.needVisual > div { display: grid; place-items: center; min-height: 210px; border-radius: 20px; background: radial-gradient(circle at 50% 30%, #e6f3ff, #bddcff 85%); color: #0d3e71; }
+.needVisual > div span { font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.needVisual > div strong { font-size: 70px; line-height: 1; }
+.needVisual ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 0; margin: 14px 0 0; list-style: none; }
+.needVisual li { padding: 12px; border: 1px solid #dce9f6; border-radius: 11px; background: #f8fbff; color: #345979; font-size: 13px; font-weight: 700; text-align: center; }
+
+.technologies { background: #f5f9ff; }
+.techGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 34px; }
+.techGrid article { display: grid; grid-template-columns: 48px 1fr; gap: 16px; min-width: 0; padding: 22px 0; border-top: 1px solid #d5e4f3; }
+.techGrid article:nth-child(-n + 2) { border-top: 2px solid #aacdf2; }
+.techGrid article > span { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: #e5f1ff; color: #246aca; font-size: 12px; font-weight: 850; }
+.techGrid h3 { margin-bottom: 7px; font-size: 19px; }
+.techGrid p { color: #60758d; font-size: 14px; }
+
+.experience { background: #fff; }
+.experienceGrid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 38px; }
+.experienceGrid > div:first-child { grid-column: span 4; }
+.experienceGrid > div:first-child p { margin-top: 16px; color: #60758d; }
+.experienceCards { grid-column: span 8; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.experienceCards article { min-width: 0; padding: 26px; border: 1px solid #d9e7f6; border-radius: 20px; background: #f8fbff; }
+.experienceCards article > span { color: #2670cd; font-size: 12px; font-weight: 850; }
+.experienceCards h3 { margin: 23px 0 14px; font-size: 19px; }
+.experienceCards p, .experienceCards li { color: #60758d; font-size: 13px; }
+.experienceCards ul { display: grid; gap: 8px; padding-left: 18px; margin-top: 12px; }
+
+.engagement { background: #0b2949; }
+.engagement h2 { color: #fff; }
+.engagementGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.engagementGrid article { min-width: 0; padding: 27px 23px; border: 1px solid rgba(255,255,255,.14); border-radius: 19px; background: rgba(255,255,255,.07); }
+.engagementGrid article > span { color: #83bfff; font-size: 12px; font-weight: 850; }
+.engagementGrid h3 { margin: 24px 0 10px; color: #fff; font-size: 19px; }
+.engagementGrid p { color: #bed2e5; font-size: 14px; }
+
+.insights { background: #f5f9ff; }
+.insightHead { margin-bottom: 36px; text-align: center; }
+.insightList { display: grid; gap: 12px; max-width: 980px; margin: 0 auto; }
+.insightList article { display: grid; grid-template-columns: 62px 1fr; gap: 20px; padding: 23px 26px; border: 1px solid #d9e7f6; border-radius: 17px; background: #fff; }
+.insightList article > span { color: #276fc9; font-size: 13px; font-weight: 850; }
+.insightList h3 { margin-bottom: 6px; font-size: 19px; }
+.insightList p { color: #60758d; font-size: 14px; }
+
+@media (max-width: 1050px) {
+  .page :global(.iserve-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experienceGrid > div:first-child, .experienceCards { grid-column: 1 / -1; }
+  .engagementGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 991px) {
+}
+@media (max-width: 760px) {
+  .needGrid > div { grid-column: 1 / -1; }
+  .page :global(.iserve-grid), .techGrid { grid-template-columns: 1fr; }
+  .techGrid article:nth-child(2) { border-top-width: 1px; }
+  .experienceCards { grid-template-columns: 1fr; }
+}
+@media (max-width: 540px) {
+  .engagementGrid { grid-template-columns: 1fr; }
+  .needVisual { padding: 18px; }
+  .needVisual > div { min-height: 165px; }
+  .needVisual > div strong { font-size: 56px; }
+  .insightList article { grid-template-columns: 42px 1fr; padding: 20px; }
+}

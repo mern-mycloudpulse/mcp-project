@@ -1,0 +1,151 @@
+.page {
+  background: #fff;
+
+  p {
+    text-align: left;
+    text-justify: auto;
+  }
+
+  .sectionHead p,
+  .whyHead p,
+  .benefitHead p {
+    text-align: center;
+  }
+}
+
+.overviewCopy h2 { max-width: 18ch; }
+.overviewVisual { min-width: 0; }
+.overviewVisual img { display: block; width: 100%; height: auto; max-width: 100%; }
+.tagList { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0; }
+.tagList span { padding: 7px 11px; border: 1px solid #d1e3f6; border-radius: 8px; background: #eef6ff; color: #235487; font-size: 12px; font-weight: 700; }
+.architectureList { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 0; margin: 22px 0 0; list-style: none; }
+.architectureList li { position: relative; padding: 12px 13px 12px 36px; border: 1px solid #dce9f7; border-radius: 12px; background: #fff; color: #345875; font-size: 13px; line-height: 1.5; }
+.architectureList li::before { content: '✓'; position: absolute; left: 13px; color: #2670ce; font-weight: 900; }
+
+.services { background: #f5f9ff; }
+.reasons { background: #fff; }
+.benefits { background: #f5f9ff; }
+.features { background: #fff; }
+.benefitHead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 860px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+.benefitHead > h2 { margin: 0; }
+.benefitHead > p { max-width: 72ch; margin: 14px auto 0; }
+.benefitHead :global(.btn) { margin-top: 22px; }
+.benefitGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+.benefitCard {
+  box-sizing: border-box;
+  flex: 0 1 calc((100% - 32px) / 3);
+  min-width: min(100%, 280px);
+  max-width: calc((100% - 32px) / 3);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  border: 1px solid #dce9f7;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(19, 69, 120, .045);
+  text-align: left;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.benefitCard:hover {
+  transform: translateY(-5px);
+  border-color: #b6d4f5;
+  box-shadow: 0 20px 42px rgba(19, 69, 120, .1);
+}
+.benefitCard h3 {
+  margin: 0;
+  color: #102e50;
+  font-size: 18px;
+  line-height: 1.3;
+  text-align: left;
+}
+.benefitCard p {
+  margin: 12px 0 0;
+  color: #60758d;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: left;
+}
+.cardHeading { display: flex; min-width: 0; align-items: center; gap: 14px; }
+.cardHeading h3 { min-width: 0; margin: 0; }
+.benefitIcon {
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #e9f3ff;
+  color: #2169cf;
+}
+.benefitIcon svg { width: 24px; height: 24px; }
+
+.icon { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 14px; background: #e9f3ff; color: #2169cf; }
+.icon svg { width: 26px; height: 26px; }
+.featureGrid { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
+.featureGrid article {
+  position: relative;
+  flex: 0 1 calc((100% - 36px) / 3);
+  min-width: min(100%, 260px);
+  max-width: calc((100% - 36px) / 3);
+  padding: 22px 20px;
+  border: 1px solid #dce9f7;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 13px 32px rgba(19, 69, 120, .04);
+  text-align: left;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+.featureGrid article:hover { transform: translateY(-5px); border-color: #b6d4f5; box-shadow: 0 20px 42px rgba(19, 69, 120, .1); }
+.featureGrid h3 { margin: 0; font-size: 21px; text-align: left; }
+.featureGrid p { margin: 14px 0 0; color: #60758d; font-size: 14px; text-align: left; }
+
+.whyHead { max-width: 860px; margin: 0 auto 36px; text-align: center; }
+.whyHead p { max-width: 72ch; margin: 16px auto 0; color: #5d7289; }
+.valueCard .cardHeading { align-items: center; }
+.valueCard .cardHeading h3 { margin: 0; }
+.valueCard > p { margin-top: 17px; }
+.techGrid article.techCard { align-items: start; min-height: 145px; }
+.techCard h3 { margin-bottom: 7px; }
+.techCard p { color: #60758d; font-size: 12px; line-height: 1.55; }
+.faq { background: #fff; }
+.faqIntro { margin-top: 17px; color: #60758d; }
+
+@media (max-width: 1050px) {
+  .benefitCard { flex-basis: calc((100% - 16px) / 2); max-width: calc((100% - 16px) / 2); }
+  .featureGrid article { flex-basis: calc((100% - 18px) / 2); max-width: calc((100% - 18px) / 2); }
+}
+
+@media (max-width: 760px) {
+  .benefitHead { display: flex; max-width: 860px; margin: 0 auto 36px; text-align: center; }
+  .benefitHead :global(.btn) { margin-top: 24px; }
+  .architectureList { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .benefitCard { flex-basis: 100%; max-width: none; padding: 20px; }
+}
+
+@media (max-width: 540px) {
+  .featureGrid article { flex-basis: 100%; max-width: none; padding: 20px; }
+  .benefitHead :global(.btn) { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .benefitCard,
+  .featureGrid article { transition: none; }
+  .benefitCard:hover,
+  .featureGrid article:hover { transform: none; }
+}

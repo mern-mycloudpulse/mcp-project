@@ -1,0 +1,211 @@
+.page {
+  --nf-blue: #2563eb;
+  --nf-navy: #0b1220;
+  --nf-copy: #52627a;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: calc(100vh - 78px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(110px, 14vw, 150px) 0 clamp(64px, 9vw, 110px);
+  color: var(--nf-navy);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(37, 99, 235, 0.16), transparent 34%),
+    radial-gradient(circle at 88% 12%, rgba(14, 165, 233, 0.14), transparent 30%),
+    radial-gradient(circle at 70% 88%, rgba(37, 99, 235, 0.1), transparent 36%),
+    linear-gradient(160deg, #f7fbff 0%, #eef5ff 48%, #f8fbff 100%);
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: linear-gradient(180deg, #000 0%, #000 72%, transparent 100%);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  opacity: 0.55;
+  animation: nfDrift 12s ease-in-out infinite;
+}
+
+.orbA {
+  width: clamp(160px, 22vw, 280px);
+  height: clamp(160px, 22vw, 280px);
+  top: 12%;
+  left: 8%;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.28), transparent 68%);
+}
+
+.orbB {
+  width: clamp(180px, 26vw, 340px);
+  height: clamp(180px, 26vw, 340px);
+  right: 6%;
+  bottom: 10%;
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.24), transparent 70%);
+  animation-delay: -4s;
+  animation-duration: 15s;
+}
+
+.inner {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: nfRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: clamp(150px, 28vw, 220px);
+  margin-bottom: 8px;
+}
+
+.code {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: rgba(37, 99, 235, 0.1);
+  font-size: clamp(7rem, 22vw, 12rem);
+  font-weight: 800;
+  letter-spacing: -0.08em;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+  animation: nfFloat 5.5s ease-in-out infinite;
+}
+
+.brand {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--nf-blue);
+  font-size: clamp(1.85rem, 4.6vw, 2.65rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.title {
+  position: relative;
+  z-index: 1;
+  margin: 10px 0 0;
+  max-width: none !important;
+  color: var(--nf-navy);
+  font-size: clamp(1.85rem, 4.2vw, 2.75rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.lead {
+  margin: 18px auto 0;
+  max-width: 42ch;
+  color: var(--nf-copy);
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.7;
+  text-align: center !important;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 18px;
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(37, 99, 235, 0.12);
+  width: min(100%, 520px);
+}
+
+.link {
+  color: var(--nf-copy);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  transition: color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--nf-blue);
+  }
+}
+
+@keyframes nfRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nfFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes nfDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inner,
+  .code,
+  .orb {
+    animation: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .actions {
+    width: 100%;
+  }
+
+  .actions :global(.btn),
+  .actions :global(.btn-ghost) {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,217 @@
+.stack {
+  width: 100%;
+  min-width: 0;
+}
+
+.tabBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dce5f0;
+}
+
+.scrollButton {
+  flex: 0 0 44px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #d7e2ef;
+  border-radius: 50%;
+  background: #fff;
+  color: #17385d;
+  cursor: pointer;
+  &:hover:not(:disabled) { background: #e5effb; border-color: #2875cd; }
+  &:disabled { opacity: .35; cursor: default; }
+}
+
+.tabViewport {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    bottom: 0;
+    width: 26px;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  &::before {
+    left: 0;
+    background: linear-gradient(to right, #fff, rgba(255, 255, 255, 0));
+  }
+
+  &::after {
+    right: 0;
+    background: linear-gradient(to left, #fff, rgba(255, 255, 255, 0));
+  }
+
+  &[data-shadow-left='true']::before,
+  &[data-shadow-right='true']::after { opacity: 1; }
+}
+
+.tabs {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-wrap: nowrap;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 6px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar { display: none; }
+
+  // Center tabs when they fit; auto margins become zero when the row overflows.
+  button:first-child { margin-inline-start: auto; }
+  button:last-child { margin-inline-end: auto; }
+
+  button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    min-height: 44px;
+    padding: 12px 19px;
+    border: 1px solid #d7e2ef;
+    border-radius: 10px;
+    background: #fff;
+    color: #304b6c;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.45;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease, border-color .2s ease;
+
+    &:hover { border-color: #2875cd; color: #175dad; }
+    &[aria-selected='true'] {
+      border-color: #102d50;
+      background: #102d50;
+      color: #fff;
+    }
+  }
+}
+
+.tabs button:focus-visible,
+.scrollButton:focus-visible,
+.panel:focus-visible {
+  outline: 3px solid #398bea;
+  outline-offset: 4px;
+}
+
+.panel { padding: 36px 0 12px; }
+.panel[hidden] { display: none; }
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tile {
+  flex: 0 0 164px;
+  min-width: 0;
+  filter: drop-shadow(0 7px 9px rgba(24, 62, 106, .12));
+  transition: transform .2s ease, filter .2s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    filter: drop-shadow(0 10px 14px rgba(24, 62, 106, .18));
+  }
+}
+
+.hexagon {
+  position: relative;
+  width: 100%;
+  aspect-ratio: .8660254;
+  // A curved SVG mask rounds all six corners and scales with the tile.
+  --hex-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 116'%3E%3Cpath fill='white' d='M55 3.9L95 27.1Q100 30 100 35.8V80.2Q100 86 95 88.9L55 112.1Q50 115 45 112.1L5 88.9Q0 86 0 80.2V35.8Q0 30 5 27.1L45 3.9Q50 1 55 3.9Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--hex-mask) center / 100% 100% no-repeat;
+  mask: var(--hex-mask) center / 100% 100% no-repeat;
+  background: #8eb6e8;
+}
+
+.face {
+  position: absolute;
+  inset: 1px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 30px 16px;
+  -webkit-mask: var(--hex-mask) center / 100% 100% no-repeat;
+  mask: var(--hex-mask) center / 100% 100% no-repeat;
+  background: #fff;
+  text-align: center;
+
+  img { width: 48px; height: 48px; object-fit: contain; }
+  span {
+    max-width: 100%;
+    color: #17385d;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+}
+
+.faceNamesOnly {
+  gap: 0;
+  padding: 26px 14px;
+
+  span {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+}
+
+.tile:hover .hexagon {
+  background: #6f9fde;
+}
+
+@media (max-width: 1024px) {
+  .tabBar { gap: 8px; }
+  .scrollButton {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .tabBar { gap: 6px; }
+  .scrollButton {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+  }
+  .tabs {
+    gap: 8px;
+    button { padding: 10px 12px; font-size: 12px; }
+  }
+  .panel { padding-top: 26px; }
+  .grid { gap: 12px; }
+  .tile { flex-basis: min(140px, calc((100% - 12px) / 2)); }
+  .face {
+    gap: 10px;
+    padding: 24px 12px;
+    img { width: 36px; height: 36px; }
+    span { font-size: 13px; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile, .tabs button { transition: none; }
+  .tile:hover { transform: none; }
+}

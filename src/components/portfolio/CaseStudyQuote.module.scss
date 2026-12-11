@@ -1,0 +1,71 @@
+@use '@/styles/variables' as *;
+
+.quoteSection {
+  position: relative;
+  padding: clamp(3.25rem, 5vw, 4.5rem) 0;
+  background: #ffffff;
+}
+
+.container {
+  width: min(100% - clamp(24px, 4vw, 48px), 1200px);
+  margin-inline: auto;
+}
+
+.quoteCard {
+  background: #ffffff;
+  border: 1px solid #dbe4f5;
+  border-radius: 20px;
+  padding: clamp(2rem, 3.5vw, 2.75rem) clamp(1.5rem, 4vw, 3rem);
+  box-shadow: 0 14px 38px rgba(15, 23, 42, 0.06);
+  text-align: center;
+  max-width: 920px;
+  margin-inline: auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 48px rgba(15, 23, 42, 0.09);
+  }
+}
+
+.quoteLogo {
+  width: 64px;
+  height: auto;
+  margin: 0 auto 1.25rem;
+  display: block;
+  object-fit: contain;
+}
+
+.quoteText {
+  margin: 0;
+  font-size: clamp(1.08rem, 1.35vw, 1.22rem);
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.75;
+  letter-spacing: -0.01em;
+}
+
+.quoteMeta {
+  display: inline-block;
+  margin-top: 1.25rem;
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 600px) {
+  .quoteSection {
+    padding: 2.75rem 0;
+  }
+
+  .quoteCard {
+    padding: 1.5rem 1.25rem;
+    border-radius: 16px;
+  }
+
+  .quoteLogo {
+    width: 52px;
+    margin-bottom: 1rem;
+  }
+}

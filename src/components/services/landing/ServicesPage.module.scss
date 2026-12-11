@@ -1,0 +1,666 @@
+.page {
+  color: #102849;
+  overflow: clip;
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.035em;
+  }
+
+  h2 {
+    color: #0a2749;
+    line-height: 1.12;
+  }
+
+  h3 {
+    color: #102e50;
+    line-height: 1.28;
+  }
+
+  p {
+    line-height: 1.68;
+  }
+
+  :global(.btn) {
+    min-height: 50px;
+    justify-content: center;
+  }
+}
+
+.serviceHero {
+  :global(.service-hero__title) {
+    max-width: 16ch;
+  }
+}
+
+.section {
+  padding: clamp(48px, 7vw, 88px) 0;
+}
+
+.sectionHead {
+  max-width: 640px;
+  margin-bottom: clamp(28px, 4vw, 42px);
+
+  &::before {
+    content: '';
+    display: block;
+    width: 56px;
+    height: 4px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+  }
+
+  h2 {
+    margin: 0;
+    font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  }
+
+  p {
+    margin: 14px 0 0;
+    color: #5c7189;
+    font-size: 1.05rem;
+  }
+}
+
+/* Overview */
+.overview {
+  background:
+    radial-gradient(circle at 92% 12%, rgba(37, 99, 235, 0.07), transparent 40%),
+    #fff;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+}
+
+.splitCopy {
+  min-width: 0;
+
+  &::before {
+    content: '';
+    display: block;
+    width: 56px;
+    height: 4px;
+    margin-bottom: 22px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+  }
+
+  h2 {
+    margin: 0;
+    max-width: 14ch;
+    font-size: clamp(1.7rem, 3.4vw, 2.45rem);
+  }
+
+  p {
+    margin: 20px 0 0;
+    max-width: 42ch;
+    color: #2f4a68;
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+  }
+}
+
+.splitMedia {
+  position: relative;
+  min-width: 0;
+  padding: 0 18px 18px 0;
+}
+
+.splitMedia::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 62%;
+  height: 64%;
+  border-radius: 24px;
+  background: linear-gradient(145deg, rgba(37, 99, 235, 0.18), rgba(56, 189, 248, 0.12));
+}
+
+.splitMedia::after {
+  content: '';
+  position: absolute;
+  top: -22px;
+  left: -18px;
+  width: 110px;
+  height: 110px;
+  background-image: radial-gradient(#9cc4f2 1.6px, transparent 1.7px);
+  background-size: 14px 14px;
+  pointer-events: none;
+}
+
+.splitFrame {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 10px;
+  overflow: hidden;
+  border: 1px solid #d5e5f5;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #eef7ff, #fff);
+  box-shadow: 0 22px 52px rgba(15, 68, 126, 0.14);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+  }
+}
+
+.splitMedia:hover .splitFrame {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 62px rgba(15, 68, 126, 0.18);
+}
+
+/* Service catalog */
+.catalog {
+  background:
+    radial-gradient(circle at 8% 0%, rgba(37, 99, 235, 0.06), transparent 38%),
+    linear-gradient(180deg, #f7fbff 0%, #fff 100%);
+  border-top: 1px solid #e3edf9;
+  scroll-margin-top: 90px;
+}
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.serviceCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 100%;
+  padding: 22px 20px 20px;
+  border: 1px solid #d7e6f6;
+  border-radius: 18px;
+  background: linear-gradient(165deg, #fff 0%, #f6fbff 100%);
+  box-shadow: 0 10px 28px rgba(15, 55, 105, 0.05);
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.45s ease;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: 3px;
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-6px);
+    border-color: #9fc5ef;
+    box-shadow: 0 22px 44px rgba(15, 55, 105, 0.12);
+    outline: none;
+
+    &::after {
+      transform: scaleX(1);
+    }
+
+    .serviceIcon {
+      background: #2563eb;
+      color: #fff;
+      border-color: #2563eb;
+      transform: translateY(-2px) scale(1.04);
+    }
+
+    .serviceLink {
+      color: #1d4ed8;
+      gap: 10px;
+    }
+  }
+}
+
+.serviceIcon {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  border: 1px solid #cfe3fa;
+  background: #edf6ff;
+  color: #2563eb;
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+
+  :global(svg) {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.serviceIndex {
+  position: absolute;
+  top: 20px;
+  right: 18px;
+  color: #b7c9dc;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.serviceCard h3 {
+  margin: 6px 0 0;
+  font-size: 1.15rem;
+}
+
+.serviceCard p {
+  margin: 0;
+  flex: 1;
+  color: #5e728b;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.serviceLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  color: #2563eb;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: color 0.3s ease, gap 0.3s ease;
+}
+
+/* Process */
+.process {
+  background:
+    radial-gradient(circle at 90% 12%, rgba(37, 99, 235, 0.06), transparent 34%),
+    #fff;
+}
+
+.processGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: none;
+}
+
+.processGrid li {
+  position: relative;
+  min-width: 0;
+  padding: 24px 20px 22px;
+  border: 1px solid #dfeaf6;
+  border-radius: 16px;
+  background: linear-gradient(160deg, #fff 0%, #f7fbff 100%);
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.4s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    border-color: #a9cef4;
+    box-shadow: 0 18px 38px rgba(18, 72, 125, 0.1);
+
+    .stepIcon {
+      color: #1d4ed8;
+      transform: scale(1.06);
+    }
+  }
+
+  h3 {
+    margin: 14px 0 8px;
+    font-size: 1.1rem;
+  }
+
+  p {
+    margin: 0;
+    color: #5e728b;
+    font-size: 0.9rem;
+  }
+}
+
+.stepNumber {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #2563eb, #38a0f5);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.stepIcon {
+  display: block;
+  color: #2563eb;
+  transition: color 0.3s ease, transform 0.35s ease;
+
+  :global(svg) {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Why */
+.why {
+  background:
+    radial-gradient(circle at 12% 80%, rgba(56, 189, 248, 0.1), transparent 36%),
+    radial-gradient(circle at 88% 10%, rgba(37, 99, 235, 0.16), transparent 40%),
+    #071b34;
+  color: #d3e3f4;
+}
+
+.whyLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(28px, 4.5vw, 56px);
+}
+
+.whyIntro {
+  position: sticky;
+  top: 110px;
+
+  &::before {
+    content: '';
+    display: block;
+    width: 56px;
+    height: 4px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #38bdf8, #2563eb);
+  }
+
+  h2 {
+    margin: 0;
+    max-width: 12ch;
+    color: #fff;
+    font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+  }
+
+  p {
+    margin: 16px 0 0;
+    color: #c4d6ea;
+    font-size: 1.05rem;
+  }
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.whyGrid li {
+  min-width: 0;
+  padding: 20px 18px;
+  border: 1px solid rgba(172, 211, 255, 0.14);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.35s ease,
+    border-color 0.35s ease;
+
+  &:hover {
+    transform: translateX(6px);
+    border-color: rgba(137, 194, 255, 0.5);
+    background: rgba(255, 255, 255, 0.08);
+
+    .whyIcon {
+      background: #2563eb;
+      color: #fff;
+      border-color: #2563eb;
+    }
+  }
+
+  h3 {
+    margin: 0 0 8px;
+    color: #fff;
+    font-size: 1.05rem;
+  }
+
+  p {
+    margin: 0;
+    color: #b5c9df;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+}
+
+.whyIcon {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(172, 211, 255, 0.2);
+  background: rgba(56, 142, 245, 0.16);
+  color: #89c2ff;
+  transition: background 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+
+  :global(svg) {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+/* Engagement */
+.engagement {
+  background: linear-gradient(135deg, #f8fbff 0%, #fff 50%, #f2f8ff 100%);
+  border-block: 1px solid #e3edf9;
+}
+
+.engageGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.engageGrid li {
+  min-width: 0;
+  padding: 26px 22px;
+  border: 1px solid #dfeaf6;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 8px 24px rgba(18, 72, 125, 0.055);
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.4s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    border-color: #a7ccf5;
+    box-shadow: 0 18px 38px rgba(18, 72, 125, 0.12);
+
+    .engageIcon {
+      background: #2563eb;
+      color: #fff;
+      border-color: #2563eb;
+      transform: scale(1.06);
+    }
+  }
+
+  h3 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+  }
+
+  p {
+    margin: 0;
+    color: #5e728b;
+    font-size: 0.92rem;
+  }
+}
+
+.engageIcon {
+  display: inline-grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  border: 1px solid #cfe3fa;
+  background: #edf6ff;
+  color: #2563eb;
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease;
+
+  :global(svg) {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Entrance motion */
+@media (prefers-reduced-motion: no-preference) {
+  .serviceGrid li,
+  .processGrid li,
+  .whyGrid li,
+  .engageGrid li {
+    animation: riseIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--i, 0) * 55ms);
+  }
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .serviceGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .processGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .whyLayout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .whyIntro {
+    position: static;
+  }
+}
+
+@media (max-width: 860px) {
+  .split {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .splitMedia {
+    order: -1;
+    padding: 0 12px 12px 0;
+    max-width: 560px;
+  }
+
+  .splitMedia::after {
+    width: 80px;
+    height: 80px;
+    top: -14px;
+    left: -10px;
+  }
+
+  .engageGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 44px 0;
+  }
+
+  .sectionHead {
+    margin-bottom: 24px;
+
+    h2 {
+      font-size: 1.55rem;
+    }
+
+    p {
+      font-size: 0.98rem;
+    }
+  }
+
+  .splitCopy h2 {
+    max-width: none;
+    font-size: 1.55rem;
+  }
+
+  .serviceGrid,
+  .processGrid,
+  .whyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceCard {
+    padding: 20px 18px 18px;
+  }
+
+  .serviceCard h3 {
+    font-size: 1.08rem;
+  }
+
+  .whyIntro h2 {
+    max-width: none;
+    font-size: 1.55rem;
+  }
+
+  .whyGrid li:hover,
+  .processGrid li:hover,
+  .serviceCard:hover,
+  .engageGrid li:hover {
+    transform: none;
+  }
+
+  .whyGrid li:hover {
+    transform: none;
+  }
+}

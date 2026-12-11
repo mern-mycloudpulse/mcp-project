@@ -1,0 +1,1074 @@
+/* Digital landing page sections — imported by DigitalPageClient */
+
+/* extracted lines 8898-9251 */
+.dig {
+  background: #fff;
+  color: #0f172a;
+}
+
+.dig-section-title {
+  font-size: clamp(28px, 3.8vw, 44px);
+  text-align: center;
+  max-width: 18ch;
+  margin: 0 auto 16px;
+  letter-spacing: -0.04em;
+  color: #0f172a;
+}
+
+.dig-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.dig-lead {
+  color: #475569;
+  max-width: 62ch;
+  margin: 0 auto 48px;
+  font-size: 17px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* Hero */
+.dig-hero {
+  position: relative;
+  min-height: min(94vh, 880px);
+  padding: 130px 0 72px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #fff;
+}
+
+.dig-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 65% 55% at 80% 15%, rgba(37, 99, 235, 0.14), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 8% 90%, rgba(14, 165, 233, 0.1), transparent 50%),
+    linear-gradient(180deg, #f8fbff 0%, #ffffff 55%, #ffffff 100%);
+  pointer-events: none;
+}
+
+.dig-hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 20%, transparent 75%);
+  opacity: 0.7;
+}
+
+.dig-hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('/images/solutions/ai-bg.webp');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.05;
+}
+
+.dig-hero-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+  width: 100%;
+}
+
+.dig-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #2563eb;
+  margin-bottom: 18px;
+}
+
+.dig-hero-eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 2px;
+  background: #2563eb;
+  border-radius: 2px;
+}
+
+.dig-hero-title {
+  display: flex;
+  flex-direction: column;
+  font-size: clamp(40px, 6.4vw, 78px);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.dig-hero-title span:nth-child(2) {
+  background: linear-gradient(90deg, #0f172a 10%, #2563eb 70%, #0ea5e9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dig-hero-lead {
+  color: #475569;
+  font-size: 17px;
+  max-width: 42ch;
+  margin-bottom: 28px;
+  line-height: 1.55;
+}
+
+.dig-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.dig-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff !important;
+  font-size: 14.5px;
+  font-weight: 700;
+  background: #2563eb;
+  padding: 13px 22px;
+  border-radius: 999px;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.28);
+}
+
+.dig-hero-cta:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.dig-hero-cta--ghost {
+  background: #fff;
+  color: #0f172a !important;
+  box-shadow: none;
+  border: 1px solid #dbe3f0;
+  padding: 12px 20px;
+}
+
+.dig-hero-cta--ghost:hover {
+  background: #f8fbff;
+  border-color: #93c5fd;
+  color: #2563eb !important;
+}
+
+.dig-awards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  align-items: center;
+}
+
+.dig-award {
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.dig-award img {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+}
+
+.dig-hero-visual {
+  position: relative;
+  min-height: 420px;
+}
+
+.dig-hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.dig-hero-orb--a {
+  width: 220px;
+  height: 220px;
+  background: rgba(37, 99, 235, 0.22);
+  top: 10%;
+  right: 8%;
+  animation: digFloat 7s ease-in-out infinite;
+}
+
+.dig-hero-orb--b {
+  width: 160px;
+  height: 160px;
+  background: rgba(14, 165, 233, 0.18);
+  bottom: 12%;
+  left: 4%;
+  animation: digFloat 9s ease-in-out infinite reverse;
+}
+
+.dig-hero-card {
+  position: absolute;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.14);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.dig-hero-card--main {
+  inset: 8% 8% 18% 12%;
+}
+
+.dig-hero-card--main img,
+.dig-hero-card--float img {
+  object-fit: cover;
+}
+
+.dig-hero-card--float {
+  width: 42%;
+  aspect-ratio: 4 / 3;
+  right: 0;
+  bottom: 6%;
+  animation: digFloat 6s ease-in-out infinite;
+}
+
+.dig-hero-metric {
+  position: absolute;
+  left: 0;
+  top: 12%;
+  background: #fff;
+  border: 1px solid #dbe3f0;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  animation: digFloat 8s ease-in-out infinite 0.5s;
+}
+
+.dig-hero-metric strong {
+  font-size: 28px;
+  letter-spacing: -0.03em;
+  color: #2563eb;
+}
+
+.dig-hero-metric span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+@keyframes digFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Brand + form */
+.dig-brand {
+  background: #f7f9fc;
+  padding: 50px 0;
+  border-top: 1px solid #e8eef6;
+}
+
+.dig-brand-grid {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 440px);
+  gap: 48px;
+  align-items: center;
+}
+
+.dig-brand-copy h2 {
+
+  letter-spacing: -0.04em;
+  max-width: 10ch;
+  margin-bottom: 16px;
+  color: #0f172a;
+}
+
+.dig-brand-copy > p {
+  color: #475569;
+  max-width: 38ch;
+  font-size: 17px;
+  margin-bottom: 24px;
+}
+
+.dig-brand-points {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dig-brand-points li {
+  position: relative;
+  padding-left: 28px;
+  color: #334155;
+  font-size: 15px;
+}
+
+.dig-brand-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(37, 99, 235, 0.12);
+  box-shadow: inset 0 0 0 3px #2563eb;
+}
+
+.dig-brand-form {
+  background: #fff;
+  color: #111;
+  border-radius: 20px;
+  padding: 28px 26px 30px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e8eef6;
+}
+
+.dig-form-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #2563eb;
+  margin-bottom: 14px;
+}
+
+/* extracted lines 9923-10636 */
+/* Powerhouse */
+.dig-power {
+  padding: 50px 0;
+  background: #fff;
+  text-align: center;
+}
+
+.dig-power h2 {
+
+  max-width: 18ch;
+  margin: 0 auto 16px;
+  color: #0f172a;
+}
+
+.dig-stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.dig-stats article {
+  padding: 26px 14px;
+  border-radius: 16px;
+  background: #f7f9fc;
+  border: 1px solid #e8eef6;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dig-stats article:hover {
+  transform: translateY(-4px);
+  border-color: #93c5fd;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.1);
+}
+
+.dig-stats strong {
+  display: block;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.dig-stats span {
+  display: block;
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.35;
+}
+
+/* Services */
+.dig-services {
+  padding: 50px 0;
+  background: #f7f9fc;
+  border-top: 1px solid #e8eef6;
+}
+
+.dig-svc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.dig-svc {
+  padding: 26px 22px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid #e8eef6;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dig-svc:hover {
+  transform: translateY(-4px);
+  border-color: #93c5fd;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.1);
+}
+
+.dig-svc-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.dig-svc h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.dig-svc p {
+  color: #64748b;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+/* Process */
+.dig-process {
+  padding: 50px 0;
+  background: #fff;
+}
+
+.dig-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  position: relative;
+}
+
+.dig-step {
+  position: relative;
+  padding: 28px 20px;
+  border-radius: 18px;
+  background: #f7f9fc;
+  border: 1px solid #e8eef6;
+  text-align: left;
+}
+
+.dig-step-num {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #2563eb;
+  margin-bottom: 14px;
+}
+
+.dig-step h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.dig-step p {
+  color: #64748b;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+/* Impact */
+.dig-impact {
+  padding: 50px 0;
+  background: #f7f9fc;
+  text-align: center;
+  border-top: 1px solid #e8eef6;
+}
+
+.dig-impact h2 {
+
+  max-width: 16ch;
+  margin: 0 auto 28px;
+  color: #0f172a;
+}
+
+.dig-tabs {
+  display: inline-flex;
+  gap: 6px;
+  padding: 5px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #e8eef6;
+  margin-bottom: 36px;
+}
+
+.dig-tab {
+  border: 0;
+  background: transparent;
+  color: #64748b;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.dig-tab.is-on {
+  background: #2563eb;
+  color: #fff;
+}
+
+.dig-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 22px;
+  align-items: center;
+}
+
+.dig-logo {
+  width: 140px;
+  height: 68px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border-radius: 14px;
+  padding: 10px 14px;
+  border: 1px solid #e8eef6;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dig-logo:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.dig-logo img {
+  max-width: 100%;
+  max-height: 40px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Engine */
+.dig-engine {
+  padding: 50px 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(37, 99, 235, 0.1), transparent 60%),
+    #fff;
+  text-align: center;
+}
+
+.dig-engine-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: clamp(56px, 10vw, 120px);
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 0.92;
+  margin-bottom: 28px;
+  color: #0f172a;
+}
+
+.dig-engine-title em {
+  font-style: normal;
+  font-size: 0.42em;
+  letter-spacing: -0.03em;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.dig-engine-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #2563eb;
+  color: #fff !important;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-size: 14.5px;
+  font-weight: 700;
+  margin-bottom: 56px;
+  transition: background 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.28);
+}
+
+.dig-engine-cta:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.dig-pillars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  text-align: left;
+}
+
+.dig-pillar {
+  background: #fff;
+  border: 1px solid #e8eef6;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dig-pillar:hover {
+  transform: translateY(-4px);
+  border-color: #93c5fd;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.1);
+}
+
+.dig-pillar-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: #eef2f7;
+}
+
+.dig-pillar-media img {
+  object-fit: cover;
+}
+
+.dig-pillar h3,
+.dig-pillar p {
+  padding: 0 16px;
+}
+
+.dig-pillar h3 {
+  margin: 16px 0 8px;
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.dig-pillar p {
+  color: #64748b;
+  font-size: 14px;
+  padding-bottom: 18px;
+  line-height: 1.5;
+}
+
+/* Work */
+.dig-work {
+  padding: 50px 0;
+  background: #f7f9fc;
+  border-top: 1px solid #e8eef6;
+}
+
+.dig-work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.dig-work-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8eef6;
+  color: inherit !important;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dig-work-card:hover {
+  transform: translateY(-5px);
+  border-color: #93c5fd;
+  box-shadow: 0 16px 36px rgba(37, 99, 235, 0.1);
+}
+
+.dig-work-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: #eef2f7;
+}
+
+.dig-work-media img {
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.dig-work-card:hover .dig-work-media img {
+  transform: scale(1.05);
+}
+
+.dig-work-body {
+  padding: 18px 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.dig-work-cat {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #2563eb;
+}
+
+.dig-work-body h3 {
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.dig-work-body p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.dig-work-result {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #1d4ed8;
+}
+
+/* Industries */
+.dig-industries {
+  padding: 50px 0;
+  background: #fff;
+  border-top: 1px solid #e8eef6;
+}
+
+.dig-industries-lead {
+  margin-bottom: 28px;
+}
+
+.dig-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.dig-chips span {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #dbe3f0;
+  background: #f7f9fc;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.dig-ind-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.dig-ind {
+  padding: 22px 18px;
+  border-radius: 16px;
+  background: #f7f9fc;
+  border: 1px solid #e8eef6;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dig-ind:hover {
+  border-color: #93c5fd;
+  background: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.08);
+}
+
+.dig-ind-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 14px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #e8eef6;
+}
+
+.dig-ind h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.dig-ind p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Voices */
+.dig-voices {
+  padding: 50px 0;
+  background: #f7f9fc;
+  border-top: 1px solid #e8eef6;
+}
+
+.dig-voice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.dig-voice {
+  padding: 26px 22px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid #e8eef6;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.dig-voice > p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #334155;
+  flex: 1;
+}
+
+.dig-voice footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dig-voice footer img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #bfdbfe;
+}
+
+.dig-voice footer strong {
+  display: block;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.dig-voice footer span {
+  display: block;
+  font-size: 12.5px;
+  color: #64748b;
+}
+
+/* Contact */
+.dig-contact {
+  padding: 50px 0;
+  background:
+    radial-gradient(ellipse 55% 45% at 20% 30%, rgba(37, 99, 235, 0.08), transparent 60%),
+    #fff;
+  border-top: 1px solid #e8eef6;
+}
+
+.dig-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr minmax(300px, 460px);
+  gap: 48px;
+  align-items: start;
+}
+
+.dig-contact-copy h2 {
+
+  max-width: 12ch;
+  margin-bottom: 14px;
+  color: #0f172a;
+}
+
+.dig-contact-lead {
+  color: #475569;
+  max-width: 38ch;
+  margin-bottom: 22px;
+  font-size: 16px;
+}
+
+.dig-mail {
+  display: inline-block;
+  color: #2563eb !important;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  border-bottom: 1px solid transparent;
+}
+
+.dig-mail:hover {
+  border-bottom-color: #2563eb;
+}
+
+.dig-response {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.dig-response span {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+}
+
+.dig-response strong {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.dig-contact-alt {
+  color: #64748b !important;
+  font-size: 14px;
+}
+
+.dig-contact-alt:hover {
+  color: #2563eb !important;
+}
+
+.dig-contact-form {
+  background: #fff;
+  border: 1px solid #e8eef6;
+  border-radius: 20px;
+  padding: 28px 24px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.06);
+}
+
+@media (max-width: 1100px) {
+  .dig-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .dig-hero-visual {
+    min-height: 340px;
+    max-width: 520px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .dig-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .dig-svc-grid,
+  .dig-work-grid,
+  .dig-voice-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dig-steps,
+  .dig-pillars,
+  .dig-ind-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .dig-brand-grid,
+  .dig-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .dig-hero {
+    min-height: auto;
+    padding: 118px 0 56px;
+  }
+
+  .dig-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dig-svc-grid,
+  .dig-work-grid,
+  .dig-voice-grid,
+  .dig-steps,
+  .dig-pillars,
+  .dig-ind-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dig-engine-title {
+    font-size: clamp(48px, 16vw, 80px);
+  }
+
+  .dig-hero-card--float {
+    width: 46%;
+  }
+}
+
+@media (max-width: 520px) {
+  .dig-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dig-form-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .foot-digital-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dig-phone {
+    grid-template-columns: 104px minmax(0, 1fr);
+  }
+
+  .dig-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dig-hero-cta {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dig-pillar,
+  .dig-submit,
+  .dig-engine-cta,
+  .dig-svc,
+  .dig-work-card,
+  .dig-ind,
+  .dig-stats article,
+  .dig-hero-orb,
+  .dig-hero-card--float,
+  .dig-hero-metric {
+    transition: none;
+    animation: none;
+  }
+}
+
+

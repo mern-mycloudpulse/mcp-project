@@ -1,0 +1,122 @@
+.contactDetails {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(20px, 4vw, 48px);
+  margin-block: clamp(32px, 6vw, 72px) 32px;
+  padding: clamp(20px, 4vw, 40px);
+  border: 1px solid #dbe5f1;
+  border-radius: 20px;
+  background: #f4f8fc;
+  color: #16324f;
+
+  h2 {
+    margin: 0;
+    font-size: 36px !important;
+    font-weight: 600 !important;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+  }
+
+  h3 {
+    font-size: 1.17em !important;
+    font-weight: 700 !important;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+  }
+
+  a {
+    color: #1854bd !important;
+    text-decoration: underline !important;
+  }
+}
+
+.officeMap {
+  display: block;
+  width: 100%;
+  min-height: 320px;
+  height: 100%;
+  border: 0;
+  border-radius: 14px;
+  background: #e4edf7;
+}
+
+.officeDetails {
+  min-width: 0;
+
+  h2 { margin: 0; }
+}
+
+.officeGrid {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.officeCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(16px, 3vw, 24px);
+  border-radius: 12px;
+  background: #fff;
+  color: #16324f;
+
+  h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+  }
+
+  address {
+    margin: 8px 0 16px;
+    font-style: normal;
+  }
+
+  a {
+    margin-top: auto;
+  }
+}
+
+.officeFlag {
+  display: block;
+  width: 30px;
+  height: 20px;
+  flex: 0 0 30px;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px #dbe5f1;
+}
+
+.contactEmail {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #dbe5f1;
+
+  a {
+    color: #1854bd;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+  }
+}
+
+.officeCard a {
+  color: #1854bd;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 980px) {
+  .contactDetails {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .contactDetails h2 {
+    font-size: 32px !important;
+  }
+}

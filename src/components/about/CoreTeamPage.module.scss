@@ -1,0 +1,368 @@
+.sheet {
+  color: #0b1220;
+  scroll-margin-top: 96px;
+}
+
+.founder {
+  padding: 50px 0 36px;
+  background: #fff;
+}
+
+.founderGrid {
+  display: grid;
+  grid-template-columns: minmax(240px, 420px) minmax(280px, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.stage {
+  position: relative;
+}
+
+.stage::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 22px -16px -16px 22px;
+  border-radius: 28px;
+  background: linear-gradient(155deg, #3b82f6 0%, #1d4ed8 48%, #0a3769 100%);
+}
+
+.plate {
+  position: relative;
+  z-index: 1;
+  aspect-ratio: 1;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #e8eef6;
+  box-shadow: 0 28px 60px rgba(7, 23, 46, 0.2);
+}
+
+.shot {
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.founderCopy {
+  max-width: 34rem;
+}
+
+.kicker {
+  margin: 0 0 14px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.founderName {
+  margin: 0;
+  font-size: clamp(2.7rem, 5vw, 4.4rem) !important;
+  font-weight: 750 !important;
+  line-height: 0.94;
+  letter-spacing: -0.05em;
+  text-align: left;
+}
+
+.founderName span {
+  display: block;
+}
+
+.surname {
+  color: #2563eb;
+}
+
+.founderBio {
+  margin: 22px 0 0;
+  max-width: 38ch;
+  color: #475569;
+  font-size: 1.08rem;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.roster {
+  padding: 50px 0 20px;
+  background:
+    radial-gradient(900px 280px at 10% 0%, rgba(37, 99, 235, 0.08), transparent 70%),
+    #f4f7fb;
+}
+
+.intro {
+  display: block;
+  max-width: 40rem;
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.intro h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.2vw, 2rem) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  text-align: left;
+}
+
+.intro p {
+  margin: 10px 0 0;
+  max-width: 42rem;
+  color: #64748b;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #2563eb;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.05);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 44px rgba(15, 23, 42, 0.12);
+}
+
+.frame {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #e8eef6;
+}
+
+.frame .shot {
+  transition: transform 0.5s ease;
+}
+
+.card:hover .shot {
+  transform: scale(1.06);
+}
+
+.copy {
+  padding: 14px 14px 18px;
+}
+
+.role {
+  margin: 0;
+  color: #2563eb;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.name {
+  margin: 5px 0 0;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+  text-align: left;
+}
+
+.bio {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.close {
+  padding: 12px 0 50px;
+  background: #f4f7fb;
+}
+
+.closePanel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  padding: 42px 44px;
+  border-radius: 28px;
+  overflow: hidden;
+  color: #fff;
+  background:
+    radial-gradient(420px 220px at 92% 0%, rgba(255, 255, 255, 0.18), transparent 62%),
+    linear-gradient(118deg, #071426 0%, #0a3769 52%, #1d4ed8 100%);
+  box-shadow: 0 28px 60px rgba(7, 23, 46, 0.2);
+}
+
+.closeCopy {
+  min-width: 0;
+}
+
+.closeKicker {
+  display: inline-flex;
+  margin: 0 0 14px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.closePanel h2 {
+  margin: 0;
+  max-width: 16ch;
+  color: #fff !important;
+  font-size: clamp(1.85rem, 3vw, 2.45rem) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  text-align: left;
+}
+
+.closeText {
+  margin: 12px 0 0;
+  max-width: 46ch;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.closeBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 22px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: #fff;
+  color: #1d4ed8 !important;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.closeBtn:hover {
+  background: #eff6ff;
+}
+
+.closeBtn:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.faces {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  padding-right: 8px;
+}
+
+.face {
+  position: relative;
+  width: 86px;
+  height: 86px;
+  margin-left: -16px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #dbe7ff;
+  box-shadow: 0 10px 24px rgba(7, 20, 38, 0.28);
+}
+
+.face:first-child {
+  margin-left: 0;
+}
+
+.face:nth-child(odd) {
+  transform: translateY(-10px);
+}
+
+.face img {
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .founderGrid,
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .founderGrid {
+    align-items: start;
+  }
+
+  .closePanel {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px 22px;
+  }
+
+  .faces {
+    padding-right: 0;
+  }
+
+  .face {
+    width: 68px;
+    height: 68px;
+  }
+}
+
+@media (max-width: 640px) {
+  .founder {
+    padding-top: 40px;
+  }
+
+  .founderGrid,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stage {
+    max-width: 420px;
+  }
+
+  .closeBtn {
+    width: 100%;
+  }
+
+  .card:hover,
+  .card:hover .shot {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .frame .shot {
+    transition: none;
+  }
+
+  .card:hover,
+  .card:hover .shot {
+    transform: none;
+  }
+}

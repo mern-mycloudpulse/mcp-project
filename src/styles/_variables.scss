@@ -1,0 +1,50 @@
+$blue: #2563eb;
+$blue-dark: #1d4ed8;
+$ink: #0b1220;
+$muted: #64748b;
+$line: #e5e7eb;
+$paper: #f6f7fb;
+$white: #ffffff;
+
+@mixin wrap {
+  width: min(100% - clamp(28px, 5vw, 48px), 1240px);
+  margin-inline: auto;
+}
+
+@mixin caseStudyEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 0.85rem;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $blue;
+  line-height: 1.2;
+  max-width: 100%;
+
+  &::before,
+  &::after {
+    content: '';
+    display: block;
+    width: clamp(1.35rem, 3.5vw, 2rem);
+    height: 2px;
+    flex-shrink: 0;
+    background: currentColor;
+  }
+
+  // Inner edge thicker, outer edge thinner
+  &::before {
+    clip-path: polygon(0 38%, 100% 0, 100% 100%, 0 62%);
+  }
+
+  &::after {
+    clip-path: polygon(0 0, 100% 38%, 100% 62%, 0 100%);
+  }
+}

@@ -1,0 +1,25 @@
+# MyCloudPulse - robots.txt
+# Search Engines, AI Crawlers and Advertising Bots
+
+User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: CCBot
+User-agent: AdsBot-Google
+User-agent: AdsBot-Google-Mobile
+
+Allow: /
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://mycloudpulse.com/sitemap.xml

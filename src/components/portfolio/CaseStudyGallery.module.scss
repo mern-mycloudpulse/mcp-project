@@ -1,0 +1,377 @@
+@use '@/styles/variables' as *;
+
+.gallerySection {
+  position: relative;
+  padding: clamp(4.5rem, 7vw, 6.5rem) 0;
+  background: #ffffff;
+  color: #0b1e36;
+  border-top: 1px solid #eef2f6;
+  overflow: hidden;
+}
+
+.container {
+  width: min(100% - clamp(24px, 4vw, 48px), 1200px);
+  margin-inline: auto;
+}
+
+.sectionHeader {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto clamp(1.75rem, 3vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.eyebrow {
+  @include caseStudyEyebrow;
+  margin-bottom: 1.15rem;
+}
+
+.sectionHeading {
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: #0b1e36;
+  margin: 0 0 1rem;
+  text-align: center;
+}
+
+.sectionDescription {
+  font-size: clamp(15.5px, 1.1vw, 17px);
+  line-height: 1.7;
+  color: #556987;
+  margin: 0;
+  text-align: center;
+  max-width: 720px;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0 auto 1.75rem;
+  padding: 0.35rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 120px;
+  padding: 0.7rem 1.1rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: #64748b;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.22s ease;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  &:hover {
+    color: #2563eb;
+  }
+}
+
+.tabActive {
+  background: #ffffff;
+  color: #2563eb;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+.shotsGrid {
+  display: grid;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.webGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: stretch;
+}
+
+.mobileGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  justify-items: stretch;
+  align-items: start;
+}
+
+.shotItem {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.shot {
+  --gallery-surface: linear-gradient(160deg, #eef4ff 0%, #f8fbff 48%, #e8eef8 100%);
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: var(--gallery-surface);
+  box-shadow: none;
+  cursor: pointer;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+
+    .zoomBadge {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+.shotFrame {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  background: transparent;
+  padding: 0;
+  line-height: 0;
+}
+
+.lazyShot {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  background:
+    linear-gradient(145deg, rgba(226, 236, 250, 0.72), rgba(244, 248, 255, 0.96));
+}
+
+.lazyShotLoading {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(110deg, rgba(226, 236, 250, 0.55) 20%, rgba(255, 255, 255, 0.88) 45%, rgba(226, 236, 250, 0.55) 70%);
+  background-size: 200% 100%;
+  animation: galleryMediaShimmer 1.2s ease-in-out infinite;
+}
+
+.lazyShotSpinner {
+  width: 28px;
+  height: 28px;
+  border: 2.5px solid rgba(8, 102, 255, 0.18);
+  border-top-color: #0866ff;
+  border-radius: 50%;
+  animation: galleryMediaSpin 0.7s linear infinite;
+}
+
+@keyframes galleryMediaShimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
+@keyframes galleryMediaSpin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lazyShotLoading,
+  .lazyShotSpinner {
+    animation: none;
+  }
+
+  .cardImage {
+    opacity: 1 !important;
+    transition: none;
+  }
+}
+
+.webShot,
+.mobileShot {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.webShot:hover .cardImage {
+  transform: scale(1.02);
+}
+
+.cardImage {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100%;
+  max-height: none;
+  aspect-ratio: auto !important;
+  object-fit: unset;
+  object-position: center;
+  display: block;
+  border-radius: 0;
+  background: transparent;
+  opacity: 0;
+  transition: opacity 0.35s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cardImageLoaded {
+  opacity: 1;
+}
+
+.zoomBadge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  transform: scale(0.85);
+  transition: all 0.25s ease;
+  z-index: 5;
+  backdrop-filter: blur(8px);
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.lightboxBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(14px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.lightboxContent {
+  position: relative;
+  max-width: 1100px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #020617;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.85);
+}
+
+.lightboxImageWrap {
+  position: relative;
+  width: 100%;
+  max-height: 82vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  overflow: hidden;
+
+  img {
+    max-width: 100%;
+    max-height: 82vh;
+    object-fit: contain;
+    width: auto;
+    height: auto;
+  }
+}
+
+.lightboxCloseBtn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.2s ease;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  &:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 1100px) {
+  .mobileGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .webGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .mobileGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallerySection {
+    padding: 3.25rem 0;
+  }
+
+  .sectionHeading {
+    font-size: 32px;
+  }
+
+  .tabs {
+    width: 100%;
+  }
+
+  .tab {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .mobileGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shot {
+    border-radius: 16px;
+  }
+
+  .lightboxBackdrop {
+    padding: 1rem;
+  }
+}
