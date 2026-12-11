@@ -67,6 +67,7 @@ export const featuredProjects: PortfolioHomeProject[] = [
   { name: 'Media Entertainment', label: 'Entertainment', description: 'A media and entertainment platform focused on streaming, live events, sports apps, and audience monetization.', href: '/media-entertainment-solutions' },
   { name: 'BigBasket', label: 'Grocery', description: 'A BigBasket-style grocery delivery platform for catalogs, delivery slots, picker/rider ops, and checkout.', href: '/bigbasket-app-clone-development' },
   { name: 'Short Video', label: 'Entertainment · Short-Form Video', description: 'A creator-ready short video platform covering vertical feeds, editing tools, publish flows, and growth insights.', href: '/short-video-app-development' },
+  { name: 'Vartiq', label: 'Customer Support · Omnichannel SaaS', description: 'A unified omnichannel support platform that brings WhatsApp, Instagram, Messenger, Email, and live chat into one inbox.', href: '/vartiq' },
 ];
 
 export const portfolioCatalog: PortfolioHomeGroup[] = [
@@ -158,6 +159,7 @@ export const portfolioCatalog: PortfolioHomeGroup[] = [
       { name: 'Le Gazin', label: 'Digital Product', description: 'A purpose-built digital product designed around the company’s operational requirements and the needs of its customers.', href: '/le-gazin' },
       { name: 'Betiyan by CS', label: 'Fashion & Retail', description: 'A fashion eCommerce platform for product discovery, visual shopping, cart management, and online ordering.', href: '/betiyan-by-cs' },
       { name: '1RFM', label: 'Digital Product', description: 'A specialized digital solution developed around a defined business use case, with a focus on delivering the functionality required by its users.', href: '/1rfm' },
+      { name: 'Vartiq', label: 'Customer Support', description: 'An omnichannel customer support platform for a unified inbox, automated routing, real-time messaging, and team analytics.', href: '/vartiq' },
     ],
   },
 ];

@@ -1,0 +1,3068 @@
+{
+  "contact": {
+    "email": "info@mycloudpulse.com",
+    "phone": "+91 890 581 7413",
+    "phoneHref": "tel:+918905817413",
+    "address": "271, Second Floor, Mahaveer Nagar 2, Maharani Farm, Durgapura, Jaipur, Rajasthan 302018"
+  },
+  "offices": {
+    "india": {
+      "address": "Second Floor, CP4-213, Apparel Park, RIICO, Sitapura, Jaipur, Rajasthan, India, 302022",
+      "phone": "+91-8905817413",
+      "phoneHref": "tel:+918905817413"
+    },
+    "canada": {
+      "address": "154 Elliott St W, #4, Windsor, ON, Canada",
+      "phone": "+1-204-408-3300",
+      "phoneHref": "tel:+12044083300"
+    }
+  },
+  "footerContact": {
+    "formTitle": "Let's start a new project together!",
+    "formLead": "Reach out and we will get in touch within 15 min.",
+    "visitEyebrow": "Come See Us",
+    "visitTitle": "Let's build a Masterpiece Together!!",
+    "officeLabel": "Corporate Office",
+    "writeLabel": "Write us at",
+    "callLabel": "Call us at",
+    "phoneDisplay": "+91 - 890 581 7413",
+    "followTitle": "Follow Us",
+    "trustLead": "Empowering startups, SMEs and enterprises with AI-powered, scalable and future-ready digital solutions.",
+    "trustPoints": [
+      "NDA-Protected Consultation",
+      "Dedicated Technology Experts",
+      "Global Delivery Capabilities"
+    ]
+  },
+  "navigation": [
+    {
+      "id": "pulseai",
+      "label": "PulseAI",
+      "href": "/ai-development",
+      "layout": "columns-featured",
+      "panels": [
+        {
+          "id": "pulseai-services",
+          "label": "PulseAI Services",
+          "href": "/ai-development",
+          "links": [
+            {
+              "label": "AI Agent Development",
+              "href": "/ai-agent-development",
+              "icon": "bot"
+            },
+            {
+              "label": "AI and ML Consulting",
+              "href": "/ai-ml-consulting-services",
+              "icon": "brain"
+            },
+            {
+              "label": "AI Chatbot Development",
+              "href": "/ai-chatbot-development-services",
+              "icon": "messages"
+            },
+            {
+              "label": "AI Consulting Services",
+              "href": "/ai-development",
+              "icon": "sparkles"
+            },
+            {
+              "label": "AI Deployment Services",
+              "href": "/ai-deployment-services",
+              "icon": "upload"
+            },
+            {
+              "label": "AI Integration Services",
+              "href": "/ai-integration-services",
+              "icon": "plug"
+            },
+            {
+              "label": "AI Model Development",
+              "href": "/ai-model-development",
+              "icon": "network"
+            },
+            {
+              "label": "AI Software Development",
+              "href": "/ai-software-development-services",
+              "icon": "code"
+            },
+            {
+              "label": "AI-Powered Mobile App Development",
+              "href": "/ai-mobile-app-development-services",
+              "icon": "smartphone"
+            },
+            {
+              "label": "Generative AI Development",
+              "href": "/generative-ai-development",
+              "icon": "wand"
+            },
+            {
+              "label": "LLM Development Services",
+              "href": "/llm-development-services",
+              "icon": "book"
+            },
+            {
+              "label": "Prompt Coding",
+              "href": "/prompt-coding-services",
+              "icon": "terminal"
+            },
+            {
+              "label": "Video Coding Development",
+              "href": "/video-coding-services",
+              "icon": "video"
+            }
+          ]
+        }
+      ],
+      "columns": [
+        [
+          {
+            "label": "AI Agent Development",
+            "href": "/ai-agent-development",
+            "icon": "bot"
+          },
+          {
+            "label": "AI and ML Consulting",
+            "href": "/ai-ml-consulting-services",
+            "icon": "brain"
+          },
+          {
+            "label": "AI Chatbot Development",
+            "href": "/ai-chatbot-development-services",
+            "icon": "messages"
+          },
+          {
+            "label": "AI Consulting Services",
+            "href": "/ai-development",
+            "icon": "sparkles"
+          },
+          {
+            "label": "AI Deployment Services",
+            "href": "/ai-deployment-services",
+            "icon": "upload"
+          }
+        ],
+        [
+          {
+            "label": "AI Integration Services",
+            "href": "/ai-integration-services",
+            "icon": "plug"
+          },
+          {
+            "label": "AI Model Development",
+            "href": "/ai-model-development",
+            "icon": "network"
+          },
+          {
+            "label": "AI Software Development",
+            "href": "/ai-software-development-services",
+            "icon": "code"
+          },
+          {
+            "label": "AI-Powered Mobile App Development",
+            "href": "/ai-mobile-app-development-services",
+            "icon": "smartphone"
+          }
+        ],
+        [
+          {
+            "label": "Generative AI Development",
+            "href": "/generative-ai-development",
+            "icon": "wand"
+          },
+          {
+            "label": "LLM Development Services",
+            "href": "/llm-development-services",
+            "icon": "book"
+          },
+          {
+            "label": "Prompt Coding",
+            "href": "/prompt-coding-services",
+            "icon": "terminal"
+          },
+          {
+            "label": "Video Coding Development",
+            "href": "/video-coding-services",
+            "icon": "video"
+          }
+        ]
+      ],
+      "cta": {
+        "text": "See what's possible when AI empowers your enterprise",
+        "button": "Let's Discuss AI",
+        "href": "/contact"
+      },
+      "featured": {
+        "eyebrow": "Featured Insight",
+        "title": "Leader in AI-First Product Engineering",
+        "href": "/ai-development",
+        "linkLabel": "Explore AI Consulting",
+        "image": "/images/solutions/ai-bg.webp",
+        "imageAlt": "AI product engineering workspace"
+      },
+      "video": "/images/about/pulseai-menu-video.mp4"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "href": "/about",
+      "layout": "default",
+      "panels": [
+        {
+          "id": "company",
+          "label": "Company",
+          "href": "/about",
+          "links": [
+            {
+              "label": "About MyCloudPulse",
+              "href": "/about"
+            },
+            {
+              "label": "How We Work",
+              "href": "/how-we-work"
+            },
+            {
+              "label": "Life @ MyCloudPulse",
+              "href": "/life-at-mycloudpulse"
+            },
+            {
+              "label": "Our Core Team",
+              "href": "/our-core-team"
+            },
+            {
+              "label": "Career",
+              "href": "/career"
+            },
+            {
+              "label": "Contact Us",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "id": "trust",
+          "label": "Trust & Recognition",
+          "href": "/about",
+          "links": [
+            {
+              "label": "Client Testimonials",
+              "href": "/client-testimonials"
+            },
+            {
+              "label": "Partners",
+              "href": "/partners"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "text": "Partner with a team that builds products ready for production.",
+        "button": "Talk to Us",
+        "href": "/contact"
+      },
+      "featured": {
+        "eyebrow": "Featured Insight",
+        "title": "Digital Solutions That Fit Every Business",
+        "description": "We work with brands of all sizes-adapting to your needs, goals, and growth.",
+        "href": "/about",
+        "linkLabel": "Code | Create | Connect",
+        "image": "/images/about/hero-team.webp",
+        "imageAlt": "MyCloudPulse team members"
+      }
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "href": "/services",
+      "layout": "columns-featured",
+      "panels": [
+        {
+          "id": "services-current",
+          "label": "Services",
+          "href": "/services",
+          "links": [
+            {
+              "label": "Product Development Services",
+              "href": "/product-development-services",
+              "icon": "box"
+            },
+            {
+              "label": "UI/UX Design",
+              "href": "/ui-ux-design",
+              "icon": "pen"
+            },
+            {
+              "label": "Application Development",
+              "href": "/application-development",
+              "icon": "smartphone"
+            },
+            {
+              "label": "Software Development",
+              "href": "/software-development",
+              "icon": "code"
+            },
+            {
+              "label": "QA and Testing",
+              "href": "/qa-and-testing",
+              "icon": "shieldCheck"
+            },
+            {
+              "label": "DevOps",
+              "href": "/devops",
+              "icon": "git"
+            },
+            {
+              "label": "Product Management",
+              "href": "/digital-product-management",
+              "icon": "clipboard"
+            },
+            {
+              "label": "Managed IT Services",
+              "href": "/managed-it-services",
+              "icon": "server"
+            },
+            {
+              "label": "IT Outsourcing",
+              "href": "/it-outsourcing",
+              "icon": "users"
+            },
+            {
+              "label": "Cloud",
+              "href": "/cloud-services",
+              "icon": "cloud"
+            },
+            {
+              "label": "Cybersecurity",
+              "href": "/cybersecurity-services",
+              "icon": "shield"
+            },
+            {
+              "label": "Blockchain",
+              "href": "/blockchain-app-development",
+              "icon": "link"
+            },
+            {
+              "label": "Short Video",
+              "href": "/short-video-app-development",
+              "icon": "video"
+            },
+            {
+              "label": "Digital Marketing",
+              "href": "/digital-marketing-services",
+              "icon": "chart"
+            },
+            {
+              "label": "IoT",
+              "href": "/iot-app-development",
+              "icon": "cpu"
+            },
+            {
+              "label": "AR/VR",
+              "href": "/ar-vr-app-development",
+              "icon": "glasses"
+            },
+            {
+              "label": "IT Consulting",
+              "href": "/it-consulting-services",
+              "icon": "briefcase"
+            },
+            {
+              "label": "Software Consulting",
+              "href": "/software-development-consulting",
+              "icon": "messages"
+            },
+            {
+              "label": "FinTech Consulting",
+              "href": "/fintech-consulting-services",
+              "icon": "landmark"
+            },
+            {
+              "label": "Mobile Consulting",
+              "href": "/mobile-app-consulting-services",
+              "icon": "smartphone"
+            },
+            {
+              "label": "Big Data",
+              "href": "/big-data-services",
+              "icon": "database"
+            },
+            {
+              "label": "Data Analytics",
+              "href": "/data-science-analytics-services",
+              "icon": "chart"
+            }
+          ]
+        }
+      ],
+      "columns": [
+        [
+          {
+            "label": "Product Development Services",
+            "href": "/product-development-services",
+            "icon": "box"
+          },
+          {
+            "label": "UI/UX Design",
+            "href": "/ui-ux-design",
+            "icon": "pen"
+          },
+          {
+            "label": "Application Development",
+            "href": "/application-development",
+            "icon": "smartphone"
+          },
+          {
+            "label": "Software Development",
+            "href": "/software-development",
+            "icon": "code"
+          },
+          {
+            "label": "QA and Testing",
+            "href": "/qa-and-testing",
+            "icon": "shieldCheck"
+          },
+          {
+            "label": "DevOps",
+            "href": "/devops",
+            "icon": "git"
+          },
+          {
+            "label": "Product Management",
+            "href": "/digital-product-management",
+            "icon": "clipboard"
+          },
+          {
+            "label": "Data Analytics",
+            "href": "/data-science-analytics-services",
+            "icon": "chart"
+          }
+        ],
+        [
+          {
+            "label": "Managed IT Services",
+            "href": "/managed-it-services",
+            "icon": "server"
+          },
+          {
+            "label": "IT Outsourcing",
+            "href": "/it-outsourcing",
+            "icon": "users"
+          },
+          {
+            "label": "Cloud",
+            "href": "/cloud-services",
+            "icon": "cloud"
+          },
+          {
+            "label": "Cybersecurity",
+            "href": "/cybersecurity-services",
+            "icon": "shield"
+          },
+          {
+            "label": "Blockchain",
+            "href": "/blockchain-app-development",
+            "icon": "link"
+          },
+          {
+            "label": "Short Video",
+            "href": "/short-video-app-development",
+            "icon": "video"
+          },
+          {
+            "label": "Digital Marketing",
+            "href": "/digital-marketing-services",
+            "icon": "chart"
+          }
+        ],
+        [
+          {
+            "label": "IoT",
+            "href": "/iot-app-development",
+            "icon": "cpu"
+          },
+          {
+            "label": "AR/VR",
+            "href": "/ar-vr-app-development",
+            "icon": "glasses"
+          },
+          {
+            "label": "IT Consulting",
+            "href": "/it-consulting-services",
+            "icon": "briefcase"
+          },
+          {
+            "label": "Software Consulting",
+            "href": "/software-development-consulting",
+            "icon": "messages"
+          },
+          {
+            "label": "FinTech Consulting",
+            "href": "/fintech-consulting-services",
+            "icon": "landmark"
+          },
+          {
+            "label": "Mobile Consulting",
+            "href": "/mobile-app-consulting-services",
+            "icon": "smartphone"
+          },
+          {
+            "label": "Big Data",
+            "href": "/big-data-services",
+            "icon": "database"
+          }
+        ]
+      ],
+      "promo": {
+        "title": "Request For",
+        "titleAccent": "SERVICE",
+        "button": "Click Here...",
+        "href": "/contact",
+        "image": "/images/team-engineering.webp",
+        "imageAlt": "MyCloudPulse support and delivery team ready to help"
+      },
+      "cta": {
+        "text": "Didn't find what you're looking for? Tell us your needs and we'll tailor a solution.",
+        "button": "Schedule Free Consultation",
+        "href": "/contact"
+      },
+      "featured": {
+        "eyebrow": "Request For Service",
+        "title": "Talk to our delivery team",
+        "href": "/contact",
+        "linkLabel": "Click Here...",
+        "image": "/images/team-engineering.webp",
+        "imageAlt": "MyCloudPulse support and delivery team"
+      },
+      "video": "/images/about/services-header-video.mp4"
+    },
+    {
+      "id": "industries",
+      "label": "Industries",
+      "href": "/industries",
+      "layout": "columns-featured",
+      "panels": [
+        {
+          "id": "industries-all",
+          "label": "Industries We Serve",
+          "href": "/industries",
+          "links": [
+            {
+              "label": "Wearables",
+              "href": "/wearable-devices-app-development",
+              "icon": "watch"
+            },
+            {
+              "label": "Fitness",
+              "href": "/fitness-app-development-services",
+              "icon": "dumbbell"
+            },
+            {
+              "label": "On-Demand",
+              "href": "/on-demand-app-development",
+              "icon": "clock"
+            },
+            {
+              "label": "Restaurant",
+              "href": "/restaurant-app-development",
+              "icon": "utensils"
+            },
+            {
+              "label": "Construction",
+              "href": "/construction-software-development-services",
+              "icon": "hardHat"
+            },
+            {
+              "label": "Politics",
+              "href": "/political-app-development",
+              "icon": "landmark"
+            },
+            {
+              "label": "EMobility",
+              "href": "/emobility-technology-solutions",
+              "icon": "ev"
+            },
+            {
+              "label": "Logistics",
+              "href": "/logistics-software-development-services",
+              "icon": "truck"
+            },
+            {
+              "label": "Agriculture",
+              "href": "/agriculture-software-development-services",
+              "icon": "sprout"
+            },
+            {
+              "label": "Automotive",
+              "href": "/automotive-software-development-services",
+              "icon": "car"
+            },
+            {
+              "label": "Finance",
+              "href": "/finance",
+              "icon": "wallet"
+            },
+            {
+              "label": "Entertainment",
+              "href": "/entertainment-app-development",
+              "icon": "clapper"
+            },
+            {
+              "label": "Education",
+              "href": "/education-app-development",
+              "icon": "graduation"
+            },
+            {
+              "label": "Events",
+              "href": "/event-app-development",
+              "icon": "calendar"
+            },
+            {
+              "label": "Manufacturing",
+              "href": "/manufacturing-it-services",
+              "icon": "factory"
+            },
+            {
+              "label": "Energy",
+              "href": "/energy",
+              "icon": "zap"
+            },
+            {
+              "label": "OTT",
+              "href": "/ott-app-development",
+              "icon": "play"
+            },
+            {
+              "label": "Food Delivery",
+              "href": "/food-delivery-app-development",
+              "icon": "bike"
+            },
+            {
+              "label": "Supply Chain",
+              "href": "/supply-chain-services",
+              "icon": "package"
+            },
+            {
+              "label": "Gaming",
+              "href": "/mobile-game-app-development-services",
+              "icon": "gamepad"
+            },
+            {
+              "label": "Ecommerce",
+              "href": "/ecommerce",
+              "icon": "cart"
+            },
+            {
+              "label": "Travel",
+              "href": "/travel-app-development",
+              "icon": "plane"
+            },
+            {
+              "label": "Real Estate",
+              "href": "/real-estate-app-development",
+              "icon": "building"
+            },
+            {
+              "label": "Magazine & Newspaper",
+              "href": "/magazine-and-newspaper-app-development",
+              "icon": "newspaper"
+            },
+            {
+              "label": "Social Media",
+              "href": "/social-media-app-development",
+              "icon": "users"
+            },
+            {
+              "label": "Aviation",
+              "href": "/aviation-software-development-services",
+              "icon": "plane"
+            },
+            {
+              "label": "CSR",
+              "href": "/csr-technology-services",
+              "icon": "handHeart"
+            },
+            {
+              "label": "Retail",
+              "href": "/retail-software-development",
+              "icon": "store"
+            },
+            {
+              "label": "Telecom",
+              "href": "/telecom-software-development",
+              "icon": "radio"
+            },
+            {
+              "label": "Startup",
+              "href": "/startup-app-development",
+              "icon": "rocket"
+            },
+            {
+              "label": "Healthcare",
+              "href": "/healthcare",
+              "icon": "heartPulse"
+            },
+            {
+              "label": "Dating",
+              "href": "/dating-app-development",
+              "icon": "heart"
+            },
+            {
+              "label": "ERP",
+              "href": "/erp-software-development",
+              "icon": "briefcase"
+            },
+            {
+              "label": "Astrology",
+              "href": "/astrology-app-development",
+              "icon": "sparkles"
+            },
+            {
+              "label": "Taxi Booking",
+              "href": "/taxi-booking-app-development",
+              "icon": "car"
+            },
+            {
+              "label": "Telemedicine",
+              "href": "/telemedicine-app-development",
+              "icon": "heartPulse"
+            },
+            {
+              "label": "E-Learning",
+              "href": "/elearning-app-development",
+              "icon": "graduation"
+            },
+            {
+              "label": "Grocery",
+              "href": "/grocery-app-development",
+              "icon": "cart"
+            },
+            {
+              "label": "Hotel",
+              "href": "/hotel-app-development",
+              "icon": "building"
+            },
+            {
+              "label": "Marketplace",
+              "href": "/marketplace-app-development",
+              "icon": "store"
+            }
+          ]
+        }
+      ],
+      "columns": [
+        [
+          {
+            "label": "Wearables",
+            "href": "/wearable-devices-app-development",
+            "icon": "watch"
+          },
+          {
+            "label": "Fitness",
+            "href": "/fitness-app-development-services",
+            "icon": "dumbbell"
+          },
+          {
+            "label": "On-Demand",
+            "href": "/on-demand-app-development",
+            "icon": "clock"
+          },
+          {
+            "label": "Restaurant",
+            "href": "/restaurant-app-development",
+            "icon": "utensils"
+          },
+          {
+            "label": "Construction",
+            "href": "/construction-software-development-services",
+            "icon": "hardHat"
+          },
+          {
+            "label": "Politics",
+            "href": "/political-app-development",
+            "icon": "landmark"
+          },
+          {
+            "label": "EMobility",
+            "href": "/emobility-technology-solutions",
+            "icon": "ev"
+          },
+          {
+            "label": "Logistics",
+            "href": "/logistics-software-development-services",
+            "icon": "truck"
+          },
+          {
+            "label": "ERP",
+            "href": "/erp-software-development",
+            "icon": "briefcase"
+          },
+          {
+            "label": "Grocery",
+            "href": "/grocery-app-development",
+            "icon": "cart"
+          }
+        ],
+        [
+          {
+            "label": "Agriculture",
+            "href": "/agriculture-software-development-services",
+            "icon": "sprout"
+          },
+          {
+            "label": "Automotive",
+            "href": "/automotive-software-development-services",
+            "icon": "car"
+          },
+          {
+            "label": "Finance",
+            "href": "/finance",
+            "icon": "wallet"
+          },
+          {
+            "label": "Entertainment",
+            "href": "/entertainment-app-development",
+            "icon": "clapper"
+          },
+          {
+            "label": "Education",
+            "href": "/education-app-development",
+            "icon": "graduation"
+          },
+          {
+            "label": "Events",
+            "href": "/event-app-development",
+            "icon": "calendar"
+          },
+          {
+            "label": "Manufacturing",
+            "href": "/manufacturing-it-services",
+            "icon": "factory"
+          },
+          {
+            "label": "Energy",
+            "href": "/energy",
+            "icon": "zap"
+          },
+          {
+            "label": "Astrology",
+            "href": "/astrology-app-development",
+            "icon": "sparkles"
+          },
+          {
+            "label": "Hotel",
+            "href": "/hotel-app-development",
+            "icon": "building"
+          }
+        ],
+        [
+          {
+            "label": "OTT",
+            "href": "/ott-app-development",
+            "icon": "play"
+          },
+          {
+            "label": "Food Delivery",
+            "href": "/food-delivery-app-development",
+            "icon": "bike"
+          },
+          {
+            "label": "Supply Chain",
+            "href": "/supply-chain-services",
+            "icon": "package"
+          },
+          {
+            "label": "Gaming",
+            "href": "/mobile-game-app-development-services",
+            "icon": "gamepad"
+          },
+          {
+            "label": "Ecommerce",
+            "href": "/ecommerce",
+            "icon": "cart"
+          },
+          {
+            "label": "Travel",
+            "href": "/travel-app-development",
+            "icon": "plane"
+          },
+          {
+            "label": "Real Estate",
+            "href": "/real-estate-app-development",
+            "icon": "building"
+          },
+          {
+            "label": "Taxi Booking",
+            "href": "/taxi-booking-app-development",
+            "icon": "car"
+          },
+          {
+            "label": "Marketplace",
+            "href": "/marketplace-app-development",
+            "icon": "store"
+          },
+          {
+            "label": "Social Media",
+            "href": "/social-media-app-development",
+            "icon": "users"
+          }
+        ],
+        [
+          {
+            "label": "Aviation",
+            "href": "/aviation-software-development-services",
+            "icon": "plane"
+          },
+          {
+            "label": "CSR",
+            "href": "/csr-technology-services",
+            "icon": "handHeart"
+          },
+          {
+            "label": "Retail",
+            "href": "/retail-software-development",
+            "icon": "store"
+          },
+          {
+            "label": "Telecom",
+            "href": "/telecom-software-development",
+            "icon": "radio"
+          },
+          {
+            "label": "Startup",
+            "href": "/startup-app-development",
+            "icon": "rocket"
+          },
+          {
+            "label": "Healthcare",
+            "href": "/healthcare",
+            "icon": "heartPulse"
+          },
+          {
+            "label": "Dating",
+            "href": "/dating-app-development",
+            "icon": "heart"
+          },
+          {
+            "label": "Telemedicine",
+            "href": "/telemedicine-app-development",
+            "icon": "heartPulse"
+          },
+          {
+            "label": "E-Learning",
+            "href": "/elearning-app-development",
+            "icon": "graduation"
+          },
+          {
+            "label": "Magazine & Newspaper",
+            "href": "/magazine-and-newspaper-app-development",
+            "icon": "newspaper"
+          }
+        ]
+      ],
+      "cta": {
+        "text": "Domain-ready teams that understand your industry workflows and constraints.",
+        "button": "Discuss Your Industry",
+        "href": "/contact"
+      },
+      "featured": {
+        "eyebrow": "Featured Insight",
+        "title": "Custom IT Solutions Across Verticals",
+        "href": "/industries",
+        "linkLabel": "View Industries",
+        "image": "/images/case-fintech.webp",
+        "imageAlt": "Fintech and industry solutions"
+      },
+      "video": "/images/about/industry-menu-video.mp4"
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "href": "/portfolio",
+      "layout": "portfolio",
+      "panels": [
+        {
+          "id": "selected-work",
+          "label": "Selected work",
+          "href": "/portfolio",
+          "links": [
+            {
+              "label": "AllyHealth",
+              "href": "/allyhealth"
+            },
+            {
+              "label": "TovRide",
+              "href": "/tovride"
+            },
+            {
+              "label": "Circo",
+              "href": "/circo"
+            },
+            {
+              "label": "MedHarmony",
+              "href": "/med-harmony"
+            },
+            {
+              "label": "Payloop",
+              "href": "/payloop"
+            },
+            {
+              "label": "BoomFlix",
+              "href": "/boomFlix"
+            }
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "AllyHealth",
+          "initials": "AH",
+          "logo": "/images/portfolio-logos/menu/allyhealth-logo.webp",
+          "description": "A connected digital healthcare experience focused on accessible patient services.",
+          "href": "/allyhealth"
+        },
+        {
+          "name": "TovRide",
+          "initials": "TR",
+          "logo": "/images/portfolio-logos/menu/tovride-logo.webp",
+          "description": "A connected ride and mobility experience for businesses and users.",
+          "href": "/tovride"
+        },
+        {
+          "name": "Circo",
+          "initials": "C",
+          "logo": "/images/portfolio-logos/menu/circo-logo.webp",
+          "description": "A flexible digital product aligned with a specific business use case.",
+          "href": "/circo"
+        },
+        {
+          "name": "MedHarmony",
+          "initials": "MH",
+          "logo": "/images/portfolio-logos/menu/medharmony-logo.webp",
+          "description": "An AI healthcare solution for smarter patient interactions and guided digital workflows.",
+          "href": "/med-harmony"
+        },
+        {
+          "name": "Payloop",
+          "initials": "PL",
+          "logo": "/images/portfolio-logos/menu/payloop-logo.webp",
+          "description": "Cashback, loyalty points, QR interactions, and customer reward tracking.",
+          "href": "/payloop"
+        },
+        {
+          "name": "BoomFlix",
+          "initials": "B",
+          "logo": "/images/portfolio-logos/menu/boomflix-logo.webp",
+          "description": "A digital entertainment platform for content discovery and audience engagement.",
+          "href": "/boomFlix"
+        }
+      ],
+      "cta": {
+        "text": "Explore digital products designed and engineered by MyCloudPulse.",
+        "button": "View Portfolio",
+        "href": "/portfolio"
+      },
+      "featured": {
+        "eyebrow": "Featured Insight",
+        "title": "MyCloudPulse Recognized Among GoodFirms 2025 Most Emerging Companies",
+        "href": "/blog/goodfirms-2025-most-emerging-companies",
+        "linkLabel": "Read Insight",
+        "image": "/images/blog/goodfirms-2025-award-mega.webp",
+        "imageAlt": "MyCloudPulse Technology recognized among GoodFirms 2025 Most Emerging Companies"
+      }
+    },
+    {
+      "id": "resources",
+      "label": "Resources",
+      "href": "/blog",
+      "layout": "resources",
+      "panels": [
+        {
+          "id": "recent-left",
+          "label": "Recent Blogs",
+          "href": "/blog",
+          "heading": "Recent Blogs",
+          "viewAll": {
+            "label": "View All Blogs",
+            "href": "/blog"
+          },
+          "links": [],
+          "resources": []
+        },
+        {
+          "id": "recent-mid",
+          "label": "More Recent Blogs",
+          "href": "/blog",
+          "links": [],
+          "resources": []
+        }
+      ],
+      "featured": {
+        "eyebrow": "Featured Insight",
+        "title": "",
+        "href": "/blog",
+        "linkLabel": "Read Full Article",
+        "image": "",
+        "imageAlt": ""
+      }
+    }
+  ],
+  "digital": {
+    "label": "Explore MyCloudPulse Digital",
+    "href": "/digital",
+    "columns": [
+      [
+        {
+          "label": "SEO",
+          "href": "/digital/search-engine-optimization",
+          "icon": "chart"
+        },
+        {
+          "label": "Technical SEO",
+          "href": "/digital/technical-seo",
+          "icon": "terminal"
+        },
+        {
+          "label": "On-Page SEO",
+          "href": "/digital/on-page-seo",
+          "icon": "clipboard"
+        },
+        {
+          "label": "Off-Page SEO",
+          "href": "/digital/off-page-seo-and-link-building",
+          "icon": "link"
+        },
+        {
+          "label": "Local SEO",
+          "href": "/digital/local-seo-and-google-business-profile-optimization",
+          "icon": "building"
+        },
+        {
+          "label": "Enterprise SEO",
+          "href": "/digital/enterprise-seo",
+          "icon": "briefcase"
+        },
+        {
+          "label": "E-commerce SEO",
+          "href": "/digital/e-commerce-seo",
+          "icon": "cart"
+        },
+        {
+          "label": "AI SEO & GEO",
+          "href": "/digital/ai-seo-and-generative-engine-optimization",
+          "icon": "sparkles"
+        }
+      ],
+      [
+        {
+          "label": "App Store SEO",
+          "href": "/digital/app-store-optimization",
+          "icon": "smartphone"
+        },
+        {
+          "label": "YouTube SEO",
+          "href": "/digital/youtube-seo",
+          "icon": "play"
+        },
+        {
+          "label": "SEO Audit",
+          "href": "/digital/seo-audit-and-consulting",
+          "icon": "clipboard"
+        },
+        {
+          "label": "SEO Content",
+          "href": "/digital/content-writing-and-optimization",
+          "icon": "pen"
+        },
+        {
+          "label": "Google Ads & PPC",
+          "href": "/digital/ppc-management",
+          "icon": "zap"
+        },
+        {
+          "label": "Meta Ads",
+          "href": "/digital/meta-ads",
+          "icon": "users"
+        },
+        {
+          "label": "Performance Ads",
+          "href": "/digital/performance-marketing",
+          "icon": "chart"
+        },
+        {
+          "label": "Social Media",
+          "href": "/digital/social-media-marketing",
+          "icon": "messages"
+        }
+      ],
+      [
+        {
+          "label": "LinkedIn Marketing",
+          "href": "/digital/linkedin-marketing-and-advertising",
+          "icon": "briefcase"
+        },
+        {
+          "label": "YouTube Ads",
+          "href": "/digital/youtube-advertising-and-video-marketing",
+          "icon": "video"
+        },
+        {
+          "label": "Content Marketing",
+          "href": "/digital/content-marketing",
+          "icon": "pen"
+        },
+        {
+          "label": "Email Marketing",
+          "href": "/digital/email-marketing",
+          "icon": "messages"
+        },
+        {
+          "label": "WhatsApp Marketing",
+          "href": "/digital/whatsapp-marketing",
+          "icon": "messages"
+        },
+        {
+          "label": "Influencer Marketing",
+          "href": "/digital/influencer-marketing",
+          "icon": "users"
+        },
+        {
+          "label": "B2B Leads",
+          "href": "/digital/b2b-lead-generation",
+          "icon": "users"
+        },
+        {
+          "label": "Conversion (CRO)",
+          "href": "/digital/conversion-rate-optimization",
+          "icon": "rocket"
+        }
+      ]
+    ],
+    "links": [
+      {
+        "label": "SEO",
+        "href": "/digital/search-engine-optimization",
+        "icon": "chart"
+      },
+      {
+        "label": "Technical SEO",
+        "href": "/digital/technical-seo",
+        "icon": "terminal"
+      },
+      {
+        "label": "On-Page SEO",
+        "href": "/digital/on-page-seo",
+        "icon": "clipboard"
+      },
+      {
+        "label": "Off-Page SEO",
+        "href": "/digital/off-page-seo-and-link-building",
+        "icon": "link"
+      },
+      {
+        "label": "Local SEO",
+        "href": "/digital/local-seo-and-google-business-profile-optimization",
+        "icon": "building"
+      },
+      {
+        "label": "Enterprise SEO",
+        "href": "/digital/enterprise-seo",
+        "icon": "briefcase"
+      },
+      {
+        "label": "E-commerce SEO",
+        "href": "/digital/e-commerce-seo",
+        "icon": "cart"
+      },
+      {
+        "label": "AI SEO & GEO",
+        "href": "/digital/ai-seo-and-generative-engine-optimization",
+        "icon": "sparkles"
+      },
+      {
+        "label": "App Store SEO",
+        "href": "/digital/app-store-optimization",
+        "icon": "smartphone"
+      },
+      {
+        "label": "YouTube SEO",
+        "href": "/digital/youtube-seo",
+        "icon": "play"
+      },
+      {
+        "label": "SEO Audit",
+        "href": "/digital/seo-audit-and-consulting",
+        "icon": "clipboard"
+      },
+      {
+        "label": "SEO Content",
+        "href": "/digital/content-writing-and-optimization",
+        "icon": "pen"
+      },
+      {
+        "label": "Google Ads & PPC",
+        "href": "/digital/ppc-management",
+        "icon": "zap"
+      },
+      {
+        "label": "Meta Ads",
+        "href": "/digital/meta-ads",
+        "icon": "users"
+      },
+      {
+        "label": "Performance Ads",
+        "href": "/digital/performance-marketing",
+        "icon": "chart"
+      },
+      {
+        "label": "Social Media",
+        "href": "/digital/social-media-marketing",
+        "icon": "messages"
+      },
+      {
+        "label": "LinkedIn Marketing",
+        "href": "/digital/linkedin-marketing-and-advertising",
+        "icon": "briefcase"
+      },
+      {
+        "label": "YouTube Ads",
+        "href": "/digital/youtube-advertising-and-video-marketing",
+        "icon": "video"
+      },
+      {
+        "label": "Content Marketing",
+        "href": "/digital/content-marketing",
+        "icon": "pen"
+      },
+      {
+        "label": "Email Marketing",
+        "href": "/digital/email-marketing",
+        "icon": "messages"
+      },
+      {
+        "label": "WhatsApp Marketing",
+        "href": "/digital/whatsapp-marketing",
+        "icon": "messages"
+      },
+      {
+        "label": "Influencer Marketing",
+        "href": "/digital/influencer-marketing",
+        "icon": "users"
+      },
+      {
+        "label": "B2B Leads",
+        "href": "/digital/b2b-lead-generation",
+        "icon": "users"
+      },
+      {
+        "label": "Conversion (CRO)",
+        "href": "/digital/conversion-rate-optimization",
+        "icon": "rocket"
+      }
+    ],
+    "featured": {
+      "eyebrow": "Digital growth",
+      "title": "Build your digital presence",
+      "description": "Search, paid media, social, content, and brand in one plan.",
+      "href": "/digital",
+      "linkLabel": "Explore digital marketing",
+      "image": "/images/digital/menu/featured.webp",
+      "imageAlt": "Digital marketing planning across search, social, and paid media"
+    },
+    "video": "/images/about/digital-header-video.mp4"
+  },
+  "icons": {
+    "grid": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z\"></path></svg></span>",
+    "bot": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M7 8h10v10H7zM9 12h.01M15 12h.01M10 15h4M12 8V5M10 3h4M4 11h3M17 11h3\"></path></svg></span>",
+    "brain": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M9 4a3 3 0 0 0-5 3 3 3 0 0 0 0 5 3 3 0 0 0 3 5c0 3 3 5 5 3V5c0-3-3-4-3-1M15 4a3 3 0 0 1 5 3 3 3 0 0 1 0 5 3 3 0 0 1-3 5c0 3-3 5-5 3\"></path></svg></span>",
+    "messages": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 5h16v11H9l-5 4zM8 9h8M8 12h5\"></path></svg></span>",
+    "sparkles": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z\"></path></svg></span>",
+    "upload": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 16V5M8 9l4-4 4 4M5 15v5h14v-5\"></path></svg></span>",
+    "plug": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M8 3v5M16 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4\"></path></svg></span>",
+    "network": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3v5M6 21v-5h12v5M6 16v-4h12v4M12 8v4M3 21h6M15 21h6\"></path></svg></span>",
+    "code": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16\"></path></svg></span>",
+    "smartphone": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M7 2h10v20H7zM10 5h4M11 19h2\"></path></svg></span>",
+    "wand": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 20 17 7l-4-4L3 13zM14 6l4 4M19 3v2M22 6h-2M18 12v2\"></path></svg></span>",
+    "book": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 4h7a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H4zM20 4h-3a3 3 0 0 0-3 3v13a3 3 0 0 1 3-3h3z\"></path></svg></span>",
+    "terminal": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 5h16v14H4zM7 9l3 3-3 3M12 15h5\"></path></svg></span>",
+    "video": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6h11v12H4zM15 10l5-3v10l-5-3z\"></path></svg></span>",
+    "box": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 7 12 3l8 4v10l-8 4-8-4zM4 7l8 4 8-4M12 11v10\"></path></svg></span>",
+    "pen": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 20l1-5L16 4l4 4L9 19zM14 6l4 4\"></path></svg></span>",
+    "shieldCheck": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3 20 6v6c0 5-3 8-8 10-5-2-8-5-8-10V6zM8 12l3 3 5-6\"></path></svg></span>",
+    "git": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 3v12a3 3 0 1 0 2 0V8h8M16 5v6M13 8h6\"></path></svg></span>",
+    "clipboard": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M7 5h10v16H7zM9 5V3h6v2M10 10h4M10 14h4\"></path></svg></span>",
+    "chart": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 20V10M10 20V4M16 20v-7M22 20H2\"></path></svg></span>",
+    "server": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 4h16v6H4zM4 14h16v6H4zM7 7h.01M7 17h.01M10 7h7M10 17h7\"></path></svg></span>",
+    "users": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M3 21c0-4 3-6 6-6s6 2 6 6M17 11a3 3 0 1 0 0-6M16 15c3 0 5 2 5 5\"></path></svg></span>",
+    "cloud": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 18h12a4 4 0 0 0 0-8 6 6 0 0 0-11-1 4.5 4.5 0 0 0-1 9\"></path></svg></span>",
+    "shield": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3 20 6v6c0 5-3 8-8 10-5-2-8-5-8-10V6z\"></path></svg></span>",
+    "link": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2\"></path></svg></span>",
+    "cpu": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M8 8h8v8H8zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3\"></path></svg></span>",
+    "glasses": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 12h3l2-4h8l2 4h3M6 12a4 4 0 1 0 0 8 4 4 0 0 0 0-8M18 12a4 4 0 1 0 0 8 4 4 0 0 0 0-8M10 14h4\"></path></svg></span>",
+    "briefcase": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 7h16v13H4zM9 7V4h6v3M4 12h16M10 12v2h4v-2\"></path></svg></span>",
+    "landmark": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 9h18L12 3zM5 10v8M9 10v8M15 10v8M19 10v8M3 21h18\"></path></svg></span>",
+    "database": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6c0-2 4-3 8-3s8 1 8 3-4 3-8 3-8-1-8-3M4 6v6c0 2 4 3 8 3s8-1 8-3V6M4 12v6c0 2 4 3 8 3s8-1 8-3v-6\"></path></svg></span>",
+    "watch": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M9 2h6l1 4H8zM8 18h8l-1 4H9z\"></path><path d=\"M7 6h10v12H7z\"></path></svg></span>",
+    "dumbbell": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10\"></path></svg></span>",
+    "clock": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18\"></path><path d=\"M12 7v5l3 2\"></path></svg></span>",
+    "utensils": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 3v7M3 3v5c0 2 6 2 6 0V3M6 10v11M16 3v18M16 3c4 2 4 8 0 10\"></path></svg></span>",
+    "hardHat": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 14a8 8 0 0 1 16 0M3 14h18v4H3zM9 4v6M15 4v6\"></path></svg></span>",
+    "ev": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 15h14l-2-6H7zM7 15v3M17 15v3M9 18h6\"></path><path d=\"M13 4l-3 5h4l-3 5\"></path></svg></span>",
+    "truck": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 6h11v10H3zM14 10h4l3 3v3h-7zM7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4M18 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4\"></path></svg></span>",
+    "cart": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 4h2l2 11h10l3-7H6M9 20h.01M17 20h.01\"></path></svg></span>",
+    "sprout": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 21v-9M12 12c0-5-4-7-8-7 0 5 3 7 8 7M12 15c0-5 4-7 8-7 0 5-3 7-8 7\"></path></svg></span>",
+    "car": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 15h16l-2-7H6zM5 15v3M19 15v3M8 18h8M7 12h2M15 12h2\"></path></svg></span>",
+    "wallet": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 6h15v13H4zM4 8V5h12M15 11h6v4h-6z\"></path></svg></span>",
+    "clapper": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 8h16v12H4zM4 8l3-5h4L8 8M12 8l3-5h4l-3 5\"></path></svg></span>",
+    "graduation": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 9l9-5 9 5-9 5zM7 12v5c3 2 7 2 10 0v-5M21 9v6\"></path></svg></span>",
+    "calendar": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 5h16v16H4zM8 3v4M16 3v4M4 10h16\"></path></svg></span>",
+    "factory": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 21V10l6-4v4l6-4v15zM15 10h6v11M7 15h2M11 15h2M7 18h2M11 18h2\"></path></svg></span>",
+    "zap": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M13 2 5 14h7l-1 8 8-12h-7z\"></path></svg></span>",
+    "building": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 21V5h10v16M15 10h4v11M8 8h4M8 12h4M8 16h4M9 21v-2h2v2\"></path></svg></span>",
+    "play": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18\"></path><path d=\"m10 8 6 4-6 4z\"></path></svg></span>",
+    "bike": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 19a4 4 0 1 0 0-8 4 4 0 0 0 0 8M18 19a4 4 0 1 0 0-8 4 4 0 0 0 0 8M6 15l4-7h4l4 7M9 12h7M9 5h3\"></path></svg></span>",
+    "package": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 7 12 3l8 4-8 4zM4 7v10l8 4 8-4V7M12 11v10\"></path></svg></span>",
+    "gamepad": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 8h12l3 9-3 2-4-3h-4l-4 3-3-2zM8 11v4M6 13h4M16 12h.01M18 14h.01\"></path></svg></span>",
+    "plane": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 13l8-2 4-8 2 1-2 7 6 3 4-1 1 2-3 3-1 5 2-1 1-6-4-3z\"></path></svg></span>",
+    "store": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 9h16l-2-5H6zM5 9v11h14V9M9 20v-6h6v6\"></path></svg></span>",
+    "handHeart": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 12h4l3 7h6l5-5-2-2-4 3-3-6H7M14 6c1-3 5-2 5 1 0 3-5 5-5 5s-5-2-5-5c0-3 4-4 5-1\"></path></svg></span>",
+    "radio": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M5 19h14M8 16a6 6 0 0 1 8 0M10 13a3 3 0 0 1 4 0M12 9v12\"></path></svg></span>",
+    "rocket": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M8 16c-3 0-5 2-5 5 3 0 5-2 5-5M9 15l-2-4 6-8 4 1 1 4-8 6zM14 7h.01\"></path></svg></span>",
+    "heartPulse": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M3 12h4l2-4 3 8 2-4h7M5 6c-3 2-2 7 1 10l6 5 6-5c3-3 4-8 1-10-3-2-6 0-7 2-1-2-4-4-7-2\"></path></svg></span>",
+    "heart": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M19.5 12.6c1.2-1.2 2.5-2.6 2.5-4.6A4.5 4.5 0 0 0 12 5.2 4.5 4.5 0 0 0 2 8c0 2 1.3 3.4 2.5 4.6L12 20z\"></path></svg></span>",
+    "newspaper": "<span class=\"mega-menu-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M4 5h14v14H4zM18 8h2v11H7M7 8h4v4H7zM13 8h2M13 11h2M7 15h8\"></path></svg></span>"
+  },
+  "flags": {
+    "india": "<svg class=\"foot-country-flag\" viewBox=\"0 0 30 20\" aria-hidden=\"true\"><path fill=\"#ff9933\" d=\"M0 0h30v7H0z\"></path><path fill=\"#fff\" d=\"M0 7h30v6H0z\"></path><path fill=\"#138808\" d=\"M0 13h30v7H0z\"></path><circle cx=\"15\" cy=\"10\" r=\"2.5\" fill=\"none\" stroke=\"#000080\" stroke-width=\"0.6\"></circle><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(0 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(15 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(30 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(45 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(60 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(75 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(90 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(105 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(120 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(135 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(150 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(165 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(180 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(195 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(210 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(225 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(240 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(255 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(270 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(285 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(300 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(315 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(330 15 10)\"></path><path d=\"M15 10v-2.5\" stroke=\"#000080\" stroke-width=\"0.2\" transform=\"rotate(345 15 10)\"></path></svg>",
+    "canada": "<svg class=\"foot-country-flag\" viewBox=\"0 0 30 20\" aria-hidden=\"true\"><path fill=\"#fff\" d=\"M0 0h30v20H0z\"></path><path fill=\"#d80621\" d=\"M0 0h7.5v20H0zM22.5 0H30v20h-7.5zM15 3l1.2 2.5 1.3-.7-.5 4 2-1 .5 1.2 2-.3-.8 2 1 .7-4.4 3.5.5 1.3-3-.5.2 3h-1l.2-3-3 .5.5-1.3-4.4-3.5 1-.7-.8-2 2 .3.5-1.2 2 1-.5-4 1.3.7z\"></path></svg>"
+  },
+  "ctaArrow": "<svg class=\"cta-arrow\" viewBox=\"0 0 16 16\" width=\"1em\" height=\"1em\" fill=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4.25 11.75 11.75 4.25M6.5 4.25h5.25V9.5\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>",
+  "footer": [
+    {
+      "id": "about",
+      "label": "About",
+      "links": [
+        {
+          "label": "About MyCloudPulse",
+          "href": "/about"
+        },
+        {
+          "label": "How We Work",
+          "href": "/how-we-work"
+        },
+        {
+          "label": "Life @ MyCloudPulse",
+          "href": "/life-at-mycloudpulse"
+        },
+        {
+          "label": "Our Core Team",
+          "href": "/our-core-team"
+        },
+        {
+          "label": "Career",
+          "href": "/career"
+        },
+        {
+          "label": "Contact Us",
+          "href": "/contact"
+        },
+        {
+          "label": "Client Testimonials",
+          "href": "/client-testimonials"
+        },
+        {
+          "label": "Partners",
+          "href": "/partners"
+        },
+        {
+          "label": "FAQs",
+          "href": "/faq"
+        },
+        {
+          "label": "Refund Policy",
+          "href": "/refund-policy"
+        },
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy-policy"
+        },
+        {
+          "label": "Terms and Conditions",
+          "href": "/terms-and-conditions"
+        }
+      ]
+    },
+    {
+      "id": "pulseai",
+      "label": "Pulse AI",
+      "href": "/ai-development",
+      "links": [
+        {
+          "label": "AI Agents",
+          "href": "/ai-agent-development"
+        },
+        {
+          "label": "AI/ML Consulting",
+          "href": "/ai-ml-consulting-services"
+        },
+        {
+          "label": "AI Chatbots",
+          "href": "/ai-chatbot-development-services"
+        },
+        {
+          "label": "AI Consulting",
+          "href": "/ai-development"
+        },
+        {
+          "label": "AI Deployment",
+          "href": "/ai-deployment-services"
+        },
+        {
+          "label": "AI Integration",
+          "href": "/ai-integration-services"
+        },
+        {
+          "label": "AI Models",
+          "href": "/ai-model-development"
+        },
+        {
+          "label": "AI Software",
+          "href": "/ai-software-development-services"
+        },
+        {
+          "label": "AI Mobile Apps",
+          "href": "/ai-mobile-app-development-services"
+        },
+        {
+          "label": "Generative AI",
+          "href": "/generative-ai-development"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "href": "/services",
+      "links": [
+        {
+          "label": "Product Development Services",
+          "href": "/product-development-services"
+        },
+        {
+          "label": "UI/UX Design",
+          "href": "/ui-ux-design"
+        },
+        {
+          "label": "Application Development",
+          "href": "/application-development"
+        },
+        {
+          "label": "Software Development",
+          "href": "/software-development"
+        },
+        {
+          "label": "QA and Testing",
+          "href": "/qa-and-testing"
+        },
+        {
+          "label": "DevOps",
+          "href": "/devops"
+        },
+        {
+          "label": "Product Management",
+          "href": "/digital-product-management"
+        },
+        {
+          "label": "Managed IT Services",
+          "href": "/managed-it-services"
+        },
+        {
+          "label": "IT Outsourcing",
+          "href": "/it-outsourcing"
+        },
+        {
+          "label": "Cloud",
+          "href": "/cloud-services"
+        }
+      ]
+    },
+    {
+      "id": "industries",
+      "label": "Industries",
+      "href": "/industries",
+      "links": [
+        {
+          "label": "Wearables",
+          "href": "/wearable-devices-app-development"
+        },
+        {
+          "label": "Fitness",
+          "href": "/fitness-app-development-services"
+        },
+        {
+          "label": "On-Demand",
+          "href": "/on-demand-app-development"
+        },
+        {
+          "label": "Restaurant",
+          "href": "/restaurant-app-development"
+        },
+        {
+          "label": "Construction",
+          "href": "/construction-software-development-services"
+        },
+        {
+          "label": "Politics",
+          "href": "/political-app-development"
+        },
+        {
+          "label": "EMobility",
+          "href": "/emobility-technology-solutions"
+        },
+        {
+          "label": "Logistics",
+          "href": "/logistics-software-development-services"
+        },
+        {
+          "label": "Agriculture",
+          "href": "/agriculture-software-development-services"
+        },
+        {
+          "label": "Automotive",
+          "href": "/automotive-software-development-services"
+        }
+      ]
+    },
+    {
+      "id": "digital",
+      "label": "Digital",
+      "href": "/digital",
+      "links": [
+        {
+          "label": "SEO",
+          "href": "/digital/search-engine-optimization"
+        },
+        {
+          "label": "Technical SEO",
+          "href": "/digital/technical-seo"
+        },
+        {
+          "label": "On-Page SEO",
+          "href": "/digital/on-page-seo"
+        },
+        {
+          "label": "Off-Page SEO",
+          "href": "/digital/off-page-seo-and-link-building"
+        },
+        {
+          "label": "Local SEO",
+          "href": "/digital/local-seo-and-google-business-profile-optimization"
+        },
+        {
+          "label": "Enterprise SEO",
+          "href": "/digital/enterprise-seo"
+        },
+        {
+          "label": "E-commerce SEO",
+          "href": "/digital/e-commerce-seo"
+        },
+        {
+          "label": "AI SEO & GEO",
+          "href": "/digital/ai-seo-and-generative-engine-optimization"
+        },
+        {
+          "label": "App Store SEO",
+          "href": "/digital/app-store-optimization"
+        },
+        {
+          "label": "YouTube SEO",
+          "href": "/digital/youtube-seo"
+        }
+      ]
+    }
+  ],
+  "socials": [
+    {
+      "name": "Pinterest",
+      "href": "https://www.pinterest.com/mycloudpulse/",
+      "icon": "pinterest"
+    },
+    {
+      "name": "Behance",
+      "href": "https://www.behance.net/cloudpulse",
+      "icon": "behance"
+    },
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/company/cloudpulse09/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Instagram",
+      "href": "https://www.instagram.com/mycloudpulse/",
+      "icon": "instagram"
+    }
+  ],
+  "form": {
+    "budgetRanges": [
+      "Under $10,000",
+      "$10,000 – $25,000",
+      "$25,000 – $50,000",
+      "$50,000 – $100,000",
+      "$100,000+",
+      "Not sure yet"
+    ],
+    "attachmentAccept": ".pdf,.doc,.docx,.jpg,.jpeg,.png",
+    "countries": [
+      [
+        "+91",
+        "in",
+        "India",
+        10
+      ],
+      [
+        "+1",
+        "us",
+        "United States",
+        10
+      ],
+      [
+        "+44",
+        "gb",
+        "United Kingdom",
+        10
+      ],
+      [
+        "+971",
+        "ae",
+        "United Arab Emirates",
+        9
+      ],
+      [
+        "+61",
+        "au",
+        "Australia",
+        9
+      ],
+      [
+        "+65",
+        "sg",
+        "Singapore",
+        8
+      ],
+      [
+        "+49",
+        "de",
+        "Germany",
+        11
+      ],
+      [
+        "+33",
+        "fr",
+        "France",
+        9
+      ],
+      [
+        "+81",
+        "jp",
+        "Japan",
+        10
+      ],
+      [
+        "+86",
+        "cn",
+        "China",
+        11
+      ],
+      [
+        "+93",
+        "af",
+        "Afghanistan",
+        9
+      ],
+      [
+        "+355",
+        "al",
+        "Albania",
+        9
+      ],
+      [
+        "+213",
+        "dz",
+        "Algeria",
+        9
+      ],
+      [
+        "+1684",
+        "as",
+        "American Samoa",
+        7
+      ],
+      [
+        "+376",
+        "ad",
+        "Andorra",
+        6
+      ],
+      [
+        "+244",
+        "ao",
+        "Angola",
+        9
+      ],
+      [
+        "+1264",
+        "ai",
+        "Anguilla",
+        7
+      ],
+      [
+        "+1268",
+        "ag",
+        "Antigua and Barbuda",
+        7
+      ],
+      [
+        "+54",
+        "ar",
+        "Argentina",
+        10
+      ],
+      [
+        "+374",
+        "am",
+        "Armenia",
+        8
+      ],
+      [
+        "+297",
+        "aw",
+        "Aruba",
+        7
+      ],
+      [
+        "+43",
+        "at",
+        "Austria",
+        10
+      ],
+      [
+        "+994",
+        "az",
+        "Azerbaijan",
+        9
+      ],
+      [
+        "+1242",
+        "bs",
+        "Bahamas",
+        7
+      ],
+      [
+        "+973",
+        "bh",
+        "Bahrain",
+        8
+      ],
+      [
+        "+880",
+        "bd",
+        "Bangladesh",
+        10
+      ],
+      [
+        "+1246",
+        "bb",
+        "Barbados",
+        7
+      ],
+      [
+        "+375",
+        "by",
+        "Belarus",
+        9
+      ],
+      [
+        "+32",
+        "be",
+        "Belgium",
+        9
+      ],
+      [
+        "+501",
+        "bz",
+        "Belize",
+        7
+      ],
+      [
+        "+229",
+        "bj",
+        "Benin",
+        8
+      ],
+      [
+        "+1441",
+        "bm",
+        "Bermuda",
+        7
+      ],
+      [
+        "+975",
+        "bt",
+        "Bhutan",
+        8
+      ],
+      [
+        "+591",
+        "bo",
+        "Bolivia",
+        8
+      ],
+      [
+        "+387",
+        "ba",
+        "Bosnia and Herzegovina",
+        8
+      ],
+      [
+        "+267",
+        "bw",
+        "Botswana",
+        8
+      ],
+      [
+        "+55",
+        "br",
+        "Brazil",
+        11
+      ],
+      [
+        "+1284",
+        "vg",
+        "British Virgin Islands",
+        7
+      ],
+      [
+        "+673",
+        "bn",
+        "Brunei",
+        7
+      ],
+      [
+        "+359",
+        "bg",
+        "Bulgaria",
+        9
+      ],
+      [
+        "+226",
+        "bf",
+        "Burkina Faso",
+        8
+      ],
+      [
+        "+257",
+        "bi",
+        "Burundi",
+        8
+      ],
+      [
+        "+855",
+        "kh",
+        "Cambodia",
+        9
+      ],
+      [
+        "+237",
+        "cm",
+        "Cameroon",
+        9
+      ],
+      [
+        "+1",
+        "ca",
+        "Canada",
+        10
+      ],
+      [
+        "+238",
+        "cv",
+        "Cape Verde",
+        7
+      ],
+      [
+        "+1345",
+        "ky",
+        "Cayman Islands",
+        7
+      ],
+      [
+        "+236",
+        "cf",
+        "Central African Republic",
+        8
+      ],
+      [
+        "+235",
+        "td",
+        "Chad",
+        8
+      ],
+      [
+        "+56",
+        "cl",
+        "Chile",
+        9
+      ],
+      [
+        "+57",
+        "co",
+        "Colombia",
+        10
+      ],
+      [
+        "+269",
+        "km",
+        "Comoros",
+        7
+      ],
+      [
+        "+242",
+        "cg",
+        "Congo",
+        9
+      ],
+      [
+        "+243",
+        "cd",
+        "Congo (DRC)",
+        9
+      ],
+      [
+        "+682",
+        "ck",
+        "Cook Islands",
+        5
+      ],
+      [
+        "+506",
+        "cr",
+        "Costa Rica",
+        8
+      ],
+      [
+        "+225",
+        "ci",
+        "Côte d'Ivoire",
+        10
+      ],
+      [
+        "+385",
+        "hr",
+        "Croatia",
+        9
+      ],
+      [
+        "+53",
+        "cu",
+        "Cuba",
+        8
+      ],
+      [
+        "+357",
+        "cy",
+        "Cyprus",
+        8
+      ],
+      [
+        "+420",
+        "cz",
+        "Czech Republic",
+        9
+      ],
+      [
+        "+45",
+        "dk",
+        "Denmark",
+        8
+      ],
+      [
+        "+253",
+        "dj",
+        "Djibouti",
+        8
+      ],
+      [
+        "+1767",
+        "dm",
+        "Dominica",
+        7
+      ],
+      [
+        "+1809",
+        "do",
+        "Dominican Republic",
+        10
+      ],
+      [
+        "+593",
+        "ec",
+        "Ecuador",
+        9
+      ],
+      [
+        "+20",
+        "eg",
+        "Egypt",
+        10
+      ],
+      [
+        "+503",
+        "sv",
+        "El Salvador",
+        8
+      ],
+      [
+        "+240",
+        "gq",
+        "Equatorial Guinea",
+        9
+      ],
+      [
+        "+291",
+        "er",
+        "Eritrea",
+        7
+      ],
+      [
+        "+372",
+        "ee",
+        "Estonia",
+        8
+      ],
+      [
+        "+268",
+        "sz",
+        "Eswatini",
+        8
+      ],
+      [
+        "+251",
+        "et",
+        "Ethiopia",
+        9
+      ],
+      [
+        "+500",
+        "fk",
+        "Falkland Islands",
+        5
+      ],
+      [
+        "+298",
+        "fo",
+        "Faroe Islands",
+        6
+      ],
+      [
+        "+679",
+        "fj",
+        "Fiji",
+        7
+      ],
+      [
+        "+358",
+        "fi",
+        "Finland",
+        10
+      ],
+      [
+        "+594",
+        "gf",
+        "French Guiana",
+        9
+      ],
+      [
+        "+689",
+        "pf",
+        "French Polynesia",
+        8
+      ],
+      [
+        "+241",
+        "ga",
+        "Gabon",
+        8
+      ],
+      [
+        "+220",
+        "gm",
+        "Gambia",
+        7
+      ],
+      [
+        "+995",
+        "ge",
+        "Georgia",
+        9
+      ],
+      [
+        "+233",
+        "gh",
+        "Ghana",
+        9
+      ],
+      [
+        "+350",
+        "gi",
+        "Gibraltar",
+        8
+      ],
+      [
+        "+30",
+        "gr",
+        "Greece",
+        10
+      ],
+      [
+        "+299",
+        "gl",
+        "Greenland",
+        6
+      ],
+      [
+        "+1473",
+        "gd",
+        "Grenada",
+        7
+      ],
+      [
+        "+590",
+        "gp",
+        "Guadeloupe",
+        9
+      ],
+      [
+        "+1671",
+        "gu",
+        "Guam",
+        7
+      ],
+      [
+        "+502",
+        "gt",
+        "Guatemala",
+        8
+      ],
+      [
+        "+224",
+        "gn",
+        "Guinea",
+        9
+      ],
+      [
+        "+245",
+        "gw",
+        "Guinea-Bissau",
+        7
+      ],
+      [
+        "+592",
+        "gy",
+        "Guyana",
+        7
+      ],
+      [
+        "+509",
+        "ht",
+        "Haiti",
+        8
+      ],
+      [
+        "+504",
+        "hn",
+        "Honduras",
+        8
+      ],
+      [
+        "+852",
+        "hk",
+        "Hong Kong",
+        8
+      ],
+      [
+        "+36",
+        "hu",
+        "Hungary",
+        9
+      ],
+      [
+        "+354",
+        "is",
+        "Iceland",
+        7
+      ],
+      [
+        "+62",
+        "id",
+        "Indonesia",
+        11
+      ],
+      [
+        "+98",
+        "ir",
+        "Iran",
+        10
+      ],
+      [
+        "+964",
+        "iq",
+        "Iraq",
+        10
+      ],
+      [
+        "+353",
+        "ie",
+        "Ireland",
+        9
+      ],
+      [
+        "+972",
+        "il",
+        "Israel",
+        9
+      ],
+      [
+        "+39",
+        "it",
+        "Italy",
+        10
+      ],
+      [
+        "+1876",
+        "jm",
+        "Jamaica",
+        7
+      ],
+      [
+        "+962",
+        "jo",
+        "Jordan",
+        9
+      ],
+      [
+        "+7",
+        "kz",
+        "Kazakhstan",
+        10
+      ],
+      [
+        "+254",
+        "ke",
+        "Kenya",
+        10
+      ],
+      [
+        "+686",
+        "ki",
+        "Kiribati",
+        8
+      ],
+      [
+        "+383",
+        "xk",
+        "Kosovo",
+        8
+      ],
+      [
+        "+965",
+        "kw",
+        "Kuwait",
+        8
+      ],
+      [
+        "+996",
+        "kg",
+        "Kyrgyzstan",
+        9
+      ],
+      [
+        "+856",
+        "la",
+        "Laos",
+        10
+      ],
+      [
+        "+371",
+        "lv",
+        "Latvia",
+        8
+      ],
+      [
+        "+961",
+        "lb",
+        "Lebanon",
+        8
+      ],
+      [
+        "+266",
+        "ls",
+        "Lesotho",
+        8
+      ],
+      [
+        "+231",
+        "lr",
+        "Liberia",
+        8
+      ],
+      [
+        "+218",
+        "ly",
+        "Libya",
+        9
+      ],
+      [
+        "+423",
+        "li",
+        "Liechtenstein",
+        7
+      ],
+      [
+        "+370",
+        "lt",
+        "Lithuania",
+        8
+      ],
+      [
+        "+352",
+        "lu",
+        "Luxembourg",
+        9
+      ],
+      [
+        "+853",
+        "mo",
+        "Macau",
+        8
+      ],
+      [
+        "+261",
+        "mg",
+        "Madagascar",
+        9
+      ],
+      [
+        "+265",
+        "mw",
+        "Malawi",
+        9
+      ],
+      [
+        "+60",
+        "my",
+        "Malaysia",
+        10
+      ],
+      [
+        "+960",
+        "mv",
+        "Maldives",
+        7
+      ],
+      [
+        "+223",
+        "ml",
+        "Mali",
+        8
+      ],
+      [
+        "+356",
+        "mt",
+        "Malta",
+        8
+      ],
+      [
+        "+692",
+        "mh",
+        "Marshall Islands",
+        7
+      ],
+      [
+        "+596",
+        "mq",
+        "Martinique",
+        9
+      ],
+      [
+        "+222",
+        "mr",
+        "Mauritania",
+        8
+      ],
+      [
+        "+230",
+        "mu",
+        "Mauritius",
+        8
+      ],
+      [
+        "+52",
+        "mx",
+        "Mexico",
+        10
+      ],
+      [
+        "+691",
+        "fm",
+        "Micronesia",
+        7
+      ],
+      [
+        "+373",
+        "md",
+        "Moldova",
+        8
+      ],
+      [
+        "+377",
+        "mc",
+        "Monaco",
+        8
+      ],
+      [
+        "+976",
+        "mn",
+        "Mongolia",
+        8
+      ],
+      [
+        "+382",
+        "me",
+        "Montenegro",
+        8
+      ],
+      [
+        "+1664",
+        "ms",
+        "Montserrat",
+        7
+      ],
+      [
+        "+212",
+        "ma",
+        "Morocco",
+        9
+      ],
+      [
+        "+258",
+        "mz",
+        "Mozambique",
+        9
+      ],
+      [
+        "+95",
+        "mm",
+        "Myanmar",
+        9
+      ],
+      [
+        "+264",
+        "na",
+        "Namibia",
+        9
+      ],
+      [
+        "+674",
+        "nr",
+        "Nauru",
+        7
+      ],
+      [
+        "+977",
+        "np",
+        "Nepal",
+        10
+      ],
+      [
+        "+31",
+        "nl",
+        "Netherlands",
+        9
+      ],
+      [
+        "+687",
+        "nc",
+        "New Caledonia",
+        6
+      ],
+      [
+        "+64",
+        "nz",
+        "New Zealand",
+        9
+      ],
+      [
+        "+505",
+        "ni",
+        "Nicaragua",
+        8
+      ],
+      [
+        "+227",
+        "ne",
+        "Niger",
+        8
+      ],
+      [
+        "+234",
+        "ng",
+        "Nigeria",
+        10
+      ],
+      [
+        "+683",
+        "nu",
+        "Niue",
+        4
+      ],
+      [
+        "+850",
+        "kp",
+        "North Korea",
+        10
+      ],
+      [
+        "+389",
+        "mk",
+        "North Macedonia",
+        8
+      ],
+      [
+        "+1670",
+        "mp",
+        "Northern Mariana Islands",
+        7
+      ],
+      [
+        "+47",
+        "no",
+        "Norway",
+        8
+      ],
+      [
+        "+968",
+        "om",
+        "Oman",
+        8
+      ],
+      [
+        "+92",
+        "pk",
+        "Pakistan",
+        10
+      ],
+      [
+        "+680",
+        "pw",
+        "Palau",
+        7
+      ],
+      [
+        "+970",
+        "ps",
+        "Palestine",
+        9
+      ],
+      [
+        "+507",
+        "pa",
+        "Panama",
+        8
+      ],
+      [
+        "+675",
+        "pg",
+        "Papua New Guinea",
+        8
+      ],
+      [
+        "+595",
+        "py",
+        "Paraguay",
+        9
+      ],
+      [
+        "+51",
+        "pe",
+        "Peru",
+        9
+      ],
+      [
+        "+63",
+        "ph",
+        "Philippines",
+        10
+      ],
+      [
+        "+48",
+        "pl",
+        "Poland",
+        9
+      ],
+      [
+        "+351",
+        "pt",
+        "Portugal",
+        9
+      ],
+      [
+        "+1787",
+        "pr",
+        "Puerto Rico",
+        10
+      ],
+      [
+        "+974",
+        "qa",
+        "Qatar",
+        8
+      ],
+      [
+        "+262",
+        "re",
+        "Réunion",
+        9
+      ],
+      [
+        "+40",
+        "ro",
+        "Romania",
+        10
+      ],
+      [
+        "+7",
+        "ru",
+        "Russia",
+        10
+      ],
+      [
+        "+250",
+        "rw",
+        "Rwanda",
+        9
+      ],
+      [
+        "+1869",
+        "kn",
+        "Saint Kitts and Nevis",
+        7
+      ],
+      [
+        "+1758",
+        "lc",
+        "Saint Lucia",
+        7
+      ],
+      [
+        "+1784",
+        "vc",
+        "Saint Vincent and the Grenadines",
+        7
+      ],
+      [
+        "+685",
+        "ws",
+        "Samoa",
+        7
+      ],
+      [
+        "+378",
+        "sm",
+        "San Marino",
+        10
+      ],
+      [
+        "+239",
+        "st",
+        "Sao Tome and Principe",
+        7
+      ],
+      [
+        "+966",
+        "sa",
+        "Saudi Arabia",
+        9
+      ],
+      [
+        "+221",
+        "sn",
+        "Senegal",
+        9
+      ],
+      [
+        "+381",
+        "rs",
+        "Serbia",
+        9
+      ],
+      [
+        "+248",
+        "sc",
+        "Seychelles",
+        7
+      ],
+      [
+        "+232",
+        "sl",
+        "Sierra Leone",
+        8
+      ],
+      [
+        "+421",
+        "sk",
+        "Slovakia",
+        9
+      ],
+      [
+        "+386",
+        "si",
+        "Slovenia",
+        8
+      ],
+      [
+        "+677",
+        "sb",
+        "Solomon Islands",
+        7
+      ],
+      [
+        "+252",
+        "so",
+        "Somalia",
+        8
+      ],
+      [
+        "+27",
+        "za",
+        "South Africa",
+        9
+      ],
+      [
+        "+82",
+        "kr",
+        "South Korea",
+        10
+      ],
+      [
+        "+211",
+        "ss",
+        "South Sudan",
+        9
+      ],
+      [
+        "+34",
+        "es",
+        "Spain",
+        9
+      ],
+      [
+        "+94",
+        "lk",
+        "Sri Lanka",
+        9
+      ],
+      [
+        "+249",
+        "sd",
+        "Sudan",
+        9
+      ],
+      [
+        "+597",
+        "sr",
+        "Suriname",
+        7
+      ],
+      [
+        "+46",
+        "se",
+        "Sweden",
+        9
+      ],
+      [
+        "+41",
+        "ch",
+        "Switzerland",
+        9
+      ],
+      [
+        "+963",
+        "sy",
+        "Syria",
+        9
+      ],
+      [
+        "+886",
+        "tw",
+        "Taiwan",
+        9
+      ],
+      [
+        "+992",
+        "tj",
+        "Tajikistan",
+        9
+      ],
+      [
+        "+255",
+        "tz",
+        "Tanzania",
+        9
+      ],
+      [
+        "+66",
+        "th",
+        "Thailand",
+        9
+      ],
+      [
+        "+670",
+        "tl",
+        "Timor-Leste",
+        8
+      ],
+      [
+        "+228",
+        "tg",
+        "Togo",
+        8
+      ],
+      [
+        "+690",
+        "tk",
+        "Tokelau",
+        4
+      ],
+      [
+        "+676",
+        "to",
+        "Tonga",
+        5
+      ],
+      [
+        "+1868",
+        "tt",
+        "Trinidad and Tobago",
+        7
+      ],
+      [
+        "+216",
+        "tn",
+        "Tunisia",
+        8
+      ],
+      [
+        "+90",
+        "tr",
+        "Turkey",
+        10
+      ],
+      [
+        "+993",
+        "tm",
+        "Turkmenistan",
+        8
+      ],
+      [
+        "+1649",
+        "tc",
+        "Turks and Caicos Islands",
+        7
+      ],
+      [
+        "+688",
+        "tv",
+        "Tuvalu",
+        5
+      ],
+      [
+        "+1340",
+        "vi",
+        "U.S. Virgin Islands",
+        7
+      ],
+      [
+        "+256",
+        "ug",
+        "Uganda",
+        9
+      ],
+      [
+        "+380",
+        "ua",
+        "Ukraine",
+        9
+      ],
+      [
+        "+598",
+        "uy",
+        "Uruguay",
+        8
+      ],
+      [
+        "+998",
+        "uz",
+        "Uzbekistan",
+        9
+      ],
+      [
+        "+678",
+        "vu",
+        "Vanuatu",
+        7
+      ],
+      [
+        "+379",
+        "va",
+        "Vatican City",
+        10
+      ],
+      [
+        "+58",
+        "ve",
+        "Venezuela",
+        10
+      ],
+      [
+        "+84",
+        "vn",
+        "Vietnam",
+        9
+      ],
+      [
+        "+681",
+        "wf",
+        "Wallis and Futuna",
+        6
+      ],
+      [
+        "+967",
+        "ye",
+        "Yemen",
+        9
+      ],
+      [
+        "+260",
+        "zm",
+        "Zambia",
+        9
+      ],
+      [
+        "+263",
+        "zw",
+        "Zimbabwe",
+        9
+      ]
+    ]
+  }
+}
