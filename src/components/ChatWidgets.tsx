@@ -8,89 +8,93 @@ import { isCpadminPath } from '@/lib/isCpadminPath';
 import styles from './ChatWidgets.module.scss';
 
 const WHATSAPP_HREF = 'https://wa.me/918905817413';
-const ZENDESK_SNIPPET_ID = 'ze-snippet';
-const ZENDESK_SNIPPET_SRC =
-  'https://static.zdassets.com/ekr/snippet.js?key=9214a0ea-d34d-43f8-ab51-a20b873ec7eb';
+const ZOHO_SCRIPT_ID = 'zsiqscript';
+const ZOHO_SCRIPT_SRC =
+  'https://salesiq.zohopublic.in/widget?wc=siq99ecb944582c19da5f0fcf894fad4d8025f20647838c0d7aa1876fb427f25d67';
 
-type ZendeskCommand = (...args: unknown[]) => void;
+type ZohoVisibility = 'show' | 'hide';
+
+type ZohoSalesIQ = {
+  ready?: () => void;
+  floatbutton?: { visible: (state: ZohoVisibility) => void };
+  floatwindow?: {
+    visible: (state: ZohoVisibility) => void;
+    minimize?: (callback: () => void) => void;
+  };
+};
 
 declare global {
   interface Window {
-    zE?: ZendeskCommand;
-    zEACLoaded?: boolean;
+    $zoho?: {
+      salesiq?: ZohoSalesIQ;
+    };
   }
 }
 
-function loadZendesk(): Promise<void> {
-  if (typeof window.zE === 'function' && document.getElementById(ZENDESK_SNIPPET_ID)) {
+function salesiq(): ZohoSalesIQ {
+  window.$zoho = window.$zoho || {};
+  window.$zoho.salesiq = window.$zoho.salesiq || { ready() {} };
+  return window.$zoho.salesiq;
+}
+
+function loadZoho(): Promise<void> {
+  const widget = salesiq();
+  if (document.getElementById(ZOHO_SCRIPT_ID) && widget.floatwindow) {
     return Promise.resolve();
   }
 
   return new Promise((resolve, reject) => {
-    const existing = document.getElementById(ZENDESK_SNIPPET_ID) as HTMLScriptElement | null;
+    const previousReady = widget.ready;
+    widget.ready = () => {
+      previousReady?.();
+      resolve();
+    };
+
+    const existing = document.getElementById(ZOHO_SCRIPT_ID) as HTMLScriptElement | null;
     if (existing) {
-      existing.addEventListener('load', () => resolve(), { once: true });
-      existing.addEventListener('error', () => reject(new Error('Zendesk failed to load')), { once: true });
+      existing.addEventListener('error', () => reject(new Error('Zoho SalesIQ failed to load')), { once: true });
       return;
     }
 
     const script = document.createElement('script');
-    script.id = ZENDESK_SNIPPET_ID;
-    script.async = true;
-    script.src = ZENDESK_SNIPPET_SRC;
-    script.onload = () => resolve();
-    script.onerror = () => reject(new Error('Zendesk failed to load'));
+    script.id = ZOHO_SCRIPT_ID;
+    script.defer = true;
+    script.src = ZOHO_SCRIPT_SRC;
+    script.onerror = () => reject(new Error('Zoho SalesIQ failed to load'));
     document.body.appendChild(script);
   });
 }
 
-function runZendesk(command: string, action: string) {
-  if (typeof window.zE !== 'function') return;
+function hideZohoLauncher() {
   try {
-    window.zE(command, action);
+    salesiq().floatbutton?.visible('hide');
   } catch {
     // Widget API may not be ready yet for this command.
   }
 }
 
-function whenZendeskReady(run: () => void) {
-  if (typeof window.zE !== 'function') return;
+function setZohoChatOpenClass(open: boolean) {
+  document.body.classList.toggle('zoho-chat-open', open);
+}
 
-  let done = false;
-  const once = () => {
-    if (done) return;
-    done = true;
-    run();
-  };
-
+function openZohoChat() {
   try {
-    window.zE('messenger:on', 'ready', once);
+    hideZohoLauncher();
+    salesiq().floatwindow?.visible('show');
+    setZohoChatOpenClass(true);
   } catch {
-    // Continue with the timeout fallback.
+    // Widget API may not be ready yet for this command.
   }
-
-  window.setTimeout(once, 0);
 }
 
-function setZendeskChatOpenClass(open: boolean) {
-  document.body.classList.toggle('zendesk-chat-open', open);
-}
-
-function openZendeskChat() {
-  whenZendeskReady(() => {
-    setZendeskChatOpenClass(true);
-    runZendesk('messenger', 'show');
-    runZendesk('messenger', 'open');
-  });
-}
-
-function closeZendeskChat() {
-  whenZendeskReady(() => {
-    runZendesk('messenger', 'close');
-    // Re-hide so Zendesk’s launcher/greeting does not reappear next to ours.
-    runZendesk('messenger', 'hide');
-    setZendeskChatOpenClass(false);
-  });
+function closeZohoChat() {
+  try {
+    salesiq().floatwindow?.visible('hide');
+    hideZohoLauncher();
+    setZohoChatOpenClass(false);
+  } catch {
+    // Widget API may not be ready yet for this command.
+  }
 }
 
 function HeadsetIcon() {
@@ -143,39 +147,30 @@ export function ChatWidgets() {
     let cancelled = false;
     const hideTimers: number[] = [];
 
-    const keepZendeskHidden = () => {
+    const keepZohoLauncherHidden = () => {
       if (cancelled || openedRef.current) return;
-      runZendesk('messenger', 'hide');
-      setZendeskChatOpenClass(false);
+      hideZohoLauncher();
+      setZohoChatOpenClass(false);
     };
 
-    loadZendesk()
+    loadZoho()
       .then(() => {
-        whenZendeskReady(() => {
-          // Hide Zendesk’s own launcher + greeting so only our invite CTA shows.
-          keepZendeskHidden();
-          // Zendesk can re-show a proactive greeting after ready; re-hide briefly.
-          [300, 1000, 2500, 5000, 8000].forEach((ms) => {
-            hideTimers.push(window.setTimeout(keepZendeskHidden, ms));
-          });
-          try {
-            // Keep our launcher icon in sync when the user closes Zendesk itself.
-            window.zE?.('messenger:on', 'close', () => {
-              setOpened(false);
-              openedRef.current = false;
-              keepZendeskHidden();
-              setInviteVisible(!dismissed.current);
-            });
-            window.zE?.('messenger:on', 'open', () => {
-              setOpened(true);
-              openedRef.current = true;
-              setZendeskChatOpenClass(true);
-              setInviteVisible(false);
-            });
-          } catch {
-            // Widget API may not expose these events yet.
-          }
+        if (cancelled) return;
+        // Hide Zoho’s own launcher so only our invite CTA shows.
+        keepZohoLauncherHidden();
+        [300, 1000, 2500, 5000, 8000].forEach((ms) => {
+          hideTimers.push(window.setTimeout(keepZohoLauncherHidden, ms));
         });
+        try {
+          salesiq().floatwindow?.minimize?.(() => {
+            setOpened(false);
+            openedRef.current = false;
+            keepZohoLauncherHidden();
+            setInviteVisible(!dismissed.current);
+          });
+        } catch {
+          // Widget API may not expose this event yet.
+        }
       })
       .catch(() => {
         // The button retries the load when it is clicked.
@@ -208,7 +203,7 @@ export function ChatWidgets() {
       if (event.key !== 'Escape') return;
       if (openedRef.current) {
         setOpened(false);
-        closeZendeskChat();
+        closeZohoChat();
         setInviteVisible(!dismissed.current);
         launchRef.current?.focus();
         return;
@@ -228,8 +223,8 @@ export function ChatWidgets() {
     setOpened(true);
     setInviteVisible(false);
     try {
-      await loadZendesk();
-      openZendeskChat();
+      await loadZoho();
+      openZohoChat();
     } catch {
       setOpened(false);
     }
@@ -237,7 +232,7 @@ export function ChatWidgets() {
 
   const closeChat = () => {
     setOpened(false);
-    closeZendeskChat();
+    closeZohoChat();
     setInviteVisible(!dismissed.current);
     launchRef.current?.focus();
   };

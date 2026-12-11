@@ -3728,45 +3728,13 @@ a.portfolio-project-card:focus-visible .portfolio-project-copy strong {
   }
 }
 
-/* Hide Zendesk launcher + proactive greeting only (keep our invite CTA).
-   Do not zero Messaging window / web_widget dimensions here — that clipped
-   the open messenger (Zendesk sets ~380×700 inline; height:auto overrode it). */
-iframe#launcher,
-iframe[title='Button to launch messaging window'],
-iframe[title='Number of unread messages'],
-iframe[title*='Message from' i],
-iframe[title*='Close message' i],
-iframe[title*='Greeting' i],
-iframe[title*='How can I' i],
-iframe[title='No content' i],
-iframe[title='no content' i] {
+/* Hide Zoho SalesIQ’s own launcher. Our invite button opens the chat window. */
+#zsiq_float,
+.zsiq_floatmain,
+.zsiq_custommain {
   display: none !important;
   visibility: hidden !important;
   pointer-events: none !important;
-  width: 0 !important;
-  height: 0 !important;
-  opacity: 0 !important;
-}
-
-/* Keep Zendesk conversation closed until opened from our CTA / launch button */
-body:not(.zendesk-chat-open) iframe[title='Messaging window'],
-body:not(.zendesk-chat-open) iframe[title*='Messaging window'],
-body:not(.zendesk-chat-open) iframe[name='Messaging window'],
-body:not(.zendesk-chat-open) div[data-product='web_widget'] {
-  display: none !important;
-  visibility: hidden !important;
-  pointer-events: none !important;
-}
-
-/* Show messenger at Zendesk’s own size — never force width/height:auto */
-body.zendesk-chat-open div[data-product='web_widget'],
-body.zendesk-chat-open iframe[title='Messaging window'],
-body.zendesk-chat-open iframe[title*='Messaging window'],
-body.zendesk-chat-open iframe[name='Messaging window'] {
-  display: block !important;
-  visibility: visible !important;
-  pointer-events: auto !important;
-  opacity: 1 !important;
 }
 
 .cookie-bar {
