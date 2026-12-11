@@ -120,16 +120,34 @@ export function ScrollReveal() {
       document.body.classList.add('scroll-reveal-ready');
     };
 
-    let scanFrame = window.requestAnimationFrame(scan);
+    let scanFrame = 0;
+    let idleHandle = 0;
     const main = document.querySelector('main');
     const mutationObserver = new MutationObserver(() => {
       window.cancelAnimationFrame(scanFrame);
       scanFrame = window.requestAnimationFrame(scan);
     });
 
-    if (main) mutationObserver.observe(main, { childList: true, subtree: true });
+    // Server-rendered sections inside Suspense hydrate after this effect; touching their DOM
+    // earlier causes hydration mismatches, so wait for load + idle before the first scan.
+    const start = () => {
+      scanFrame = window.requestAnimationFrame(scan);
+      if (main) mutationObserver.observe(main, { childList: true, subtree: true });
+    };
+    const scheduleStart = () => {
+      idleHandle =
+        typeof window.requestIdleCallback === 'function'
+          ? window.requestIdleCallback(start, { timeout: 1500 })
+          : window.setTimeout(start, 200);
+    };
+
+    if (document.readyState === 'complete') scheduleStart();
+    else window.addEventListener('load', scheduleStart, { once: true });
 
     return () => {
+      window.removeEventListener('load', scheduleStart);
+      if (typeof window.cancelIdleCallback === 'function') window.cancelIdleCallback(idleHandle);
+      window.clearTimeout(idleHandle);
       window.cancelAnimationFrame(scanFrame);
       mutationObserver.disconnect();
       observer.disconnect();

@@ -67,6 +67,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Cheap hints for contact-form geo/flags (fetched after idle, not on critical path). */}
         <link rel="dns-prefetch" href="https://get.geojs.io" />
         <link rel="dns-prefetch" href="https://flagcdn.com" />
+        {/* Without JS, entrance animations never run; show their server-rendered start state. */}
+        <noscript>
+          <style>{`[style*="opacity:0"]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
       </head>
       <body className={inter.className} suppressHydrationWarning>
         <ContactModalProvider>

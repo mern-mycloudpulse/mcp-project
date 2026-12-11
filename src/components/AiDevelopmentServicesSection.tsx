@@ -1,7 +1,7 @@
 'use client';
 import { CtaArrowIcon } from '@/components/icons/CtaArrowIcon';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
@@ -47,41 +47,14 @@ type AiDevelopmentServicesSectionProps = {
 };
 
 function CardMedia({ src, priority = false }: { src: string; priority?: boolean }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [active, setActive] = useState(priority);
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     setLoaded(false);
   }, [src]);
 
-  useEffect(() => {
-    if (active) return;
-    const node = ref.current;
-    if (!node) return;
-
-    if (typeof IntersectionObserver === 'undefined') {
-      setActive(true);
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry?.isIntersecting) return;
-        setActive(true);
-        observer.disconnect();
-      },
-      // Prefetch a bit earlier so cards are ready when they enter view.
-      { rootMargin: '280px 0px', threshold: 0.01 },
-    );
-
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, [active]);
-
   return (
     <div
-      ref={ref}
       className={`${styles.developmentMediaSlot}${loaded ? ` ${styles.developmentMediaSlotLoaded}` : ''}`}
       aria-busy={!loaded}
       aria-hidden="true"
@@ -91,21 +64,19 @@ function CardMedia({ src, priority = false }: { src: string; priority?: boolean 
           <span className={styles.developmentMediaSpinner} />
         </span>
       ) : null}
-      {active ? (
-        <Image
-          className={`${styles.developmentMediaImage}${loaded ? ` ${styles.developmentMediaImageLoaded}` : ''}`}
-          src={src || FALLBACK_IMAGE}
-          alt=""
-          fill
-          sizes="(max-width: 640px) 92vw, (max-width: 900px) 46vw, (max-width: 1200px) 31vw, 24vw"
-          unoptimized
-          priority={priority}
-          loading={priority ? 'eager' : 'lazy'}
-          decoding="async"
-          onLoad={() => setLoaded(true)}
-          onError={() => setLoaded(true)}
-        />
-      ) : null}
+      <Image
+        className={`${styles.developmentMediaImage}${loaded ? ` ${styles.developmentMediaImageLoaded}` : ''}`}
+        src={src || FALLBACK_IMAGE}
+        alt=""
+        fill
+        sizes="(max-width: 640px) 92vw, (max-width: 900px) 46vw, (max-width: 1200px) 31vw, 24vw"
+        unoptimized
+        priority={priority}
+        loading={priority ? 'eager' : 'lazy'}
+        decoding="async"
+        onLoad={() => setLoaded(true)}
+        onError={() => setLoaded(true)}
+      />
     </div>
   );
 }

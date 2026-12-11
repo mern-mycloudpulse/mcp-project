@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PortfolioReveal } from '@/components/portfolio/PortfolioReveal';
@@ -52,40 +52,14 @@ function LazyGalleryImage({
   useNaturalHeight?: boolean;
   priority?: boolean;
 }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const [active, setActive] = useState(priority);
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     setLoaded(false);
   }, [src]);
 
-  useEffect(() => {
-    if (active) return;
-    const node = ref.current;
-    if (!node) return;
-
-    if (typeof IntersectionObserver === 'undefined') {
-      setActive(true);
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry?.isIntersecting) return;
-        setActive(true);
-        observer.disconnect();
-      },
-      { rootMargin: '140px 0px', threshold: 0.01 },
-    );
-
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, [active]);
-
   return (
     <span
-      ref={ref}
       className={styles.lazyShot}
       style={{ aspectRatio: useNaturalHeight && loaded ? 'auto' : `${width} / ${height}` }}
     >
@@ -94,22 +68,20 @@ function LazyGalleryImage({
           <span className={styles.lazyShotSpinner} />
         </span>
       )}
-      {active ? (
-        <Image
-          src={src}
-          alt={alt}
-          width={width}
-          height={height}
-          className={`${styles.cardImage}${loaded ? ` ${styles.cardImageLoaded}` : ''}`}
-          sizes={sizes}
-          unoptimized
-          priority={priority}
-          loading={priority ? 'eager' : 'lazy'}
-          style={{ width: '100%', height: 'auto' }}
-          onLoad={() => setLoaded(true)}
-          onError={() => setLoaded(true)}
-        />
-      ) : null}
+      <Image
+        src={src}
+        alt={alt}
+        width={width}
+        height={height}
+        className={`${styles.cardImage}${loaded ? ` ${styles.cardImageLoaded}` : ''}`}
+        sizes={sizes}
+        unoptimized
+        priority={priority}
+        loading={priority ? 'eager' : 'lazy'}
+        style={{ width: '100%', height: 'auto' }}
+        onLoad={() => setLoaded(true)}
+        onError={() => setLoaded(true)}
+      />
     </span>
   );
 }

@@ -11,12 +11,12 @@ import '@/styles/home.scss';
 
 const Transform = dynamic(
   () => dynamicImport(() => import('@/components/Transform').then((m) => ({ default: m.Transform }))),
-  { loading: () => <SectionSkeleton />, ssr: false },
+  { loading: () => <SectionSkeleton /> },
 );
 
 const VideoSlider = dynamic(
   () => dynamicImport(() => import('@/components/VideoSlider').then((m) => ({ default: m.VideoSlider }))),
-  { loading: () => <SectionSkeleton />, ssr: false },
+  { loading: () => <SectionSkeleton /> },
 );
 
 const AIShowcaseSection = dynamic(
@@ -24,7 +24,7 @@ const AIShowcaseSection = dynamic(
     dynamicImport(() =>
       import('@/components/AIShowcaseSection').then((m) => ({ default: m.AIShowcaseSection })),
     ),
-  { loading: () => <SectionSkeleton variant="grid" />, ssr: false },
+  { loading: () => <SectionSkeleton variant="grid" /> },
 );
 
 const IndustriesServe = dynamic(
@@ -32,23 +32,23 @@ const IndustriesServe = dynamic(
     dynamicImport(() =>
       import('@/components/IndustriesServe').then((m) => ({ default: m.IndustriesServe })),
     ),
-  { loading: () => <SectionSkeleton variant="grid" />, ssr: false },
+  { loading: () => <SectionSkeleton variant="grid" /> },
 );
 
 const LifeAt = dynamic(
   () => dynamicImport(() => import('@/components/LifeAt').then((m) => ({ default: m.LifeAt }))),
-  { loading: () => <SectionSkeleton />, ssr: false },
+  { loading: () => <SectionSkeleton /> },
 );
 
 const WhyHire = dynamic(
   () => dynamicImport(() => import('@/components/WhyHire').then((m) => ({ default: m.WhyHire }))),
-  { loading: () => <SectionSkeleton variant="grid" />, ssr: false },
+  { loading: () => <SectionSkeleton variant="grid" /> },
 );
 
 const OurPartners = dynamic(
   () =>
     dynamicImport(() => import('@/components/OurPartners').then((m) => ({ default: m.OurPartners }))),
-  { loading: () => <SectionSkeleton variant="partners" />, ssr: false },
+  { loading: () => <SectionSkeleton variant="partners" /> },
 );
 
 const HireDevelopers = dynamic(
@@ -56,7 +56,7 @@ const HireDevelopers = dynamic(
     dynamicImport(() =>
       import('@/components/HireDevelopers').then((m) => ({ default: m.HireDevelopers })),
     ),
-  { loading: () => <SectionSkeleton variant="tech" />, ssr: false },
+  { loading: () => <SectionSkeleton variant="tech" /> },
 );
 
 const ExcellenceRecognition = dynamic(
@@ -64,7 +64,7 @@ const ExcellenceRecognition = dynamic(
     dynamicImport(() =>
       import('@/components/ExcellenceRecognition').then((m) => ({ default: m.ExcellenceRecognition })),
     ),
-  { loading: () => <SectionSkeleton variant="partners" />, ssr: false },
+  { loading: () => <SectionSkeleton variant="partners" /> },
 );
 
 const EngagementModels = dynamic(
@@ -72,13 +72,13 @@ const EngagementModels = dynamic(
     dynamicImport(() =>
       import('@/components/EngagementModels').then((m) => ({ default: m.EngagementModels })),
     ),
-  { loading: () => <SectionSkeleton variant="grid" />, ssr: false },
+  { loading: () => <SectionSkeleton variant="grid" /> },
 );
 
 const ClientWords = dynamic(
   () =>
     dynamicImport(() => import('@/components/ClientWords').then((m) => ({ default: m.ClientWords }))),
-  { loading: () => <SectionSkeleton />, ssr: false },
+  { loading: () => <SectionSkeleton /> },
 );
 
 export function Home() {

@@ -1,7 +1,7 @@
 'use client';
 import { CtaArrowIcon } from '@/components/icons/CtaArrowIcon';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion, useReducedMotion } from 'framer-motion';
@@ -130,7 +130,7 @@ function mediaKey(name: string) {
   return name.toLowerCase().replace(/[^a-z0-9]/g, '');
 }
 
-/** Mount next/image only when the card is near the viewport — stops all 58 cards fetching at once. */
+/** Image is in the server HTML; native lazy loading still defers off-screen downloads. */
 function LazyCardImage({
   src,
   alt,
@@ -144,58 +144,31 @@ function LazyCardImage({
   sizes: string;
   priority?: boolean;
 }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [active, setActive] = useState(priority);
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     setLoaded(false);
   }, [src]);
 
-  useEffect(() => {
-    if (active) return;
-    const node = ref.current;
-    if (!node) return;
-
-    if (typeof IntersectionObserver === 'undefined') {
-      setActive(true);
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry?.isIntersecting) return;
-        setActive(true);
-        observer.disconnect();
-      },
-      { rootMargin: '160px 0px', threshold: 0.01 },
-    );
-
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, [active]);
-
   return (
-    <div ref={ref} className={`${styles.cardMediaSlot}${loaded ? ` ${styles.cardMediaSlotLoaded}` : ''}`}>
+    <div className={`${styles.cardMediaSlot}${loaded ? ` ${styles.cardMediaSlotLoaded}` : ''}`}>
       {!loaded && (
         <span className={styles.cardMediaLoading} aria-hidden="true">
           <span className={styles.cardMediaSpinner} />
         </span>
       )}
-      {active ? (
-        <Image
-          className={`${className ?? ''} ${styles.cardMediaImage}${loaded ? ` ${styles.cardMediaImageLoaded}` : ''}`}
-          src={src}
-          alt={alt}
-          fill
-          sizes={sizes}
-          unoptimized
-          priority={priority}
-          loading={priority ? 'eager' : 'lazy'}
-          onLoad={() => setLoaded(true)}
-          onError={() => setLoaded(true)}
-        />
-      ) : null}
+      <Image
+        className={`${className ?? ''} ${styles.cardMediaImage}${loaded ? ` ${styles.cardMediaImageLoaded}` : ''}`}
+        src={src}
+        alt={alt}
+        fill
+        sizes={sizes}
+        unoptimized
+        priority={priority}
+        loading={priority ? 'eager' : 'lazy'}
+        onLoad={() => setLoaded(true)}
+        onError={() => setLoaded(true)}
+      />
     </div>
   );
 }

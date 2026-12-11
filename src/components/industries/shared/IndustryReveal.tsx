@@ -25,7 +25,8 @@ export function IndustryReveal({ pageId }: { pageId: string }) {
     );
 
     const register = (element: HTMLElement | null, variant: RevealVariant = 'up', delay = 0) => {
-      if (!element || element.hasAttribute('data-scroll-reveal-managed')) return;
+      // .lazy-mount sections hydrate later; mutating them first causes hydration mismatches.
+      if (!element || element.hasAttribute('data-scroll-reveal-managed') || element.closest('.lazy-mount')) return;
       element.setAttribute('data-scroll-reveal-managed', 'true');
       element.classList.add('scroll-reveal', `scroll-reveal--${variant}`);
       element.style.setProperty('--scroll-reveal-delay', `${Math.min(delay, 480)}ms`);

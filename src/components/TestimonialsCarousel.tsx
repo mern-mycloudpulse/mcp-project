@@ -1,7 +1,7 @@
 'use client';
 import { CtaArrowIcon } from '@/components/icons/CtaArrowIcon';
 
-import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { LazyImage } from '@/components/LazyImage';
 import { testimonials, type Testimonial } from '@/data/testimonials';
 import styles from './TestimonialsCarousel.module.scss';
@@ -52,8 +52,9 @@ export function TestimonialsCarousel({
 } = {}) {
   const trackRef = useRef<HTMLDivElement>(null);
   const scrollSettleTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const headingId = useId();
-  const trackId = useId();
+  // Fixed ids: useId shifts under next/dynamic (server-only PreloadChunks sibling). One carousel per page.
+  const headingId = 'client-testimonials-title';
+  const trackId = 'client-testimonials-track';
   const [visibleCount, setVisibleCount] = useState(2);
   const [activePage, setActivePage] = useState(0);
   const sourceList = items && items.length > 0 ? items : testimonials;

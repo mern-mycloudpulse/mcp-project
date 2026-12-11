@@ -19,7 +19,6 @@ const PortfolioProductBelowFold = dynamic(
     })),
   {
     loading: () => <SectionSkeleton variant="grid" />,
-    ssr: false,
   },
 );
 
