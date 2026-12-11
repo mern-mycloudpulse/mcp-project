@@ -8,12 +8,3 @@ ALTER TABLE cpb_career
   ADD COLUMN IF NOT EXISTS privacy_acknowledged_at DATETIME NULL,
   ADD COLUMN IF NOT EXISTS resume_original_name VARCHAR(255) NULL,
   ADD COLUMN IF NOT EXISTS hr_email_status ENUM('pending', 'sent', 'failed') NULL;
-
-CREATE TABLE IF NOT EXISTS cpb_career_email_jobs (
-  application_id INT NOT NULL,
-  attempts TINYINT UNSIGNED NOT NULL DEFAULT 0,
-  next_attempt_at DATETIME(3) DEFAULT CURRENT_TIMESTAMP(3),
-  lease_token CHAR(36) DEFAULT NULL,
-  PRIMARY KEY (application_id),
-  KEY career_email_due (next_attempt_at, application_id)
-) ENGINE=InnoDB;

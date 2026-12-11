@@ -22,12 +22,3 @@ CREATE TABLE IF NOT EXISTS cpb_career (
   KEY career_created_at (created_at, id),
   KEY career_post (post)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_520_ci;
-
-CREATE TABLE IF NOT EXISTS cpb_career_email_jobs (
-  application_id INT NOT NULL,
-  attempts TINYINT UNSIGNED NOT NULL DEFAULT 0,
-  next_attempt_at DATETIME(3) DEFAULT CURRENT_TIMESTAMP(3),
-  lease_token CHAR(36) DEFAULT NULL,
-  PRIMARY KEY (application_id),
-  KEY career_email_due (next_attempt_at, application_id)
-) ENGINE=InnoDB;

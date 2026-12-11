@@ -29,39 +29,19 @@ Run `npm install` and `npm run dev` for local development. Set the server-side d
 - `POST /api/admin/session` takes `email`, `password` and optional `remember`. `DELETE /api/admin/session` clears the browser session.
 - `GET /api/admin/inquiries?page=1&limit=25` requires that session and accepts an optional `status` filter.
 
-Before starting the app, apply `migrations/001_inquiry_email_jobs.sql` to the configured MariaDB database and ensure `cpb_contact_inquiries` uses InnoDB. The API saves the inquiry and its two email jobs in one transaction and the form redirects to `/thank-you` without waiting for SMTP. Existing inquiries are excluded from the queue.
-
-The long-running Next.js Node process polls the queue every five seconds. It sends an inquiry summary to `CONTACT_TO_EMAIL` and a personalized welcome email to the submitter. A failed delivery is retried after one, five, and fifteen minutes. Each email has its own delivery status in `admin_email_status` or `user_email_status`. A `sent` status means SMTP accepted the message. If the process stops after SMTP accepts a message and before MariaDB records the result, that job may be sent again when its lease expires.
-
-### Server cron
-
-If your hosting panel provides cron, each run processes up to five due inquiry email jobs and, when `CAREER_TO_EMAIL` is configured, up to five due career email jobs. Use `INQUIRY_EMAIL_CRON_SECRET` from the private production environment, or generate a new random value of at least 32 characters. On the server, create a private curl config outside the web root with file permissions `600` and the following settings. Replace the URL and secret with your production values.
-
-```text
-url = "https://mycloudpulse.com/api/internal/inquiry-email"
-request = "POST"
-header = "Authorization: Bearer REPLACE_WITH_PRODUCTION_CRON_SECRET"
-```
-
-In the hosting panel, schedule this command every minute. Replace the path with the absolute path to your curl config.
-
-```cron
-* * * * * /usr/bin/curl --silent --show-error --fail --max-time 60 --config /absolute/private/path/inquiry-email.curl
-```
-
-Once the cron command returns HTTP 200, set `INQUIRY_EMAIL_WORKER=cron` in production and restart Next.js. The response reports how many messages were sent, scheduled for retry, or marked failed. Counts of zero mean there was no due work. SMTP failure codes are logged by the Next.js process. Cron processes due jobs and leaves completed or exhausted jobs alone.
+The API saves the inquiry and the form redirects to `/thank-you` without waiting for SMTP. The running Next.js Node process then sends an inquiry summary to `CONTACT_TO_EMAIL` and a personalized welcome email to the submitter. Failed emails are not retried. Each email's result is recorded as `sent` or `failed` in `admin_email_status` or `user_email_status`, and SMTP errors are logged by the Next.js process.
 
 To sign in at `/cpadmin`, use an active admin row with `is_deleted = 0`, a unique email among active admins, and a bcrypt password hash in `user_password`.
 
 Set `INQUIRY_UPLOAD_DIR` in production to a persistent absolute path outside the web root, for example `/home/mycloudpulse/private/inquiry-files`. Give the Node process read and write access and allow at least an 11 MiB request body at the reverse proxy. The app records the original name and a relative storage key in the existing attachment columns. The portal downloads files through an authenticated route. If you run multiple Next.js instances, they must share the directory.
 
-For deployment, supply the production values through the deployment environment or a private `.env.production` file. Keep local dotenv files off the deployment host because Next.js loads `.env.local` ahead of `.env.production`. Set `DB_HOST` from the production app's perspective, serve the portal over HTTPS, and apply rate limits to the inquiry and sign-in endpoints at the reverse proxy. The database account needs SELECT, INSERT, and permission to UPDATE `admin_email_status` and `user_email_status` on `cpb_contact_inquiries`, SELECT on `cpb_admin_users`, and SELECT, INSERT, and UPDATE on `cpb_inquiry_email_jobs`. Run `npm run build` followed by `npm start` and keep the Node process running so it can process retries.
+For deployment, supply the production values through the deployment environment or a private `.env.production` file. Keep local dotenv files off the deployment host because Next.js loads `.env.local` ahead of `.env.production`. Set `DB_HOST` from the production app's perspective, serve the portal over HTTPS, and apply rate limits to the inquiry and sign-in endpoints at the reverse proxy. The database account needs SELECT, INSERT, and permission to UPDATE `admin_email_status` and `user_email_status` on `cpb_contact_inquiries`, and SELECT on `cpb_admin_users`. Run `npm run build` followed by `npm start` and keep the Node process running so it can send emails after each submission.
 
 ### Career applications
 
-Apply `migrations/002_career_applications.sql` to the existing InnoDB `cpb_career` table. Set `CAREER_TO_EMAIL=hr@mycloudpulse.com` in the server environment and restart the app. Use the existing SMTP settings and email cron job. The app account needs SELECT and INSERT on `cpb_career`, UPDATE on its `hr_email_status` column, and SELECT, INSERT, and UPDATE on `cpb_career_email_jobs`.
+Apply `migrations/002_career_applications.sql` to the existing InnoDB `cpb_career` table. Set `CAREER_TO_EMAIL=hr@mycloudpulse.com` in the server environment and restart the app. Use the existing SMTP settings. The app account needs SELECT and INSERT on `cpb_career` and UPDATE on its `hr_email_status` column.
 
-The career form accepts one PDF résumé up to 4 MiB. It saves the application and queues one HR notification in the same transaction. Résumés are saved in the `career` subdirectory of `INQUIRY_UPLOAD_DIR` and can be downloaded from **Career Applications** in `/cpadmin` by signed-in admins. Historic applications remain visible, but their résumé files require a separate migration.
+The career form accepts one PDF résumé up to 4 MiB. It saves the application, then sends one HR notification in the background. Résumés are saved in the `career` subdirectory of `INQUIRY_UPLOAD_DIR` and can be downloaded from **Career Applications** in `/cpadmin` by signed-in admins. Historic applications remain visible, but their résumé files require a separate migration.
 
 Apply `migrations/003_career_experience_precision.sql` after `002_career_applications.sql` and before deploying the updated career form. It preserves up to two decimal places in years of experience.
 
