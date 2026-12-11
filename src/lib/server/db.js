@@ -10,7 +10,10 @@ export function db() {
       database: process.env.DB_NAME,
       user: process.env.DB_USER,
       password: process.env.DB_PASSWORD,
-      ssl: process.env.DB_TLS === 'true' ? { ca: process.env.DB_CA || undefined } : undefined,
+      ssl: process.env.DB_TLS === 'true' ? {
+        minVersion: "TLSv1.2",
+        rejectUnauthorized: true,
+      } : undefined,
       connectionLimit: 5,
     });
     // Strict mode makes MySQL reject too-long or invalid values instead of silently truncating them.
