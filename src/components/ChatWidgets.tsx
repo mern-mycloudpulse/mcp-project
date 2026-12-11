@@ -10,7 +10,7 @@ import styles from './ChatWidgets.module.scss';
 const WHATSAPP_HREF = 'https://wa.me/918905817413';
 const ZOHO_SCRIPT_ID = 'zsiqscript';
 const ZOHO_SCRIPT_SRC =
-  'https://salesiq.zohopublic.in/widget?wc=siq99ecb944582c19da5f0fcf894fad4d8025f20647838c0d7aa1876fb427f25d67';
+  'https://salesiq.zohopublic.in/widget?wc=siq3c5948592b6db50b21f4519f259bac826c361afa0252531d1d6215ed9153f980848866669f127050c4ab801b4ab376db';
 
 type ZohoVisibility = 'show' | 'hide';
 
