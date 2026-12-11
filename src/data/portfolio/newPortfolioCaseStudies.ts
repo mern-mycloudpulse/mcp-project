@@ -932,8 +932,8 @@ export const newPortfolioCaseStudies: ProjectCaseStudy[] = [
     contribution:
       'MyCloudPulse built Vartiq as a web-based omnichannel support workspace with real-time messaging, automated conversation routing, contact management, and organized agent workflows.',
     theme: 'product',
-    image: '/images/industries/image-placeholder.svg',
-    imageAlt: 'Vartiq omnichannel customer support platform placeholder',
+    image: '/images/portfolio/vartiq/hero-section.webp',
+    imageAlt: 'Vartiq omnichannel customer support platform unified inbox',
     overview: {
       title: 'One workspace for every customer conversation',
       paragraphs: [

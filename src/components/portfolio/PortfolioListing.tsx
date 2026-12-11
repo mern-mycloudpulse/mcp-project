@@ -53,7 +53,7 @@ const projectMedia: Record<string, PortfolioCardMedia> = {
   mediaentertainment: { image: '/images/portfolio-list/media-entertainment-mobile-mockup.webp', imageAlt: 'Media and entertainment streaming platform experience', accent: 'rose', fit: 'cover' },
   bigbasket: { image: '/images/portfolio-list/big-basket-mobile-mockup.webp', imageAlt: 'BigBasket-style grocery delivery app experience', accent: 'green', fit: 'cover' },
   shortvideo: { image: '/images/portfolio/short-video-app-development/hero-section.webp', imageAlt: 'Short video app development platform experience', accent: 'rose', fit: 'cover' },
-  vartiq: { image: '/images/industries/image-placeholder.svg', imageAlt: 'Vartiq omnichannel customer support platform placeholder', accent: 'cyan', fit: 'contain' },
+  vartiq: { image: '/images/portfolio-list/vartiq.webp', imageAlt: 'Vartiq omnichannel customer support mobile experience', accent: 'cyan', fit: 'cover' },
   mediconnect: { image: '/images/portfolio-list/mediconnect.webp', imageAlt: 'MediConnect connected healthcare experience', accent: 'cyan', fit: 'cover' },
   medharmony: { image: '/images/portfolio-list/medharmony.webp', logo: '/images/portfolio-logos/medharmony-logo.webp', imageAlt: 'MedHarmony connected healthcare software experience', accent: 'cyan', fit: 'cover' },
   mediora: { image: '/images/portfolio-list/mediora.webp', imageAlt: 'Mediora digital medical consultation experience', accent: 'cyan', fit: 'cover' },
