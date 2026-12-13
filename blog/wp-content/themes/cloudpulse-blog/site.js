@@ -497,17 +497,25 @@ document.querySelectorAll('.foot-digital-form').forEach((form) => {
       return;
     }
 
-    const body = new FormData();
-    ['full_name', 'email', 'mobile', 'budget', 'message'].forEach((name) => {
-      body.set(name, form.elements[name].value.trim());
-    });
-    body.set('country_code', mobile.value ? countryInput.value : '');
+    // JSON (no attachment) — multipart FormData through Cloudflare can return 520.
+    const body = {
+      full_name: form.elements.full_name.value.trim(),
+      email: form.elements.email.value.trim(),
+      mobile: form.elements.mobile.value.trim(),
+      budget: form.elements.budget.value.trim(),
+      message: form.elements.message.value.trim(),
+      country_code: mobile.value ? countryInput.value : '',
+    };
 
     button.disabled = true;
     button.textContent = 'Sending…';
 
     try {
-      const response = await fetch(form.action, { method: 'POST', body });
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(body),
+      });
       const result = await response.json().catch(() => null);
       if (!response.ok || !result) {
         throw new Error(result?.error || 'Unable to send your inquiry. Please try again.');

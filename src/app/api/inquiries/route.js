@@ -1,7 +1,7 @@
 import { db, errorResponse } from '@/lib/server/db';
 import { sendInquiryEmails, sendLater } from '@/lib/server/email';
 
-// Blog forms post from another origin locally (localhost → 127.0.0.1:3000).
+// Blog can post cross-origin locally (localhost → 127.0.0.1:3000).
 const blogOrigins = [
   'http://localhost',
   'http://127.0.0.1',
@@ -9,17 +9,29 @@ const blogOrigins = [
   'https://www.mycloudpulse.com',
 ];
 
-export async function POST(request) {
-  const response = await saveInquiry(request);
+function withCors(request, response) {
   const origin = request.headers.get('origin');
-  if (blogOrigins.includes(origin)) response.headers.set('Access-Control-Allow-Origin', origin);
+  if (origin && blogOrigins.includes(origin)) {
+    response.headers.set('Access-Control-Allow-Origin', origin);
+    response.headers.set('Access-Control-Allow-Methods', 'POST, OPTIONS');
+    response.headers.set('Access-Control-Allow-Headers', 'Content-Type');
+  }
   return response;
+}
+
+export async function OPTIONS(request) {
+  return withCors(request, new Response(null, { status: 204 }));
+}
+
+export async function POST(request) {
+  return withCors(request, await saveInquiry(request));
 }
 
 async function saveInquiry(request) {
   try {
-    const form = await request.formData();
-    const text = (name) => String(form.get(name) || '').trim() || null;
+    // JSON avoids Cloudflare 520 that empty multipart FormData can trigger.
+    const body = await request.json();
+    const text = (name) => String(body?.[name] ?? '').trim() || null;
     const full_name = text('full_name');
     const email = text('email');
     const country_code = text('country_code');

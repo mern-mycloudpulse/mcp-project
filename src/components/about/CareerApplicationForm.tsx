@@ -30,15 +30,16 @@ export function CareerApplicationForm() {
 
   const submit = handleSubmit(async (values) => {
     setError('');
-    const data = new FormData();
-    data.set('name', values.name);
-    data.set('email', values.email);
-    data.set('phone', values.phone);
-    data.set('position', values.position);
-    data.set('experience', values.experience);
-    data.set('expectedSalary', values.expectedSalary);
-    data.set('currentSalary', values.currentSalary);
-    data.set('linkedinUrl', values.linkedinUrl);
+    const data = {
+      name: values.name,
+      email: values.email,
+      phone: values.phone,
+      position: values.position,
+      experience: values.experience,
+      expectedSalary: values.expectedSalary,
+      currentSalary: values.currentSalary,
+      linkedinUrl: values.linkedinUrl,
+    };
 
     try {
       await axios.post('/api/career', data);

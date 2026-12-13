@@ -99,13 +99,14 @@ export function ContactInquiryForm({
       return;
     }
 
-    const data = new FormData();
-    data.set('full_name', values.fullName);
-    data.set('email', values.email);
-    data.set('country_code', values.mobile ? values.countryCode : '');
-    data.set('mobile', values.mobile);
-    data.set('budget', values.budget);
-    data.set('message', values.message);
+    const data = {
+      full_name: values.fullName,
+      email: values.email,
+      country_code: values.mobile ? values.countryCode : '',
+      mobile: values.mobile,
+      budget: values.budget,
+      message: values.message,
+    };
 
     try {
       await axios.post('/api/inquiries', data);
