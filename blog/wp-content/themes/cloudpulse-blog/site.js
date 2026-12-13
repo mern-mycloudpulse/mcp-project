@@ -498,9 +498,10 @@ document.querySelectorAll('.foot-digital-form').forEach((form) => {
     }
 
     const body = new FormData();
-    ['full_name', 'email', 'mobile', 'budget', 'message'].forEach((name) => body.set(name, form.elements[name].value.trim()));
+    ['full_name', 'email', 'mobile', 'budget', 'message'].forEach((name) => {
+      body.set(name, form.elements[name].value.trim());
+    });
     body.set('country_code', mobile.value ? countryInput.value : '');
-    if (fileInput?.files?.[0]) body.set('attachment', fileInput.files[0], fileInput.files[0].name);
 
     button.disabled = true;
     button.textContent = 'Sending…';
@@ -508,9 +509,6 @@ document.querySelectorAll('.foot-digital-form').forEach((form) => {
     try {
       const response = await fetch(form.action, { method: 'POST', body });
       const result = await response.json().catch(() => null);
-      if (response.status === 413 && !result) {
-        throw new Error('The file is too large for the server. Please upload a smaller file.');
-      }
       if (!response.ok || !result) {
         throw new Error(result?.error || 'Unable to send your inquiry. Please try again.');
       }

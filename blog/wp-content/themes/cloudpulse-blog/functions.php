@@ -946,7 +946,6 @@ function cloudpulse_blog_content_with_toc( $content ) {
 
 function cloudpulse_blog_sidebar_cta_form() {
 	$form = cloudpulse_blog_data()['form'];
-	$uid  = 'cp-side-' . wp_unique_id();
 	?>
 	<form class="dig-form dig-form--dark foot-digital-form cp-blog-cta-form" action="<?php echo cloudpulse_blog_site_url( '/api/inquiries' ); ?>" method="post" enctype="multipart/form-data" novalidate data-thank-you="<?php echo cloudpulse_blog_site_url( '/thank-you' ); ?>" data-cp-cta-form>
 		<label class="dig-field">
@@ -986,18 +985,6 @@ function cloudpulse_blog_sidebar_cta_form() {
 			<span class="sr-only">Brief about the project</span>
 			<textarea name="message" rows="1" placeholder="What are you building?" aria-label="Brief about the project" maxlength="5000" data-cp-cta-message></textarea>
 		</label>
-		<div class="foot-upload-field cp-blog-cta-attach">
-			<div class="dig-attach-wrap">
-				<label class="dig-attach dig-attach--control" for="<?php echo esc_attr( $uid ); ?>-file">
-					<input id="<?php echo esc_attr( $uid ); ?>-file" name="attachment" type="file" accept="<?php echo esc_attr( $form['attachmentAccept'] ); ?>" aria-label="Attachment">
-					<svg class="dig-attach-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.5 12.5 14.8 6.2a3 3 0 1 1 4.2 4.2l-8.5 8.5a5 5 0 0 1-7.1-7.1l8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-					<span class="dig-attach-copy" data-empty="PDF, DOC, JPG or PNG">PDF, DOC, JPG or PNG</span>
-				</label>
-				<button type="button" class="dig-attach-clear" aria-label="Remove attachment" hidden>
-					<svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-				</button>
-			</div>
-		</div>
 		<div class="foot-contact-actions">
 			<div class="foot-contact-captcha">
 				<label class="dig-captcha">
@@ -1338,30 +1325,15 @@ function cloudpulse_blog_contact_form() {
 				</label>
 			</div>
 		</div>
-		<div class="foot-digital-grid">
-			<label class="dig-field">
-				<span class="dig-field-label">Budget range</span>
-				<select name="budget">
-					<option value="">Select a budget range</option>
-					<?php foreach ( $form['budgetRanges'] as $range ) : ?>
-						<option value="<?php echo esc_attr( $range ); ?>"><?php echo esc_html( $range ); ?></option>
-					<?php endforeach; ?>
-				</select>
-			</label>
-			<div class="foot-upload-field">
-				<label class="dig-field-label" for="cp-attachment">Attachment</label>
-				<div class="dig-attach-wrap">
-					<label class="dig-attach dig-attach--control" for="cp-attachment">
-						<input id="cp-attachment" name="attachment" type="file" accept="<?php echo esc_attr( $form['attachmentAccept'] ); ?>">
-						<svg class="dig-attach-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.5 12.5 14.8 6.2a3 3 0 1 1 4.2 4.2l-8.5 8.5a5 5 0 0 1-7.1-7.1l8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-						<span class="dig-attach-copy" data-empty="PDF, DOC, JPG or PNG (max 10 MB)">PDF, DOC, JPG or PNG (max 10 MB)</span>
-					</label>
-					<button type="button" class="dig-attach-clear" aria-label="Remove attachment" hidden>
-						<svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-					</button>
-				</div>
-			</div>
-		</div>
+		<label class="dig-field">
+			<span class="dig-field-label">Budget range</span>
+			<select name="budget">
+				<option value="">Select a budget range</option>
+				<?php foreach ( $form['budgetRanges'] as $range ) : ?>
+					<option value="<?php echo esc_attr( $range ); ?>"><?php echo esc_html( $range ); ?></option>
+				<?php endforeach; ?>
+			</select>
+		</label>
 		<label class="dig-field">
 			<span class="dig-field-label">Brief about the project *</span>
 			<textarea name="message" rows="4" placeholder="What are you building, and who is it for?" maxlength="5000"></textarea>

@@ -1,9 +1,13 @@
 import { db, errorResponse } from '@/lib/server/db';
 import { sendInquiryEmails, sendLater } from '@/lib/server/email';
-import { saveFile } from '@/lib/server/upload';
 
-// Local WordPress (http://localhost/blog) posts its inquiry forms here from another origin.
-const blogOrigins = ['http://localhost', 'http://127.0.0.1'];
+// Blog forms post from another origin locally (localhost → 127.0.0.1:3000).
+const blogOrigins = [
+  'http://localhost',
+  'http://127.0.0.1',
+  'https://mycloudpulse.com',
+  'https://www.mycloudpulse.com',
+];
 
 export async function POST(request) {
   const response = await saveInquiry(request);
@@ -23,16 +27,12 @@ async function saveInquiry(request) {
     const budget = text('budget');
     const message = text('message');
 
-    const file = form.get('attachment');
-    const attachment = file && typeof file !== 'string' && file.size ? await saveFile(file) : null;
-
     const [result] = await db().execute(
       `INSERT INTO cpb_contact_inquiries
         (full_name, email, country_code, mobile, budget, message, attachment_name, attachment_path,
          admin_email_status, user_email_status)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'pending', 'pending')`,
-      [full_name, email, country_code, mobile, budget, message,
-        attachment?.name ?? null, attachment?.key ?? null],
+       VALUES (?, ?, ?, ?, ?, ?, NULL, NULL, 'pending', 'pending')`,
+      [full_name, email, country_code, mobile, budget, message],
     );
 
     const inquiry = {
@@ -43,8 +43,8 @@ async function saveInquiry(request) {
       mobile,
       budget,
       message,
-      attachment_name: attachment?.name ?? null,
-      attachment_path: attachment?.key ?? null,
+      attachment_name: null,
+      attachment_path: null,
     };
 
     sendLater(() => sendInquiryEmails(inquiry));
