@@ -4,7 +4,7 @@ import { useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import axios from 'axios';
 import { useForm } from 'react-hook-form';
-import { careerPositions, resumeMaxBytes } from '@/data/about/careerApplication';
+import { careerPositions } from '@/data/about/careerApplication';
 import styles from './CareerApplicationForm.module.scss';
 
 type CareerValues = {
@@ -16,7 +16,6 @@ type CareerValues = {
   expectedSalary: string;
   currentSalary: string;
   linkedinUrl: string;
-  resume: FileList;
   privacyNotice: boolean;
 };
 
@@ -40,7 +39,6 @@ export function CareerApplicationForm() {
     data.set('expectedSalary', values.expectedSalary);
     data.set('currentSalary', values.currentSalary);
     data.set('linkedinUrl', values.linkedinUrl);
-    data.set('resume', values.resume[0]);
 
     try {
       await axios.post('/api/career', data);
@@ -116,17 +114,6 @@ export function CareerApplicationForm() {
                     validate: (value) => !value || value.startsWith('https://') || 'URL must start with https://',
                   })} />
                 {fieldError('linkedinUrl')}
-              </label>
-              <label>Résumé (PDF, max 5 MB)
-                <input type="file" accept=".pdf" aria-invalid={!!errors.resume} {...register('resume', {
-                  validate: (files) => {
-                    const file = files?.[0];
-                    if (!file) return 'Attach your résumé';
-                    if (!file.name.toLowerCase().endsWith('.pdf')) return 'Only PDF files are allowed';
-                    return file.size <= resumeMaxBytes || 'File must be 5 MB or smaller';
-                  },
-                })} />
-                {fieldError('resume')}
               </label>
               <label className={styles.notice}>
                 <input type="checkbox" aria-invalid={!!errors.privacyNotice} {...register('privacyNotice', {

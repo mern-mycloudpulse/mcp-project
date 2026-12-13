@@ -1,18 +1,17 @@
 'use client';
 
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import axios from 'axios';
 import { useForm } from 'react-hook-form';
 import { CountryCodePicker } from '@/components/ContactFormFields';
 import {
   DigitalCaptcha,
-  DigitalFileUpload,
   DigitalInput,
   DigitalSelect,
   DigitalTextarea,
 } from '@/components/DigitalFormFields';
-import { attachmentAccept, budgetRanges, checkAttachment } from '@/data/contactInquiry';
+import { budgetRanges } from '@/data/contactInquiry';
 import { phoneLimits, validatePhone } from '@/lib/phoneLimits';
 import { useGeoDialCode } from '@/hooks/useGeoDialCode';
 
@@ -52,12 +51,9 @@ export function ContactForm({
   variant?: 'footer' | 'hero';
 }) {
   const router = useRouter();
-  const attachmentId = useId();
-  const [attachment, setAttachment] = useState<File | null>(null);
   const hero = variant === 'hero';
   const datingHeroLayout = hero;
   const [captcha, setCaptcha] = useState({ a: 0, b: 0, sum: 0 });
-
   const [submitError, setSubmitError] = useState('');
 
   const {
@@ -108,12 +104,10 @@ export function ContactForm({
     data.set('mobile', values.mobile);
     data.set('budget', values.budget);
     data.set('message', values.message);
-    if (attachment) data.set('attachment', attachment);
 
     try {
       await axios.post('/api/inquiries', data);
       reset({ ...emptyValues, countryCode, countryIso });
-      setAttachment(null);
       router.push('/thank-you');
     } catch (error) {
       setSubmitError(axios.isAxiosError(error) && error.response?.data?.error
@@ -236,22 +230,6 @@ export function ContactForm({
     </DigitalSelect>
   );
 
-  const attachmentField = (
-    <div className="foot-upload-field">
-      <label className="dig-field-label" htmlFor={attachmentId}>Attachment</label>
-      <DigitalFileUpload
-        id={attachmentId}
-        fileName={attachment?.name ?? ''}
-        inputRef={null}
-        onChange={setAttachment}
-        control
-        emptyLabel="PDF, DOC, JPG or PNG (max 10 MB)"
-        accept={attachmentAccept}
-        validate={checkAttachment}
-      />
-    </div>
-  );
-
   const messageField = (
     <DigitalTextarea
       label="Brief about the project *"
@@ -290,10 +268,7 @@ export function ContactForm({
           ) : (
             phoneField
           )}
-          <div className="hero-contact-utility-row">
-            {budgetField}
-            {attachmentField}
-          </div>
+          {budgetField}
           {messageField}
         </>
       ) : (
@@ -303,10 +278,7 @@ export function ContactForm({
             {emailField}
           </div>
           {phoneField}
-          <div className="foot-digital-grid">
-            {budgetField}
-            {attachmentField}
-          </div>
+          {budgetField}
           {messageField}
         </>
       )}

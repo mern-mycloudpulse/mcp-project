@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useId, useRef, useState, type ChangeEvent } from 'react';
+import { useEffect, useId, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import axios from 'axios';
 import { useForm } from 'react-hook-form';
@@ -11,7 +11,7 @@ import {
   FormSelect,
   FormTextarea,
 } from '@/components/ContactFormFields';
-import { attachmentAccept, budgetRanges, checkAttachment } from '@/data/contactInquiry';
+import { budgetRanges } from '@/data/contactInquiry';
 import { phoneLimits, validatePhone } from '@/lib/phoneLimits';
 import { useGeoDialCode } from '@/hooks/useGeoDialCode';
 import '@/styles/contact-modal.scss';
@@ -47,26 +47,7 @@ export function ContactInquiryForm({
   const router = useRouter();
   const formId = useId();
   const [captcha, setCaptcha] = useState({ a: 0, b: 0, sum: 0 });
-  const fileInputRef = useRef<HTMLInputElement>(null);
-  const [attachment, setAttachment] = useState<File | null>(null);
-  const [attachmentError, setAttachmentError] = useState('');
-
   const [submitError, setSubmitError] = useState('');
-
-  const onFileChange = (event: ChangeEvent<HTMLInputElement>) => {
-    const file = event.target.files?.[0];
-    if (!file) return;
-    const problem = checkAttachment(file);
-    setAttachmentError(problem || '');
-    setAttachment(problem ? null : file);
-    if (problem) event.target.value = '';
-  };
-
-  const clearAttachment = () => {
-    if (fileInputRef.current) fileInputRef.current.value = '';
-    setAttachment(null);
-    setAttachmentError('');
-  };
 
   const {
     register,
@@ -125,12 +106,10 @@ export function ContactInquiryForm({
     data.set('mobile', values.mobile);
     data.set('budget', values.budget);
     data.set('message', values.message);
-    if (attachment) data.set('attachment', attachment);
 
     try {
       await axios.post('/api/inquiries', data);
       reset({ countryCode, countryIso });
-      clearAttachment();
       onSubmitted?.();
       router.push('/thank-you');
     } catch (error) {
@@ -243,36 +222,16 @@ export function ContactInquiryForm({
           </div>
         </div>
 
-        <div className="cm-row">
-          <div className="cm-labeled">
-            <span>Budget range</span>
-            <FormSelect error={errors.budget?.message} aria-invalid={!!errors.budget} {...register('budget')}>
-              <option value="">Select a budget range</option>
-              {budgetRanges.map((range) => (
-                <option key={range} value={range}>
-                  {range}
-                </option>
-              ))}
-            </FormSelect>
-          </div>
-          <div className="cm-labeled">
-            <span>Attachment</span>
-            <div className="cm-upload-wrap">
-              <label className={`cm-upload${attachment ? ' is-active' : ''}`}>
-                <input ref={fileInputRef} type="file" aria-label="Attachment" accept={attachmentAccept}
-                  onChange={onFileChange} />
-                <span className={attachment ? 'is-filled' : undefined}>{attachment?.name || 'PDF, DOC, JPG or PNG (max 10 MB)'}</span>
-              </label>
-              {attachment ? (
-                <button type="button" className="cm-upload-clear" aria-label="Remove attachment" onClick={clearAttachment}>
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-                  </svg>
-                </button>
-              ) : null}
-            </div>
-            {attachmentError ? <span className="cm-error">{attachmentError}</span> : null}
-          </div>
+        <div className="cm-labeled">
+          <span>Budget range</span>
+          <FormSelect error={errors.budget?.message} aria-invalid={!!errors.budget} {...register('budget')}>
+            <option value="">Select a budget range</option>
+            {budgetRanges.map((range) => (
+              <option key={range} value={range}>
+                {range}
+              </option>
+            ))}
+          </FormSelect>
         </div>
 
         <div className="cm-labeled">
