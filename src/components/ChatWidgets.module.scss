@@ -177,6 +177,46 @@
   }
 }
 
+/* Portaled to body; top/left set inline from the Zoho chat window rect. */
+.chatClose {
+  position: fixed;
+  z-index: 2147483647;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #fff;
+  cursor: pointer;
+  opacity: 0;
+  transform: scale(0.85);
+  pointer-events: none;
+  transition: opacity 0.35s ease-out, transform 0.35s ease-out;
+
+  &.visible {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+  }
+
+  &:hover {
+    opacity: 0.85;
+  }
+
+  svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: #fff;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+  }
+}
+
 .launch {
   display: grid;
   place-items: center;
@@ -334,6 +374,10 @@
 }
 
 @media (max-width: 600px) {
+  .chatClose {
+    display: none !important;
+  }
+
   .widget {
     right: 16px;
     bottom: max(16px, env(safe-area-inset-bottom), calc(var(--cookie-banner-height, 0px) + 16px));

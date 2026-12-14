@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { contact } from '@/data/company';
@@ -121,6 +122,29 @@ function CrossIcon() {
   );
 }
 
+function findZohoChatRect(): DOMRect | null {
+  const selectors = [
+    '.chat-iframe-wrap',
+    '.zsiq-chat-frame',
+    '#zsiqchatwnd',
+    'iframe[src*="salesiq"]',
+    '[data-id="zsalesiq"] iframe',
+  ];
+
+  for (const selector of selectors) {
+    const node = document.querySelector(selector);
+    if (!node) continue;
+    const target =
+      (node instanceof HTMLElement && node.closest('.chat-iframe-wrap')) ||
+      (node.parentElement instanceof HTMLElement ? node.parentElement : node);
+    if (!(target instanceof HTMLElement)) continue;
+    const rect = target.getBoundingClientRect();
+    if (rect.width >= 240 && rect.height >= 240) return rect;
+  }
+
+  return null;
+}
+
 function ChatIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -133,15 +157,64 @@ export function ChatWidgets() {
   const pathname = usePathname();
   const [opened, setOpened] = useState(false);
   const [inviteVisible, setInviteVisible] = useState(false);
+  const [closePos, setClosePos] = useState<{ top: number; left: number } | null>(null);
+  const [closeVisible, setCloseVisible] = useState(false);
+  const [portalReady, setPortalReady] = useState(false);
   const dismissed = useRef(false);
   const openedRef = useRef(false);
   const inviteRef = useRef(false);
   const launchRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
+    setPortalReady(true);
+  }, []);
+
+  useEffect(() => {
     openedRef.current = opened;
     inviteRef.current = inviteVisible;
   }, [opened, inviteVisible]);
+
+  useEffect(() => {
+    if (!opened) {
+      setCloseVisible(false);
+      setClosePos(null);
+      return;
+    }
+
+    let alive = true;
+    const fallback = () => {
+      const chatHeight = Math.min(560, Math.max(320, window.innerHeight - 100));
+      const top = Math.max(8, window.innerHeight - 78 - chatHeight + 13);
+      const left = Math.max(8, window.innerWidth - 28 - 39);
+      setClosePos({ top, left });
+    };
+    const place = () => {
+      if (!alive) return;
+      const rect = findZohoChatRect();
+      if (!rect) {
+        fallback();
+        return;
+      }
+      setClosePos({
+        top: Math.max(8, rect.top + 13),
+        left: Math.max(8, rect.right - 43),
+      });
+    };
+
+    fallback();
+    place();
+    const showTimer = window.setTimeout(() => {
+      if (alive) setCloseVisible(true);
+    }, 400);
+    const timers = [120, 400, 900, 1600].map((ms) => window.setTimeout(place, ms));
+    window.addEventListener('resize', place);
+    return () => {
+      alive = false;
+      window.clearTimeout(showTimer);
+      timers.forEach((id) => window.clearTimeout(id));
+      window.removeEventListener('resize', place);
+    };
+  }, [opened]);
 
   useEffect(() => {
     let cancelled = false;
@@ -294,6 +367,21 @@ export function ChatWidgets() {
           </span>
         </button>
       </div>
+
+      {portalReady && opened && closePos
+        ? createPortal(
+            <button
+              type="button"
+              className={`${styles.chatClose}${closeVisible ? ` ${styles.visible}` : ''}`}
+              aria-label="Close chat"
+              onClick={closeChat}
+              style={{ top: closePos.top, left: closePos.left }}
+            >
+              <CrossIcon />
+            </button>,
+            document.body,
+          )
+        : null}
     </>
   );
 }
