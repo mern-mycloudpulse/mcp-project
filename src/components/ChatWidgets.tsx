@@ -20,6 +20,7 @@ type ZohoSalesIQ = {
   floatbutton?: { visible: (state: ZohoVisibility) => void };
   floatwindow?: {
     visible: (state: ZohoVisibility) => void;
+    open?: (callback: () => void) => void;
     minimize?: (callback: () => void) => void;
   };
 };
@@ -127,6 +128,8 @@ function findZohoChatRect(): DOMRect | null {
     '.chat-iframe-wrap',
     '.zsiq-chat-frame',
     '#zsiqchatwnd',
+    '#zs_chatwnd',
+    'iframe[name="salesiq"]',
     'iframe[src*="salesiq"]',
     '[data-id="zsalesiq"] iframe',
   ];
@@ -135,11 +138,15 @@ function findZohoChatRect(): DOMRect | null {
     const node = document.querySelector(selector);
     if (!node) continue;
     const target =
-      (node instanceof HTMLElement && node.closest('.chat-iframe-wrap')) ||
+      (node instanceof HTMLElement &&
+        (node.closest('.chat-iframe-wrap, #zsiqchatwnd, #zs_chatwnd') as HTMLElement | null)) ||
       (node.parentElement instanceof HTMLElement ? node.parentElement : node);
     if (!(target instanceof HTMLElement)) continue;
+    const style = window.getComputedStyle(target);
+    if (style.display === 'none' || style.visibility === 'hidden' || Number(style.opacity) === 0) continue;
     const rect = target.getBoundingClientRect();
-    if (rect.width >= 240 && rect.height >= 240) return rect;
+    // Full chat window or Trigger-opened message popup.
+    if (rect.width >= 220 && rect.height >= 160) return rect;
   }
 
   return null;
@@ -220,10 +227,40 @@ export function ChatWidgets() {
     let cancelled = false;
     const hideTimers: number[] = [];
 
+    const markChatOpened = () => {
+      if (cancelled) return;
+      openedRef.current = true;
+      setOpened(true);
+      setInviteVisible(false);
+      hideZohoLauncher();
+      setZohoChatOpenClass(true);
+    };
+
+    const markChatClosed = () => {
+      if (cancelled) return;
+      openedRef.current = false;
+      setOpened(false);
+      hideZohoLauncher();
+      setZohoChatOpenClass(false);
+      setInviteVisible(!dismissed.current);
+    };
+
     const keepZohoLauncherHidden = () => {
       if (cancelled || openedRef.current) return;
       hideZohoLauncher();
       setZohoChatOpenClass(false);
+    };
+
+    // Triggers can open Zoho without our launch button — sync close UI when the chat frame appears.
+    let syncScheduled = false;
+    const syncFromDom = () => {
+      if (cancelled || syncScheduled) return;
+      syncScheduled = true;
+      window.requestAnimationFrame(() => {
+        syncScheduled = false;
+        if (cancelled) return;
+        if (findZohoChatRect() && !openedRef.current) markChatOpened();
+      });
     };
 
     loadZoho()
@@ -235,23 +272,31 @@ export function ChatWidgets() {
           hideTimers.push(window.setTimeout(keepZohoLauncherHidden, ms));
         });
         try {
+          // Covers visitor click and many Trigger-driven opens.
+          salesiq().floatwindow?.open?.(() => {
+            markChatOpened();
+          });
           salesiq().floatwindow?.minimize?.(() => {
-            setOpened(false);
-            openedRef.current = false;
-            keepZohoLauncherHidden();
-            setInviteVisible(!dismissed.current);
+            markChatClosed();
           });
         } catch {
           // Widget API may not expose this event yet.
         }
+        syncFromDom();
       })
       .catch(() => {
         // The button retries the load when it is clicked.
       });
 
+    const pollId = window.setInterval(syncFromDom, 700);
+    const observer = new MutationObserver(syncFromDom);
+    observer.observe(document.body, { childList: true, subtree: true });
+
     return () => {
       cancelled = true;
       hideTimers.forEach((id) => window.clearTimeout(id));
+      window.clearInterval(pollId);
+      observer.disconnect();
     };
   }, []);
 
