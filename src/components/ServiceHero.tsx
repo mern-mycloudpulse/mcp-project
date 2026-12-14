@@ -208,7 +208,14 @@ export function ServiceHero({
               <link rel="preload" as="image" href={avifPosterImage} type="image/avif" fetchPriority="high" />
               <picture>
                 <source srcSet={avifPosterImage} type="image/avif" />
-                <img className={posterClassName} src={fallbackImage} alt={posterAlt} decoding="async" fetchPriority="high" />
+                <img
+                  className={posterClassName}
+                  src={fallbackImage}
+                  alt={posterAlt}
+                  decoding="sync"
+                  loading="eager"
+                  fetchPriority="high"
+                />
               </picture>
             </>
           ) : unoptimizedImage || placeholderHero ? (
@@ -218,7 +225,7 @@ export function ServiceHero({
                 className={posterClassName}
                 src={fallbackImage}
                 alt={posterAlt}
-                decoding="async"
+                decoding="sync"
                 loading="eager"
                 fetchPriority="high"
               />
