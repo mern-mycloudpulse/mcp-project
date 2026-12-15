@@ -201,11 +201,26 @@ export function ServiceHero({
       aria-labelledby={resolvedHeadingId}
       data-hero-reveal={revealOnLoad ? '' : undefined}
     >
-      <div className={styles.media} aria-hidden={posterAlt ? undefined : true} data-hero-reveal-item={revealOnLoad ? 'media' : undefined}>
+      <div
+        className={styles.media}
+        aria-hidden={posterAlt ? undefined : true}
+        data-hero-reveal-item={revealOnLoad ? 'media' : undefined}
+        style={
+          fallbackImage
+            ? {
+                backgroundImage: `url("${fallbackImage}")`,
+                backgroundSize: 'cover',
+                backgroundPosition: backgroundPosition,
+                backgroundRepeat: 'no-repeat',
+              }
+            : undefined
+        }
+      >
         {fallbackImage ? (
           avifPosterImage ? (
             <>
               <link rel="preload" as="image" href={avifPosterImage} type="image/avif" fetchPriority="high" />
+              <link rel="preload" as="image" href={fallbackImage} fetchPriority="high" />
               <picture>
                 <source srcSet={avifPosterImage} type="image/avif" />
                 <img

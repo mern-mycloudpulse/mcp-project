@@ -22,10 +22,12 @@ export function IndustryExperiencePage({
   avifHeroPoster?: string;
 }) {
   const heroImage = heroImageSrc(content.hero.image);
+  // Always preload the WebP used by <img src>; also preload AVIF when present.
+  if (heroImage) {
+    preload(heroImage, { as: 'image', fetchPriority: 'high' });
+  }
   if (avifHeroPoster) {
     preload(avifHeroPoster, { as: 'image', type: 'image/avif', fetchPriority: 'high' });
-  } else if (heroImage) {
-    preload(heroImage, { as: 'image', fetchPriority: 'high' });
   }
 
   return (

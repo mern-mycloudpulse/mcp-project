@@ -68,28 +68,16 @@ export function IndustriesPage() {
         </div>
         <div className={styles.industryGrid}>
           {industries.items.map((item, index) => (
-            <LazyMount
+            <IndustryListCard
               key={item.name}
-              rootMargin="140px 0px"
-              minHeight={280}
-              fallback={(
-                <article className={`${styles.industryCard} ${styles.industryCardLoading}`} aria-hidden="true">
-                  <span className={styles.industryImageLoader}>
-                    <span className={styles.industryImageSpinner} />
-                  </span>
-                </article>
-              )}
-            >
-              <IndustryListCard
-                name={item.name}
-                description={item.description}
-                image={item.image}
-                icon={item.icon}
-                href={item.href}
-                cta={item.cta}
-                priority={index < 2}
-              />
-            </LazyMount>
+              name={item.name}
+              description={item.description}
+              image={item.image}
+              icon={item.icon}
+              href={item.href}
+              cta={item.cta}
+              priority={index < 4}
+            />
           ))}
         </div>
       </div>

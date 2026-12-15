@@ -1,11 +1,9 @@
 'use client';
 
-import { lazy, type ReactNode } from 'react';
+import { type ReactNode } from 'react';
 import { datingTestimonials, foodDeliveryTestimonials, type Testimonial } from '@/data/testimonials';
 import { ClientLogosMarquee } from '@/components/ClientLogosMarquee';
 import { ContactForm } from '@/components/ContactForm';
-import { LazyMount } from '@/components/LazyMount';
-import { SectionSkeleton } from '@/components/SectionSkeleton';
 import { ServiceHero } from '@/components/ServiceHero';
 import { datingBenefitImages } from '@/data/industries/datingBenefitImages';
 import { foodBenefitIcons } from '@/components/industries/food-delivery/FoodBenefitIcons';
@@ -13,28 +11,27 @@ import datingBoard from '@/components/industries/dating/DatingStakeholder.module
 import foodBoard from '@/components/industries/food-delivery/FoodStakeholder.module.scss';
 import type { IndustryPageData } from '@/data/industries/industryPageTypes';
 import { IndustryReveal } from './IndustryReveal';
+import { IndustryProcessSection } from './IndustryProcessSection';
+import { IndustryWhyChooseSection } from './IndustryWhyChooseSection';
+import { IndustryAudienceSection } from './IndustryAudienceSection';
+import { DatingServicesCta } from '@/components/industries/dating/DatingServicesCta';
+import { OttServicesCta } from '@/components/industries/ott/OttServicesCta';
+import { FoodServicesCta } from '@/components/industries/food-delivery/FoodServicesCta';
+import { IndustryServiceSection } from './IndustryServiceSection';
+import { IndustryIntroSection } from './IndustryIntroSection';
+import { IndustrySolutionsSection } from './IndustrySolutionsSection';
+import { IndustryFeaturesSection } from './IndustryFeaturesSection';
+import { IndustryHireDevelopersSection } from './IndustryHireDevelopersSection';
+import { IndustryBackgroundCta } from './IndustryBackgroundCta';
+import { IndustryServicesCta } from './IndustryServicesCta';
+import { IndustryStakeholderBoard } from './IndustryStakeholderBoard';
+import { CompanyBadges } from '@/components/CompanyBadges';
+import { AiTestimonialsCarousel } from '@/components/AiTestimonialsCarousel';
+import { FoodStakeholder } from '@/components/industries/food-delivery/FoodStakeholder';
+import { IndustryAiFeaturesSection } from './IndustryAiFeaturesSection';
+import { IndustryTechStack } from './IndustryTechStack';
+import { RelatedIndustryPortfolioSection } from './RelatedIndustryPortfolioSection';
 import styles from './IndustryExperiencePage.module.scss';
-
-const IndustryProcessSection = lazy(() => import('./IndustryProcessSection').then(({ IndustryProcessSection }) => ({ default: IndustryProcessSection })));
-const IndustryWhyChooseSection = lazy(() => import('./IndustryWhyChooseSection').then(({ IndustryWhyChooseSection }) => ({ default: IndustryWhyChooseSection })));
-const IndustryAudienceSection = lazy(() => import('./IndustryAudienceSection').then(({ IndustryAudienceSection }) => ({ default: IndustryAudienceSection })));
-const DatingServicesCta = lazy(() => import('@/components/industries/dating/DatingServicesCta').then(({ DatingServicesCta }) => ({ default: DatingServicesCta })));
-const OttServicesCta = lazy(() => import('@/components/industries/ott/OttServicesCta').then(({ OttServicesCta }) => ({ default: OttServicesCta })));
-const FoodServicesCta = lazy(() => import('@/components/industries/food-delivery/FoodServicesCta').then(({ FoodServicesCta }) => ({ default: FoodServicesCta })));
-const IndustryServiceSection = lazy(() => import('./IndustryServiceSection').then(({ IndustryServiceSection }) => ({ default: IndustryServiceSection })));
-const IndustryIntroSection = lazy(() => import('./IndustryIntroSection').then(({ IndustryIntroSection }) => ({ default: IndustryIntroSection })));
-const IndustrySolutionsSection = lazy(() => import('./IndustrySolutionsSection').then(({ IndustrySolutionsSection }) => ({ default: IndustrySolutionsSection })));
-const IndustryFeaturesSection = lazy(() => import('./IndustryFeaturesSection').then(({ IndustryFeaturesSection }) => ({ default: IndustryFeaturesSection })));
-const IndustryHireDevelopersSection = lazy(() => import('./IndustryHireDevelopersSection').then(({ IndustryHireDevelopersSection }) => ({ default: IndustryHireDevelopersSection })));
-const IndustryBackgroundCta = lazy(() => import('./IndustryBackgroundCta').then(({ IndustryBackgroundCta }) => ({ default: IndustryBackgroundCta })));
-const IndustryServicesCta = lazy(() => import('./IndustryServicesCta').then(({ IndustryServicesCta }) => ({ default: IndustryServicesCta })));
-const IndustryStakeholderBoard = lazy(() => import('./IndustryStakeholderBoard').then(({ IndustryStakeholderBoard }) => ({ default: IndustryStakeholderBoard })));
-const CompanyBadges = lazy(() => import('@/components/CompanyBadges').then(({ CompanyBadges }) => ({ default: CompanyBadges })));
-const AiTestimonialsCarousel = lazy(() => import('@/components/AiTestimonialsCarousel').then(({ AiTestimonialsCarousel }) => ({ default: AiTestimonialsCarousel })));
-const FoodStakeholder = lazy(() => import('@/components/industries/food-delivery/FoodStakeholder').then(({ FoodStakeholder }) => ({ default: FoodStakeholder })));
-const IndustryAiFeaturesSection = lazy(() => import('./IndustryAiFeaturesSection').then(({ IndustryAiFeaturesSection }) => ({ default: IndustryAiFeaturesSection })));
-const IndustryTechStack = lazy(() => import('./IndustryTechStack').then(({ IndustryTechStack }) => ({ default: IndustryTechStack })));
-const RelatedIndustryPortfolioSection = lazy(() => import('./RelatedIndustryPortfolioSection').then(({ RelatedIndustryPortfolioSection }) => ({ default: RelatedIndustryPortfolioSection })));
 
 const pageHighlights: Record<string, string[]> = {
   'dating-app-development': [
@@ -125,7 +122,6 @@ export function IndustryExperiencePageClient({ content, afterIntro, testimonials
         fitViewport
         tone="light"
         highlights={highlights}
-        revealOnLoad
         unoptimizedImage
         aside={(
           <div className={styles.heroFormCard}>
@@ -137,163 +133,121 @@ export function IndustryExperiencePageClient({ content, afterIntro, testimonials
       />
       <ClientLogosMarquee />
 
-      <LazyMount rootMargin="120px 0px" fallback={<SectionSkeleton />} minHeight={520}>
-        <IndustryIntroSection id={id} content={content} eyebrow={experienceEyebrow(content)} />
-      </LazyMount>
+      <IndustryIntroSection id={id} content={content} eyebrow={experienceEyebrow(content)} />
 
-      <LazyMount rootMargin="120px 0px" fallback={<SectionSkeleton variant="grid" />} minHeight={640}>
-        {afterIntro ?? <RelatedIndustryPortfolioSection slug={content.slug} />}
-      </LazyMount>
+      {afterIntro ?? <RelatedIndustryPortfolioSection slug={content.slug} />}
 
-      <LazyMount rootMargin="100px 0px" fallback={<SectionSkeleton />} minHeight={560}>
-        <IndustryServiceSection content={content} id={id} />
-      </LazyMount>
+      <IndustryServiceSection content={content} id={id} />
 
       {dating ? (
-        <LazyMount rootMargin="100px 0px" fallback={<SectionSkeleton />} minHeight={420}>
-          <section className={`${styles.ctaBand} ${styles.datingServicesCtaBand}`} aria-labelledby="dating-services-cta-title">
-            <div className="wrap"><DatingServicesCta /></div>
-          </section>
-        </LazyMount>
+        <section className={`${styles.ctaBand} ${styles.datingServicesCtaBand}`} aria-labelledby="dating-services-cta-title">
+          <div className="wrap"><DatingServicesCta /></div>
+        </section>
       ) : null}
       {ott ? (
-        <LazyMount rootMargin="100px 0px" fallback={<SectionSkeleton />} minHeight={420}>
-          <section className={`${styles.ctaBand} ${styles.datingServicesCtaBand}`} aria-labelledby="ott-services-cta-title">
-            <div className="wrap"><OttServicesCta /></div>
-          </section>
-        </LazyMount>
+        <section className={`${styles.ctaBand} ${styles.datingServicesCtaBand}`} aria-labelledby="ott-services-cta-title">
+          <div className="wrap"><OttServicesCta /></div>
+        </section>
       ) : null}
       {food ? (
-        <LazyMount rootMargin="100px 0px" fallback={<SectionSkeleton />} minHeight={420}>
-          <section className={`${styles.ctaBand} ${styles.foodServicesCtaBand}`} aria-labelledby="food-services-cta-title">
-            <div className="wrap"><FoodServicesCta /></div>
-          </section>
-        </LazyMount>
+        <section className={`${styles.ctaBand} ${styles.foodServicesCtaBand}`} aria-labelledby="food-services-cta-title">
+          <div className="wrap"><FoodServicesCta /></div>
+        </section>
       ) : null}
       {content.servicesCta ? (
-        <LazyMount rootMargin="100px 0px" fallback={<SectionSkeleton />} minHeight={420}>
-          <section className={`${styles.ctaBand} ${styles.datingServicesCtaBand}`} aria-labelledby={`${id}-services-cta-title`}>
-            <div className="wrap"><IndustryBackgroundCta titleId={`${id}-services-cta-title`} {...content.servicesCta} /></div>
-          </section>
-        </LazyMount>
+        <section className={`${styles.ctaBand} ${styles.datingServicesCtaBand}`} aria-labelledby={`${id}-services-cta-title`}>
+          <div className="wrap"><IndustryBackgroundCta titleId={`${id}-services-cta-title`} {...content.servicesCta} /></div>
+        </section>
       ) : null}
       {food || dating || ott || content.servicesCta ? null : (
-        <LazyMount rootMargin="100px 0px" fallback={<SectionSkeleton />} minHeight={420}>
-          <section className={`${styles.ctaBand}`} aria-labelledby={ctaTitleId(content.slug)}>
-            <div className="wrap"><IndustryServicesCta content={content} /></div>
-          </section>
-        </LazyMount>
+        <section className={`${styles.ctaBand}`} aria-labelledby={ctaTitleId(content.slug)}>
+          <div className="wrap"><IndustryServicesCta content={content} /></div>
+        </section>
       )}
 
-      <LazyMount rootMargin="100px 0px" fallback={<SectionSkeleton variant="grid" />} minHeight={520}>
-        <IndustrySolutionsSection id={id} solutions={content.solutions} compactBottom={food} />
-      </LazyMount>
+      <IndustrySolutionsSection id={id} solutions={content.solutions} compactBottom={food} />
 
-      <LazyMount rootMargin="100px 0px" fallback={<SectionSkeleton />} minHeight={560}>
-        <IndustryAiFeaturesSection id={id} features={content.customer} compact={food} />
-      </LazyMount>
+      <IndustryAiFeaturesSection id={id} features={content.customer} compact={food} />
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton />} minHeight={560}>
-        <section className={`${styles.section} ${styles.sectionShowcase} ${boardClass}${food ? ` ${styles.sectionCompactTop} ${styles.sectionCompactBottom}` : ''}`} aria-labelledby={`${id}-stakeholder-title`}>
-          <div className="wrap">
-            <div className={styles.sectionHead}>
-              <h2 id={`${id}-stakeholder-title`}>{content.stakeholders.title}</h2>
-              <p>{content.stakeholders.description}</p>
-            </div>
-            <ExperienceStakeholder content={content} />
+      <section className={`${styles.section} ${styles.sectionShowcase} ${boardClass}${food ? ` ${styles.sectionCompactTop} ${styles.sectionCompactBottom}` : ''}`} aria-labelledby={`${id}-stakeholder-title`}>
+        <div className="wrap">
+          <div className={styles.sectionHead}>
+            <h2 id={`${id}-stakeholder-title`}>{content.stakeholders.title}</h2>
+            <p>{content.stakeholders.description}</p>
           </div>
-        </section>
-      </LazyMount>
+          <ExperienceStakeholder content={content} />
+        </div>
+      </section>
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton variant="grid" />} minHeight={560}>
-        <IndustryFeaturesSection id={id} features={content.features} icons={benefitIcons} compactTop={food} />
-      </LazyMount>
+      <IndustryFeaturesSection id={id} features={content.features} icons={benefitIcons} compactTop={food} />
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton />} minHeight={480}>
-        <IndustryHireDevelopersSection id={id} content={content.security} />
-      </LazyMount>
+      <IndustryHireDevelopersSection id={id} content={content.security} />
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton variant="tech" />} minHeight={420}>
-        <section className={`${styles.section} ${styles.sectionShowcase} ${styles.stackSection} ${styles.stackCompact}`} aria-labelledby={`${id}-stack-title`}>
-          <div className="wrap">
-            <div className={styles.sectionHead}>
-              <h2 id={`${id}-stack-title`}>{content.stack.title}</h2>
-              <p>{content.stack.description}</p>
-            </div>
-            <IndustryTechStack groups={content.stack.groups} />
+      <section className={`${styles.section} ${styles.sectionShowcase} ${styles.stackSection} ${styles.stackCompact}`} aria-labelledby={`${id}-stack-title`}>
+        <div className="wrap">
+          <div className={styles.sectionHead}>
+            <h2 id={`${id}-stack-title`}>{content.stack.title}</h2>
+            <p>{content.stack.description}</p>
           </div>
-        </section>
-      </LazyMount>
+          <IndustryTechStack groups={content.stack.groups} />
+        </div>
+      </section>
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton />} minHeight={520}>
-        <IndustryProcessSection id={id} process={content.process} />
-      </LazyMount>
+      <IndustryProcessSection id={id} process={content.process} />
 
       {food ? <div className={styles.foodProcessSeparator} aria-hidden="true" /> : null}
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton />} minHeight={480}>
-        <IndustryAudienceSection
-          id={id}
-          audiences={content.audiences}
-          compactBottom={food}
-          useContactModal={food}
-          additionalCta={food ? '' : undefined}
-        />
-      </LazyMount>
+      <IndustryAudienceSection
+        id={id}
+        audiences={content.audiences}
+        compactBottom={food}
+        useContactModal={food}
+        additionalCta={food ? '' : undefined}
+      />
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton />} minHeight={480}>
-        <IndustryWhyChooseSection id={id} why={content.why} compactTop={food} />
-      </LazyMount>
+      <IndustryWhyChooseSection id={id} why={content.why} compactTop={food} />
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton />} minHeight={420}>
-        <section className={`${styles.close} ${styles.closeCompact}`}>
-          <div className="wrap">
-            <IndustryBackgroundCta
-              titleId={`${id}-close-title`}
-              eyebrow={content.close.eyebrow ?? "Ready for what's next?"}
-              title={content.close.title}
-              description={content.close.paragraphs[0]}
-              buttonLabel={content.close.primaryCta}
-              image={content.close.image}
-              imageAlt={content.close.imageAlt}
-            />
+      <section className={`${styles.close} ${styles.closeCompact}`}>
+        <div className="wrap">
+          <IndustryBackgroundCta
+            titleId={`${id}-close-title`}
+            eyebrow={content.close.eyebrow ?? "Ready for what's next?"}
+            title={content.close.title}
+            description={content.close.paragraphs[0]}
+            buttonLabel={content.close.primaryCta}
+            image={content.close.image}
+            imageAlt={content.close.imageAlt}
+          />
+        </div>
+      </section>
+
+      <CompanyBadges />
+
+      <section className={`${styles.section} ${styles.sectionShowcase}${food ? ` ${styles.sectionCompactTop} ${styles.sectionCompactBottom}` : ''}`} aria-labelledby={`${id}-faq-title`}>
+        <div className={`wrap ${styles.faqGrid}`}>
+          <div><h2 id={`${id}-faq-title`}>Frequently Asked Questions</h2></div>
+          <div className={styles.faqList}>
+            {content.faqs.map((item) => (
+              <details key={item.q} name={`${id}-faq`}>
+                <summary><h3>{item.q}</h3><span aria-hidden="true">+</span></summary>
+                <p>{item.a}</p>
+              </details>
+            ))}
           </div>
-        </section>
-      </LazyMount>
+        </div>
+      </section>
 
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton variant="partners" />} minHeight={280}>
-        <CompanyBadges />
-      </LazyMount>
-
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton />} minHeight={480}>
-        <section className={`${styles.section} ${styles.sectionShowcase}${food ? ` ${styles.sectionCompactTop} ${styles.sectionCompactBottom}` : ''}`} aria-labelledby={`${id}-faq-title`}>
-          <div className={`wrap ${styles.faqGrid}`}>
-            <div><h2 id={`${id}-faq-title`}>Frequently Asked Questions</h2></div>
-            <div className={styles.faqList}>
-              {content.faqs.map((item) => (
-                <details key={item.q} name={`${id}-faq`}>
-                  <summary><h3>{item.q}</h3><span aria-hidden="true">+</span></summary>
-                  <p>{item.a}</p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
-      </LazyMount>
-
-      <LazyMount rootMargin="80px 0px" fallback={<SectionSkeleton />} minHeight={420}>
-        <AiTestimonialsCarousel
-          compactSpacing
-          hideRatingSummary
-          centerHeader
-          flatCards
-          items={pageTestimonials}
-          firstTestimonialTitles={!food && !pageTestimonials
-            ? ['Mobile App Development', 'Mobile app development with Ironshield Capital Management LLP']
-            : food && !pageTestimonials ? ['CloudPulse was an excellent partner.', 'Mobile App Development'] : undefined}
-          lastTestimonialTitle={!food && !pageTestimonials ? 'Mobile application for digital wallet payments' : undefined}
-        />
-      </LazyMount>
+      <AiTestimonialsCarousel
+        compactSpacing
+        hideRatingSummary
+        centerHeader
+        flatCards
+        items={pageTestimonials}
+        firstTestimonialTitles={!food && !pageTestimonials
+          ? ['Mobile App Development', 'Mobile app development with Ironshield Capital Management LLP']
+          : food && !pageTestimonials ? ['CloudPulse was an excellent partner.', 'Mobile App Development'] : undefined}
+        lastTestimonialTitle={!food && !pageTestimonials ? 'Mobile application for digital wallet payments' : undefined}
+      />
     </div>
   );
 }

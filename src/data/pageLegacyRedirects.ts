@@ -7,6 +7,8 @@ export const pageLegacyRedirects: Array<{
   destination: string;
   permanent: true;
 }> = [
+  { source: '/get-quote', destination: '/contact', permanent: true },
+  { source: '/get-quote/', destination: '/contact', permanent: true },
   { source: '/mobile-app-development', destination: '/application-development', permanent: true },
   { source: '/portfolio/food-delivery', destination: '/portfolio', permanent: true },
   { source: '/portfolio/taxi-booking', destination: '/portfolio', permanent: true },

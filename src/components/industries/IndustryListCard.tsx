@@ -1,9 +1,6 @@
-'use client';
-
 import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { useCallback, useState } from 'react';
 import { MenuIcon } from '@/components/MenuIcon';
 import styles from './IndustriesPage.module.scss';
 
@@ -31,26 +28,10 @@ export function IndustryListCard({
   cta,
   priority = false,
 }: IndustryListCardProps) {
-  const [loaded, setLoaded] = useState(false);
-
-  const markLoaded = useCallback(() => setLoaded(true), []);
-
-  // Cached / preloaded images can finish before onLoad attaches.
-  const handleRef = useCallback(
-    (node: HTMLImageElement | null) => {
-      if (!node) return;
-      if (node.complete && node.naturalWidth > 0) markLoaded();
-    },
-    [markLoaded],
-  );
-
   return (
-    <article className={`${styles.industryCard} ${loaded ? styles.industryCardReady : styles.industryCardLoading}`}>
-      <span className={styles.industryImageLoader} aria-hidden="true">
-        <span className={styles.industryImageSpinner} />
-      </span>
+    <article className={`${styles.industryCard} ${styles.industryCardReady}`}>
       <Image
-        className={`${styles.industryImage} ${loaded ? styles.industryImageLoaded : ''}`}
+        className={`${styles.industryImage} ${styles.industryImageLoaded}`}
         src={image}
         alt=""
         fill
@@ -58,9 +39,6 @@ export function IndustryListCard({
         unoptimized
         priority={priority}
         loading={priority ? 'eager' : 'lazy'}
-        ref={handleRef}
-        onLoad={markLoaded}
-        onError={markLoaded}
       />
       <div className={styles.industryBody}>
         <span className={styles.industryIcon}><MenuIcon name={icon} /></span>

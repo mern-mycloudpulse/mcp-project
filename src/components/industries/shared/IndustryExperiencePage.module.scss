@@ -36,16 +36,8 @@
 }
 
 .page {
-  /* Keep text/CTA reveal; skip media scale so the LCP image does not pop/flash. */
-  --service-hero-reveal-start-opacity: 1;
   color: #102849;
   overflow: clip;
-
-  :global([data-hero-reveal-item='media']) {
-    animation: none !important;
-    opacity: 1;
-    transform: none;
-  }
 
   h2 { color: #0a2749; line-height: 1.12; }
   h3 { color: #102e50; line-height: 1.3; }
